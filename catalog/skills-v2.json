@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "updatedAt": "2026-10-24T20:02:50.158Z",
+  "updatedAt": "2026-11-29T15:11:48.471Z",
   "items": [
     {
       "id": "anthropics-skills-canvas-design",
@@ -12227,6 +12227,1159 @@
         ],
         "host": "Claude Code / Codex 等，按各宿主的插件说明"
       }
+    },
+    {
+      "id": "mengto-skills-illustration-grainy-gouache",
+      "type": "skill",
+      "displayName": "颗粒水粉插画",
+      "description": "为图书市集设计一张带水粉颗粒质感的原创主视觉",
+      "categories": [
+        "平面设计"
+      ],
+      "tags": [
+        "插画"
+      ],
+      "language": "en",
+      "publisher": "MengTo",
+      "sourceKind": "社区作者仓库",
+      "sourceUrl": "https://github.com/MengTo/Skills/tree/83a47fee32f0b6349bff1fede99257a5ef03dc93/agent-skills/illustration/illustration-grainy-gouache",
+      "source": {
+        "repo": "MengTo/Skills",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "path": "agent-skills/illustration/illustration-grainy-gouache",
+        "licenseFiles": [
+          "LICENSE"
+        ]
+      },
+      "license": "MIT",
+      "licenseUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/LICENSE",
+      "downloadAllowed": true,
+      "requirements": [
+        "支持 Agent Skills 的 AI 工具",
+        "支持 SVG 或图像输出的工作环境",
+        "准备自己的主题、字体及可使用素材，输出格式遵循原文"
+      ],
+      "usage": "将下载资源中列出的 1 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。\n\n按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。\n\n根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。\n\n有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。\n\n新开对话或重新加载 Skills，确认工具能读取 illustration-grainy-gouache；随后填写并发送下面的调用提示词。",
+      "prompt": "请读取并使用 illustration-grainy-gouache 完成下面的任务。\n\n任务：为图书市集设计一张带水粉颗粒质感的原创主视觉。输入：画面主题、色板、输出尺寸。交付：水粉质感插画与近景预览。验收：确认颗粒尺度一致，主体轮廓保持清楚。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：水粉质感插画与近景预览。\n完成后检查：\n1. 检查交付项是否齐全：水粉质感插画与近景预览。\n2. 打开生成或处理后的图片，对照输入内容检查尺寸、文字、主体和要求；有原图时查看前后对比。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+      "notes": "中文示例依据固定版本整理，交付文件保持原文。运行依赖和宿主以来源为准。",
+      "verifiedAt": "2026-11-29T15:11:48.471Z",
+      "popularity": {
+        "provider": "GitHub",
+        "scope": "repository",
+        "stars": 8617,
+        "forks": 987,
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "repositoryUrl": "https://github.com/MengTo/Skills"
+      },
+      "review": {
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "sourceChecked": true,
+        "structureChecked": true,
+        "licenseChecked": true,
+        "reason": "核对固定提交、可交付范围与 MIT 许可证，补充中文用途和验收示例。"
+      },
+      "maintenance": {
+        "pushedAt": "2026-11-29T09:56:40Z",
+        "archived": false
+      },
+      "guide": {
+        "purpose": "为图书市集设计一张带水粉颗粒质感的原创主视觉",
+        "inputs": [
+          "画面主题",
+          "色板",
+          "输出尺寸"
+        ],
+        "outputs": [
+          "水粉质感插画与近景预览"
+        ],
+        "steps": [
+          "在目标项目准备任务材料并阅读配套说明。",
+          "按原文步骤制作可单独预览的小样。",
+          "确认颗粒尺度一致，主体轮廓保持清楚。"
+        ],
+        "taskExample": "为图书市集设计一张带水粉颗粒质感的原创主视觉。输入：画面主题、色板、输出尺寸。交付：水粉质感插画与近景预览。验收：确认颗粒尺度一致，主体轮廓保持清楚。",
+        "example": "请读取并使用 illustration-grainy-gouache 完成下面的任务。\n\n任务：为图书市集设计一张带水粉颗粒质感的原创主视觉。输入：画面主题、色板、输出尺寸。交付：水粉质感插画与近景预览。验收：确认颗粒尺度一致，主体轮廓保持清楚。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：水粉质感插画与近景预览。\n完成后检查：\n1. 检查交付项是否齐全：水粉质感插画与近景预览。\n2. 打开生成或处理后的图片，对照输入内容检查尺寸、文字、主体和要求；有原图时查看前后对比。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+        "verification": [
+          "检查交付项是否齐全：水粉质感插画与近景预览。",
+          "打开生成或处理后的图片，对照输入内容检查尺寸、文字、主体和要求；有原图时查看前后对比。",
+          "按上方检查结果验收；未实际执行或未生成的结果应明确标记。"
+        ],
+        "commands": [
+          "node scripts/gouache.mjs defs wk-          # filters, leaves, sparkles, common ramps, knit patterns\nnode scripts/gouache.mjs --demo /tmp/g.svg # a test card using every builder"
+        ]
+      },
+      "availability": {
+        "status": "available"
+      },
+      "cost": {
+        "status": "free",
+        "evidence": "原始 Skill 由 MIT 许可提供；运行宿主、素材和外部服务费用按自身环境核对。"
+      },
+      "delivery": {
+        "kind": "single",
+        "status": "verified",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "entrySha256": "a43ee40bd82072ad35424183577c3f823a9df7fc70250103e520627e8c91e168",
+        "related": [],
+        "docsUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/README.md",
+        "usageVerified": true,
+        "skillPaths": [
+          "agent-skills/illustration/illustration-grainy-gouache/SKILL.md"
+        ],
+        "filePaths": [
+          "agent-skills/illustration/illustration-grainy-gouache/SKILL.md",
+          "agent-skills/illustration/illustration-grainy-gouache/examples/cozy-commit.svg",
+          "agent-skills/illustration/illustration-grainy-gouache/examples/night-shift.svg",
+          "agent-skills/illustration/illustration-grainy-gouache/examples/rainy-refactor.svg",
+          "agent-skills/illustration/illustration-grainy-gouache/references/craft.md",
+          "agent-skills/illustration/illustration-grainy-gouache/scripts/gouache.mjs",
+          "agent-skills/illustration/illustration-grainy-gouache/scripts/lint.mjs",
+          "agent-skills/illustration/illustration-grainy-gouache/scripts/render.mjs",
+          "agent-skills/illustration/illustration-grainy-gouache/style.json"
+        ],
+        "warnings": [],
+        "scopeVersion": 2,
+        "referenceRoot": "agent-skills",
+        "reason": "按入口及其递归引用整理交付范围；包含 1 个 Skills 和使用所需文件，排除无关仓库内容。",
+        "skillsRoot": "agent-skills/illustration",
+        "setup": [
+          "将下载资源中列出的 1 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。",
+          "按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。",
+          "根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。",
+          "有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。",
+          "新开对话或重新加载 Skills，确认工具能读取 illustration-grainy-gouache；随后填写并发送下面的调用提示词。"
+        ],
+        "host": "可读写项目文件的 Agent Skills 宿主；按条目准备浏览器、Node.js 或 Python"
+      }
+    },
+    {
+      "id": "mengto-skills-illustration-halftone-line",
+      "type": "skill",
+      "displayName": "半色调线描插画",
+      "description": "为小型展览制作线描与网点结合的原创插画",
+      "categories": [
+        "平面设计"
+      ],
+      "tags": [
+        "插画"
+      ],
+      "language": "en",
+      "publisher": "MengTo",
+      "sourceKind": "社区作者仓库",
+      "sourceUrl": "https://github.com/MengTo/Skills/tree/83a47fee32f0b6349bff1fede99257a5ef03dc93/agent-skills/illustration/illustration-halftone-line",
+      "source": {
+        "repo": "MengTo/Skills",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "path": "agent-skills/illustration/illustration-halftone-line",
+        "licenseFiles": [
+          "LICENSE"
+        ]
+      },
+      "license": "MIT",
+      "licenseUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/LICENSE",
+      "downloadAllowed": true,
+      "requirements": [
+        "支持 Agent Skills 的 AI 工具",
+        "支持 SVG 或图像输出的工作环境",
+        "准备自己的主题、字体及可使用素材，输出格式遵循原文"
+      ],
+      "usage": "将下载资源中列出的 1 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。\n\n按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。\n\n根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。\n\n有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。\n\n新开对话或重新加载 Skills，确认工具能读取 illustration-halftone-line；随后填写并发送下面的调用提示词。",
+      "prompt": "请读取并使用 illustration-halftone-line 完成下面的任务。\n\n任务：为小型展览制作线描与网点结合的原创插画。输入：主题、印刷尺寸、墨色。交付：线描插画与印刷预览。验收：检查网点与线条密度在最终尺寸下可辨认。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：线描插画与印刷预览。\n完成后检查：\n1. 检查交付项是否齐全：线描插画与印刷预览。\n2. 打开生成或处理后的图片，对照输入内容检查尺寸、文字、主体和要求；有原图时查看前后对比。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+      "notes": "中文示例依据固定版本整理，交付文件保持原文。运行依赖和宿主以来源为准。",
+      "verifiedAt": "2026-11-29T15:11:48.471Z",
+      "popularity": {
+        "provider": "GitHub",
+        "scope": "repository",
+        "stars": 8617,
+        "forks": 987,
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "repositoryUrl": "https://github.com/MengTo/Skills"
+      },
+      "review": {
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "sourceChecked": true,
+        "structureChecked": true,
+        "licenseChecked": true,
+        "reason": "核对固定提交、可交付范围与 MIT 许可证，补充中文用途和验收示例。"
+      },
+      "maintenance": {
+        "pushedAt": "2026-11-29T09:56:40Z",
+        "archived": false
+      },
+      "guide": {
+        "purpose": "为小型展览制作线描与网点结合的原创插画",
+        "inputs": [
+          "主题",
+          "印刷尺寸",
+          "墨色"
+        ],
+        "outputs": [
+          "线描插画与印刷预览"
+        ],
+        "steps": [
+          "在目标项目准备任务材料并阅读配套说明。",
+          "按原文步骤制作可单独预览的小样。",
+          "检查网点与线条密度在最终尺寸下可辨认。"
+        ],
+        "taskExample": "为小型展览制作线描与网点结合的原创插画。输入：主题、印刷尺寸、墨色。交付：线描插画与印刷预览。验收：检查网点与线条密度在最终尺寸下可辨认。",
+        "example": "请读取并使用 illustration-halftone-line 完成下面的任务。\n\n任务：为小型展览制作线描与网点结合的原创插画。输入：主题、印刷尺寸、墨色。交付：线描插画与印刷预览。验收：检查网点与线条密度在最终尺寸下可辨认。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：线描插画与印刷预览。\n完成后检查：\n1. 检查交付项是否齐全：线描插画与印刷预览。\n2. 打开生成或处理后的图片，对照输入内容检查尺寸、文字、主体和要求；有原图时查看前后对比。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+        "verification": [
+          "检查交付项是否齐全：线描插画与印刷预览。",
+          "打开生成或处理后的图片，对照输入内容检查尺寸、文字、主体和要求；有原图时查看前后对比。",
+          "按上方检查结果验收；未实际执行或未生成的结果应明确标记。"
+        ],
+        "commands": []
+      },
+      "availability": {
+        "status": "available"
+      },
+      "cost": {
+        "status": "free",
+        "evidence": "原始 Skill 由 MIT 许可提供；运行宿主、素材和外部服务费用按自身环境核对。"
+      },
+      "delivery": {
+        "kind": "single",
+        "status": "verified",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "entrySha256": "d52117df7bbe3a0aab994d723cf3cec0e985f8440837b5010c6eddaae54281dd",
+        "related": [],
+        "docsUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/README.md",
+        "usageVerified": true,
+        "skillPaths": [
+          "agent-skills/illustration/illustration-halftone-line/SKILL.md"
+        ],
+        "filePaths": [
+          "agent-skills/illustration/illustration-halftone-line/SKILL.md",
+          "agent-skills/illustration/illustration-halftone-line/references/craft.md",
+          "agent-skills/illustration/illustration-halftone-line/scripts/halftone.mjs",
+          "agent-skills/illustration/illustration-halftone-line/scripts/lint.mjs",
+          "agent-skills/illustration/illustration-halftone-line/scripts/render.mjs",
+          "agent-skills/illustration/illustration-halftone-line/style.json"
+        ],
+        "warnings": [],
+        "scopeVersion": 2,
+        "referenceRoot": "agent-skills",
+        "reason": "按入口及其递归引用整理交付范围；包含 1 个 Skills 和使用所需文件，排除无关仓库内容。",
+        "skillsRoot": "agent-skills/illustration",
+        "setup": [
+          "将下载资源中列出的 1 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。",
+          "按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。",
+          "根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。",
+          "有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。",
+          "新开对话或重新加载 Skills，确认工具能读取 illustration-halftone-line；随后填写并发送下面的调用提示词。"
+        ],
+        "host": "可读写项目文件的 Agent Skills 宿主；按条目准备浏览器、Node.js 或 Python"
+      }
+    },
+    {
+      "id": "mengto-skills-agency-grid-layout-minimal",
+      "type": "skill",
+      "displayName": "极简作品集网格布局",
+      "description": "为设计工作室制作支持不同窗口宽度的案例列表",
+      "categories": [
+        "UI 设计"
+      ],
+      "tags": [
+        "交互设计"
+      ],
+      "language": "en",
+      "publisher": "MengTo",
+      "sourceKind": "社区作者仓库",
+      "sourceUrl": "https://github.com/MengTo/Skills/tree/83a47fee32f0b6349bff1fede99257a5ef03dc93/agent-skills/web-design/agency-grid-layout-minimal",
+      "source": {
+        "repo": "MengTo/Skills",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "path": "agent-skills/web-design/agency-grid-layout-minimal",
+        "licenseFiles": [
+          "LICENSE"
+        ]
+      },
+      "license": "MIT",
+      "licenseUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/LICENSE",
+      "downloadAllowed": true,
+      "requirements": [
+        "支持 Agent Skills 的 AI 工具",
+        "可编辑的前端项目及测试浏览器"
+      ],
+      "usage": "将下载资源中列出的 1 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。\n\n按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。\n\n根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。\n\n有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。\n\n新开对话或重新加载 Skills，确认工具能读取 agency-grid-layout-minimal；随后填写并发送下面的调用提示词。",
+      "prompt": "请读取并使用 agency-grid-layout-minimal 完成下面的任务。\n\n任务：为设计工作室制作支持不同窗口宽度的案例列表。输入：现有案例、页面结构、断点。交付：作品集网页与响应式预览。验收：验证网格在窄屏下完整重排且作品标题可访问。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：作品集网页与响应式预览。\n完成后检查：\n1. 检查交付项是否齐全：作品集网页与响应式预览。\n2. 按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+      "notes": "中文示例依据固定版本整理，交付文件保持原文。运行依赖和宿主以来源为准。",
+      "verifiedAt": "2026-11-29T15:11:48.471Z",
+      "popularity": {
+        "provider": "GitHub",
+        "scope": "repository",
+        "stars": 8617,
+        "forks": 987,
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "repositoryUrl": "https://github.com/MengTo/Skills"
+      },
+      "review": {
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "sourceChecked": true,
+        "structureChecked": true,
+        "licenseChecked": true,
+        "reason": "核对固定提交、可交付范围与 MIT 许可证，补充中文用途和验收示例。"
+      },
+      "maintenance": {
+        "pushedAt": "2026-11-29T09:56:40Z",
+        "archived": false
+      },
+      "guide": {
+        "purpose": "为设计工作室制作支持不同窗口宽度的案例列表",
+        "inputs": [
+          "现有案例",
+          "页面结构",
+          "断点"
+        ],
+        "outputs": [
+          "作品集网页与响应式预览"
+        ],
+        "steps": [
+          "在目标项目准备任务材料并阅读配套说明。",
+          "按原文步骤制作可单独预览的小样。",
+          "验证网格在窄屏下完整重排且作品标题可访问。"
+        ],
+        "taskExample": "为设计工作室制作支持不同窗口宽度的案例列表。输入：现有案例、页面结构、断点。交付：作品集网页与响应式预览。验收：验证网格在窄屏下完整重排且作品标题可访问。",
+        "example": "请读取并使用 agency-grid-layout-minimal 完成下面的任务。\n\n任务：为设计工作室制作支持不同窗口宽度的案例列表。输入：现有案例、页面结构、断点。交付：作品集网页与响应式预览。验收：验证网格在窄屏下完整重排且作品标题可访问。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：作品集网页与响应式预览。\n完成后检查：\n1. 检查交付项是否齐全：作品集网页与响应式预览。\n2. 按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+        "verification": [
+          "检查交付项是否齐全：作品集网页与响应式预览。",
+          "按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。",
+          "按上方检查结果验收；未实际执行或未生成的结果应明确标记。"
+        ],
+        "commands": []
+      },
+      "availability": {
+        "status": "available"
+      },
+      "cost": {
+        "status": "free",
+        "evidence": "原始 Skill 由 MIT 许可提供；运行宿主、素材和外部服务费用按自身环境核对。"
+      },
+      "delivery": {
+        "kind": "single",
+        "status": "verified",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "entrySha256": "1787eba87fef34cf72219d0016de89910e19e383f6b01d250a11e9490a93018e",
+        "related": [],
+        "docsUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/README.md",
+        "usageVerified": true,
+        "skillPaths": [
+          "agent-skills/web-design/agency-grid-layout-minimal/SKILL.md"
+        ],
+        "filePaths": [
+          "agent-skills/web-design/agency-grid-layout-minimal/SKILL.md"
+        ],
+        "warnings": [],
+        "scopeVersion": 2,
+        "referenceRoot": "agent-skills",
+        "reason": "按入口及其递归引用整理交付范围；包含 1 个 Skills 和使用所需文件，排除无关仓库内容。",
+        "skillsRoot": "agent-skills/web-design",
+        "setup": [
+          "将下载资源中列出的 1 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。",
+          "按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。",
+          "根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。",
+          "有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。",
+          "新开对话或重新加载 Skills，确认工具能读取 agency-grid-layout-minimal；随后填写并发送下面的调用提示词。"
+        ],
+        "host": "可读写项目文件的 Agent Skills 宿主；按条目准备浏览器、Node.js 或 Python"
+      }
+    },
+    {
+      "id": "mengto-skills-book-serif-index",
+      "type": "skill",
+      "displayName": "书页风目录与衬线排版",
+      "description": "为阅读资源站制作清楚的章节索引与目录页面",
+      "categories": [
+        "UI 设计"
+      ],
+      "tags": [
+        "交互设计"
+      ],
+      "language": "en",
+      "publisher": "MengTo",
+      "sourceKind": "社区作者仓库",
+      "sourceUrl": "https://github.com/MengTo/Skills/tree/83a47fee32f0b6349bff1fede99257a5ef03dc93/agent-skills/web-design/book-serif-index",
+      "source": {
+        "repo": "MengTo/Skills",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "path": "agent-skills/web-design/book-serif-index",
+        "licenseFiles": [
+          "LICENSE"
+        ]
+      },
+      "license": "MIT",
+      "licenseUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/LICENSE",
+      "downloadAllowed": true,
+      "requirements": [
+        "支持 Agent Skills 的 AI 工具",
+        "可编辑的前端项目及测试浏览器"
+      ],
+      "usage": "将下载资源中列出的 1 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。\n\n按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。\n\n根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。\n\n有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。\n\n新开对话或重新加载 Skills，确认工具能读取 book-serif-index；随后填写并发送下面的调用提示词。",
+      "prompt": "请读取并使用 book-serif-index 完成下面的任务。\n\n任务：为阅读资源站制作清楚的章节索引与目录页面。输入：章节结构、文本、编辑要求。交付：目录页与响应式排版。验收：核对章节跳转、阅读层级与长标题换行。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：目录页与响应式排版。\n完成后检查：\n1. 检查交付项是否齐全：目录页与响应式排版。\n2. 按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+      "notes": "中文示例依据固定版本整理，交付文件保持原文。运行依赖和宿主以来源为准。",
+      "verifiedAt": "2026-11-29T15:11:48.471Z",
+      "popularity": {
+        "provider": "GitHub",
+        "scope": "repository",
+        "stars": 8617,
+        "forks": 987,
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "repositoryUrl": "https://github.com/MengTo/Skills"
+      },
+      "review": {
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "sourceChecked": true,
+        "structureChecked": true,
+        "licenseChecked": true,
+        "reason": "核对固定提交、可交付范围与 MIT 许可证，补充中文用途和验收示例。"
+      },
+      "maintenance": {
+        "pushedAt": "2026-11-29T09:56:40Z",
+        "archived": false
+      },
+      "guide": {
+        "purpose": "为阅读资源站制作清楚的章节索引与目录页面",
+        "inputs": [
+          "章节结构",
+          "文本",
+          "编辑要求"
+        ],
+        "outputs": [
+          "目录页与响应式排版"
+        ],
+        "steps": [
+          "在目标项目准备任务材料并阅读配套说明。",
+          "按原文步骤制作可单独预览的小样。",
+          "核对章节跳转、阅读层级与长标题换行。"
+        ],
+        "taskExample": "为阅读资源站制作清楚的章节索引与目录页面。输入：章节结构、文本、编辑要求。交付：目录页与响应式排版。验收：核对章节跳转、阅读层级与长标题换行。",
+        "example": "请读取并使用 book-serif-index 完成下面的任务。\n\n任务：为阅读资源站制作清楚的章节索引与目录页面。输入：章节结构、文本、编辑要求。交付：目录页与响应式排版。验收：核对章节跳转、阅读层级与长标题换行。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：目录页与响应式排版。\n完成后检查：\n1. 检查交付项是否齐全：目录页与响应式排版。\n2. 按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+        "verification": [
+          "检查交付项是否齐全：目录页与响应式排版。",
+          "按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。",
+          "按上方检查结果验收；未实际执行或未生成的结果应明确标记。"
+        ],
+        "commands": []
+      },
+      "availability": {
+        "status": "available"
+      },
+      "cost": {
+        "status": "free",
+        "evidence": "原始 Skill 由 MIT 许可提供；运行宿主、素材和外部服务费用按自身环境核对。"
+      },
+      "delivery": {
+        "kind": "single",
+        "status": "verified",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "entrySha256": "d53a95a47bb0fc7b047445a15e59a2b4bb126d6c8d9caac163378b19bf3948be",
+        "related": [],
+        "docsUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/README.md",
+        "usageVerified": true,
+        "skillPaths": [
+          "agent-skills/web-design/book-serif-index/SKILL.md"
+        ],
+        "filePaths": [
+          "agent-skills/web-design/book-serif-index/SKILL.md"
+        ],
+        "warnings": [],
+        "scopeVersion": 2,
+        "referenceRoot": "agent-skills",
+        "reason": "按入口及其递归引用整理交付范围；包含 1 个 Skills 和使用所需文件，排除无关仓库内容。",
+        "skillsRoot": "agent-skills/web-design",
+        "setup": [
+          "将下载资源中列出的 1 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。",
+          "按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。",
+          "根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。",
+          "有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。",
+          "新开对话或重新加载 Skills，确认工具能读取 book-serif-index；随后填写并发送下面的调用提示词。"
+        ],
+        "host": "可读写项目文件的 Agent Skills 宿主；按条目准备浏览器、Node.js 或 Python"
+      }
+    },
+    {
+      "id": "emilkowalski-skills-animate",
+      "type": "skill",
+      "displayName": "组件状态切换动效",
+      "description": "为资料列表的筛选面板设计开合动画",
+      "categories": [
+        "UI 设计"
+      ],
+      "tags": [
+        "交互设计"
+      ],
+      "language": "en",
+      "publisher": "emilkowalski",
+      "sourceKind": "社区作者仓库",
+      "sourceUrl": "https://github.com/emilkowalski/skills/tree/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animate",
+      "source": {
+        "repo": "emilkowalski/skills",
+        "ref": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "path": "skills/animate",
+        "licenseFiles": [
+          "LICENSE"
+        ]
+      },
+      "license": "MIT",
+      "licenseUrl": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/LICENSE",
+      "downloadAllowed": true,
+      "requirements": [
+        "支持 Agent Skills 的 AI 工具",
+        "可编辑的前端项目及测试浏览器"
+      ],
+      "usage": "将“套件/”内列出的 8 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。\n\n使用前准备：支持 Agent Skills 的 AI 工具；可编辑的前端项目及测试浏览器\n\n新开对话或重新加载 Skills，确认工具能读取 animate；随后填写并发送下面的调用提示词。",
+      "prompt": "请读取并使用 animate 完成下面的任务。配套的 8 个 Skills 已随资源提供，按原文需要的阶段调用。\n\n任务：为资料列表的筛选面板设计开合动画。输入：目标组件、状态、操作方式。交付：组件动效与交互示例。验收：检查连续点击、焦点及减少动态效果设置。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：组件动效与交互示例。\n完成后检查：\n1. 检查交付项是否齐全：组件动效与交互示例。\n2. 按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+      "notes": "中文示例依据固定版本整理，交付文件保持原文。运行依赖和宿主以来源为准。",
+      "verifiedAt": "2026-11-29T15:11:48.471Z",
+      "popularity": {
+        "provider": "GitHub",
+        "scope": "repository",
+        "stars": 61114,
+        "forks": 3649,
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "repositoryUrl": "https://github.com/emilkowalski/skills"
+      },
+      "review": {
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "sourceChecked": true,
+        "structureChecked": true,
+        "licenseChecked": true,
+        "reason": "核对固定提交、可交付范围与 MIT 许可证，补充中文用途和验收示例。"
+      },
+      "maintenance": {
+        "pushedAt": "2026-11-15T12:42:50Z",
+        "archived": false
+      },
+      "guide": {
+        "purpose": "为资料列表的筛选面板设计开合动画",
+        "inputs": [
+          "目标组件",
+          "状态",
+          "操作方式"
+        ],
+        "outputs": [
+          "组件动效与交互示例"
+        ],
+        "steps": [
+          "在目标项目准备任务材料并阅读配套说明。",
+          "按原文步骤制作可单独预览的小样。",
+          "检查连续点击、焦点及减少动态效果设置。"
+        ],
+        "taskExample": "为资料列表的筛选面板设计开合动画。输入：目标组件、状态、操作方式。交付：组件动效与交互示例。验收：检查连续点击、焦点及减少动态效果设置。",
+        "example": "请读取并使用 animate 完成下面的任务。配套的 8 个 Skills 已随资源提供，按原文需要的阶段调用。\n\n任务：为资料列表的筛选面板设计开合动画。输入：目标组件、状态、操作方式。交付：组件动效与交互示例。验收：检查连续点击、焦点及减少动态效果设置。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：组件动效与交互示例。\n完成后检查：\n1. 检查交付项是否齐全：组件动效与交互示例。\n2. 按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+        "verification": [
+          "检查交付项是否齐全：组件动效与交互示例。",
+          "按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。",
+          "按上方检查结果验收；未实际执行或未生成的结果应明确标记。"
+        ],
+        "commands": []
+      },
+      "availability": {
+        "status": "available"
+      },
+      "cost": {
+        "status": "free",
+        "evidence": "原始 Skill 由 MIT 许可提供；运行宿主、素材和外部服务费用按自身环境核对。"
+      },
+      "delivery": {
+        "kind": "bundle",
+        "status": "verified",
+        "ref": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "entrySha256": "4ce49ea635ec175b45552bae070ea07b2d6aa5367047994250c1c095b71c8585",
+        "related": [
+          "skills/animate-expo/SKILL.md",
+          "skills/choreograph/SKILL.md",
+          "skills/find-animation-opportunities/SKILL.md",
+          "skills/improve-animations/SKILL.md",
+          "skills/pick-ui-library/SKILL.md",
+          "skills/remove-animations/SKILL.md",
+          "skills/review-animations/SKILL.md"
+        ],
+        "docsUrl": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md",
+        "usageVerified": true,
+        "skillPaths": [
+          "skills/animate-expo/SKILL.md",
+          "skills/animate/SKILL.md",
+          "skills/choreograph/SKILL.md",
+          "skills/find-animation-opportunities/SKILL.md",
+          "skills/improve-animations/SKILL.md",
+          "skills/pick-ui-library/SKILL.md",
+          "skills/remove-animations/SKILL.md",
+          "skills/review-animations/SKILL.md"
+        ],
+        "filePaths": [
+          "LICENSE",
+          "README.md",
+          "skills/animate-expo/RECIPES.md",
+          "skills/animate-expo/SKILL.md",
+          "skills/animate/RECIPES.md",
+          "skills/animate/SKILL.md",
+          "skills/choreograph/RECIPES.md",
+          "skills/choreograph/SKILL.md",
+          "skills/find-animation-opportunities/SKILL.md",
+          "skills/improve-animations/AUDIT.md",
+          "skills/improve-animations/PLAN-TEMPLATE.md",
+          "skills/improve-animations/SKILL.md",
+          "skills/pick-ui-library/SKILL.md",
+          "skills/remove-animations/SKILL.md",
+          "skills/review-animations/SKILL.md",
+          "skills/review-animations/STANDARDS.md"
+        ],
+        "warnings": [],
+        "scopeVersion": 2,
+        "referenceRoot": "skills",
+        "reason": "按入口及其递归引用整理交付范围；包含 8 个 Skills 和使用所需文件，排除无关仓库内容。",
+        "skillsRoot": "skills",
+        "setup": [
+          "将“套件/”内列出的 8 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。",
+          "使用前准备：支持 Agent Skills 的 AI 工具；可编辑的前端项目及测试浏览器",
+          "新开对话或重新加载 Skills，确认工具能读取 animate；随后填写并发送下面的调用提示词。"
+        ],
+        "host": "支持 Agent Skills 的 AI 工具；可编辑的前端项目及测试浏览器"
+      }
+    },
+    {
+      "id": "emilkowalski-skills-animate-expo",
+      "type": "skill",
+      "displayName": "Expo 移动界面动效",
+      "description": "为 React Native 应用的详情面板制作手势与进退场过渡",
+      "categories": [
+        "UI 设计"
+      ],
+      "tags": [
+        "Expo"
+      ],
+      "language": "en",
+      "publisher": "emilkowalski",
+      "sourceKind": "社区作者仓库",
+      "sourceUrl": "https://github.com/emilkowalski/skills/tree/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/animate-expo",
+      "source": {
+        "repo": "emilkowalski/skills",
+        "ref": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "path": "skills/animate-expo",
+        "licenseFiles": [
+          "LICENSE"
+        ]
+      },
+      "license": "MIT",
+      "licenseUrl": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/LICENSE",
+      "downloadAllowed": true,
+      "requirements": [
+        "支持 Agent Skills 的 AI 工具",
+        "React Native / Expo 项目和测试设备"
+      ],
+      "usage": "将下载资源中列出的 1 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。\n\n使用前准备：支持 Agent Skills 的 AI 工具；React Native / Expo 项目和测试设备\n\n新开对话或重新加载 Skills，确认工具能读取 animate-expo；随后填写并发送下面的调用提示词。",
+      "prompt": "请读取并使用 animate-expo 完成下面的任务。\n\n任务：为 React Native 应用的详情面板制作手势与进退场过渡。输入：Expo 项目、目标页面、手势轨迹。交付：本地移动界面动效实现。验收：验证安卓和 iOS 实测范围，检查交互中断及回弹。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：本地移动界面动效实现。\n完成后检查：\n1. 检查交付项是否齐全：本地移动界面动效实现。\n2. 按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+      "notes": "中文示例依据固定版本整理，交付文件保持原文。运行依赖和宿主以来源为准。",
+      "verifiedAt": "2026-11-29T15:11:48.471Z",
+      "popularity": {
+        "provider": "GitHub",
+        "scope": "repository",
+        "stars": 61114,
+        "forks": 3649,
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "repositoryUrl": "https://github.com/emilkowalski/skills"
+      },
+      "review": {
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "sourceChecked": true,
+        "structureChecked": true,
+        "licenseChecked": true,
+        "reason": "核对固定提交、可交付范围与 MIT 许可证，补充中文用途和验收示例。"
+      },
+      "maintenance": {
+        "pushedAt": "2026-11-15T12:42:50Z",
+        "archived": false
+      },
+      "guide": {
+        "purpose": "为 React Native 应用的详情面板制作手势与进退场过渡",
+        "inputs": [
+          "Expo 项目",
+          "目标页面",
+          "手势轨迹"
+        ],
+        "outputs": [
+          "本地移动界面动效实现"
+        ],
+        "steps": [
+          "在目标项目准备任务材料并阅读配套说明。",
+          "按原文步骤制作可单独预览的小样。",
+          "验证安卓和 iOS 实测范围，检查交互中断及回弹。"
+        ],
+        "taskExample": "为 React Native 应用的详情面板制作手势与进退场过渡。输入：Expo 项目、目标页面、手势轨迹。交付：本地移动界面动效实现。验收：验证安卓和 iOS 实测范围，检查交互中断及回弹。",
+        "example": "请读取并使用 animate-expo 完成下面的任务。\n\n任务：为 React Native 应用的详情面板制作手势与进退场过渡。输入：Expo 项目、目标页面、手势轨迹。交付：本地移动界面动效实现。验收：验证安卓和 iOS 实测范围，检查交互中断及回弹。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：本地移动界面动效实现。\n完成后检查：\n1. 检查交付项是否齐全：本地移动界面动效实现。\n2. 按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+        "verification": [
+          "检查交付项是否齐全：本地移动界面动效实现。",
+          "按任务的验收步骤运行或打开产物，检查目标行为；记录实际执行的检查、结果和仍未完成的事项。",
+          "按上方检查结果验收；未实际执行或未生成的结果应明确标记。"
+        ],
+        "commands": []
+      },
+      "availability": {
+        "status": "available"
+      },
+      "cost": {
+        "status": "free",
+        "evidence": "原始 Skill 由 MIT 许可提供；运行宿主、素材和外部服务费用按自身环境核对。"
+      },
+      "delivery": {
+        "kind": "single",
+        "status": "verified",
+        "ref": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "entrySha256": "67e5d2ebe23b3edf52ce9d399532f2ead2bd7eff127919dd1c3bbe489b04dd4d",
+        "related": [],
+        "docsUrl": "https://github.com/emilkowalski/skills/blob/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/README.md",
+        "usageVerified": true,
+        "skillPaths": [
+          "skills/animate-expo/SKILL.md"
+        ],
+        "filePaths": [
+          "skills/animate-expo/RECIPES.md",
+          "skills/animate-expo/SKILL.md"
+        ],
+        "warnings": [],
+        "scopeVersion": 2,
+        "referenceRoot": "skills",
+        "reason": "按入口及其递归引用整理交付范围；包含 1 个 Skills 和使用所需文件，排除无关仓库内容。",
+        "skillsRoot": "skills",
+        "setup": [
+          "将下载资源中列出的 1 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。",
+          "使用前准备：支持 Agent Skills 的 AI 工具；React Native / Expo 项目和测试设备",
+          "新开对话或重新加载 Skills，确认工具能读取 animate-expo；随后填写并发送下面的调用提示词。"
+        ],
+        "host": "支持 Agent Skills 的 AI 工具；React Native / Expo 项目和测试设备"
+      }
+    },
+    {
+      "id": "mengto-skills-build-threejs-scroll-worlds",
+      "type": "skill",
+      "displayName": "Three.js 滚动式三维场景",
+      "description": "为网页制作随滚动展示的简单三维场景",
+      "categories": [
+        "3D 设计"
+      ],
+      "tags": [
+        "Three.js"
+      ],
+      "language": "en",
+      "publisher": "MengTo",
+      "sourceKind": "社区作者仓库",
+      "sourceUrl": "https://github.com/MengTo/Skills/tree/83a47fee32f0b6349bff1fede99257a5ef03dc93/agent-skills/web-design/build-threejs-scroll-worlds",
+      "source": {
+        "repo": "MengTo/Skills",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "path": "agent-skills/web-design/build-threejs-scroll-worlds",
+        "licenseFiles": [
+          "LICENSE"
+        ]
+      },
+      "license": "MIT",
+      "licenseUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/LICENSE",
+      "downloadAllowed": true,
+      "requirements": [
+        "支持 Agent Skills 的 AI 工具",
+        "可运行的 Three.js / WebGL 前端项目"
+      ],
+      "usage": "将“套件/”内列出的 5 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。\n\n按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。\n\n根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。\n\n有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。\n\n新开对话或重新加载 Skills，确认工具能读取 build-threejs-scroll-worlds；随后填写并发送下面的调用提示词。",
+      "prompt": "请读取并使用 build-threejs-scroll-worlds 完成下面的任务。配套的 5 个 Skills 已随资源提供，按原文需要的阶段调用。\n\n任务：为网页制作随滚动展示的简单三维场景。输入：场景主题、章节进度、前端环境。交付：三维页面与滚动控制。验收：检查快滚、反向滚动及低性能设备下的降级。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：三维页面与滚动控制。\n完成后检查：\n1. 检查交付项是否齐全：三维页面与滚动控制。\n2. 打开场景文件并查看预览；对照输入参考、尺寸和当前阶段检查模型、材质、灯光或动画，确认后再进入下一阶段。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+      "notes": "中文示例依据固定版本整理，交付文件保持原文。运行依赖和宿主以来源为准。",
+      "verifiedAt": "2026-11-29T15:11:48.471Z",
+      "popularity": {
+        "provider": "GitHub",
+        "scope": "repository",
+        "stars": 8617,
+        "forks": 987,
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "repositoryUrl": "https://github.com/MengTo/Skills"
+      },
+      "review": {
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "sourceChecked": true,
+        "structureChecked": true,
+        "licenseChecked": true,
+        "reason": "核对固定提交、可交付范围与 MIT 许可证，补充中文用途和验收示例。"
+      },
+      "maintenance": {
+        "pushedAt": "2026-11-29T09:56:40Z",
+        "archived": false
+      },
+      "guide": {
+        "purpose": "为网页制作随滚动展示的简单三维场景",
+        "inputs": [
+          "场景主题",
+          "章节进度",
+          "前端环境"
+        ],
+        "outputs": [
+          "三维页面与滚动控制"
+        ],
+        "steps": [
+          "在目标项目准备任务材料并阅读配套说明。",
+          "按原文步骤制作可单独预览的小样。",
+          "检查快滚、反向滚动及低性能设备下的降级。"
+        ],
+        "taskExample": "为网页制作随滚动展示的简单三维场景。输入：场景主题、章节进度、前端环境。交付：三维页面与滚动控制。验收：检查快滚、反向滚动及低性能设备下的降级。",
+        "example": "请读取并使用 build-threejs-scroll-worlds 完成下面的任务。配套的 5 个 Skills 已随资源提供，按原文需要的阶段调用。\n\n任务：为网页制作随滚动展示的简单三维场景。输入：场景主题、章节进度、前端环境。交付：三维页面与滚动控制。验收：检查快滚、反向滚动及低性能设备下的降级。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：三维页面与滚动控制。\n完成后检查：\n1. 检查交付项是否齐全：三维页面与滚动控制。\n2. 打开场景文件并查看预览；对照输入参考、尺寸和当前阶段检查模型、材质、灯光或动画，确认后再进入下一阶段。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+        "verification": [
+          "检查交付项是否齐全：三维页面与滚动控制。",
+          "打开场景文件并查看预览；对照输入参考、尺寸和当前阶段检查模型、材质、灯光或动画，确认后再进入下一阶段。",
+          "按上方检查结果验收；未实际执行或未生成的结果应明确标记。"
+        ],
+        "commands": []
+      },
+      "availability": {
+        "status": "available"
+      },
+      "cost": {
+        "status": "free",
+        "evidence": "原始 Skill 由 MIT 许可提供；运行宿主、素材和外部服务费用按自身环境核对。"
+      },
+      "delivery": {
+        "kind": "bundle",
+        "status": "verified",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "entrySha256": "bb36c79ff435045f57a7f3ec3f50c27d37087c2e5a5ab1b17b6ba219d3f2c091",
+        "related": [
+          "agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md",
+          "agent-skills/web-design/scroll-scrubbed-visual-sequence/SKILL.md",
+          "agent-skills/web-design/scroll-world-storytelling/SKILL.md",
+          "agent-skills/web-design/threejs/SKILL.md"
+        ],
+        "docsUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/README.md",
+        "usageVerified": true,
+        "skillPaths": [
+          "agent-skills/web-design/build-threejs-scroll-worlds/SKILL.md",
+          "agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md",
+          "agent-skills/web-design/scroll-scrubbed-visual-sequence/SKILL.md",
+          "agent-skills/web-design/scroll-world-storytelling/SKILL.md",
+          "agent-skills/web-design/threejs/SKILL.md"
+        ],
+        "filePaths": [
+          "LICENSE",
+          "README.md",
+          "agent-skills/web-design/build-threejs-scroll-worlds/SKILL.md",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/index.html",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/fonts.css",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/foreground/png/basalt-stones.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/foreground/png/garden-bush.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/foreground/png/hill.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/foreground/png/maple-leaves.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/foreground/png/pine-tree.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/foreground/png/sakura-branch.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/foreground/png/shrine-ruins.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/foreground/png/stone-lantern.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/foreground/png/tall-grass.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/foreground/png/temple-wall.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/generated/kage-approach.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/generated/kage-lantern-court.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/generated/kage-moonwater.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/generated/kage-sanmon-preview.webp",
+          "agent-skills/web-design/build-threejs-scroll-worlds/demo/secret-pathways-assets/three.min.js",
+          "agent-skills/web-design/build-threejs-scroll-worlds/references/kage-anatomy.md",
+          "agent-skills/web-design/build-threejs-scroll-worlds/references/quality-and-qa.md",
+          "agent-skills/web-design/build-threejs-scroll-worlds/references/realtime-architecture.md",
+          "agent-skills/web-design/build-threejs-scroll-worlds/references/scroll-conductor.js",
+          "agent-skills/web-design/build-threejs-scroll-worlds/references/world-bible.md",
+          "agent-skills/web-design/cinematic-scroll-storytelling/SKILL.md",
+          "agent-skills/web-design/scroll-scrubbed-visual-sequence/REFERENCES.md",
+          "agent-skills/web-design/scroll-scrubbed-visual-sequence/SKILL.md",
+          "agent-skills/web-design/scroll-scrubbed-visual-sequence/demo/PROMPT.md",
+          "agent-skills/web-design/scroll-scrubbed-visual-sequence/demo/index.html",
+          "agent-skills/web-design/scroll-world-storytelling/REFERENCES.md",
+          "agent-skills/web-design/scroll-world-storytelling/SKILL.md",
+          "agent-skills/web-design/scroll-world-storytelling/demo/html-data/PROMPT.md",
+          "agent-skills/web-design/scroll-world-storytelling/demo/html-data/index.html",
+          "agent-skills/web-design/scroll-world-storytelling/demo/index.html",
+          "agent-skills/web-design/scroll-world-storytelling/demo/threejs/PROMPT.md",
+          "agent-skills/web-design/scroll-world-storytelling/demo/threejs/assets/three.core.min.js",
+          "agent-skills/web-design/scroll-world-storytelling/demo/threejs/assets/three.module.min.js",
+          "agent-skills/web-design/scroll-world-storytelling/demo/threejs/index.html",
+          "agent-skills/web-design/scroll-world-storytelling/demo/video/PROMPT.md",
+          "agent-skills/web-design/scroll-world-storytelling/demo/video/assets/contract-flight.mp4",
+          "agent-skills/web-design/scroll-world-storytelling/demo/video/assets/contract-flight.webp",
+          "agent-skills/web-design/scroll-world-storytelling/demo/video/index.html",
+          "agent-skills/web-design/threejs/SKILL.md"
+        ],
+        "warnings": [],
+        "scopeVersion": 2,
+        "referenceRoot": "agent-skills",
+        "reason": "按入口及其递归引用整理交付范围；包含 5 个 Skills 和使用所需文件，排除无关仓库内容。",
+        "skillsRoot": "agent-skills/web-design",
+        "setup": [
+          "将“套件/”内列出的 5 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。",
+          "按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。",
+          "根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。",
+          "有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。",
+          "新开对话或重新加载 Skills，确认工具能读取 build-threejs-scroll-worlds；随后填写并发送下面的调用提示词。"
+        ],
+        "host": "可读写项目文件的 Agent Skills 宿主；按条目准备浏览器、Node.js 或 Python"
+      },
+      "usageContext": "threejs"
+    },
+    {
+      "id": "mengto-skills-add-mouse-driven-orbit",
+      "type": "skill",
+      "displayName": "三维指针环绕视角",
+      "description": "为一个浏览器三维展品加入随指针变化的环绕预览",
+      "categories": [
+        "3D 设计"
+      ],
+      "tags": [
+        "Three.js"
+      ],
+      "language": "en",
+      "publisher": "MengTo",
+      "sourceKind": "社区作者仓库",
+      "sourceUrl": "https://github.com/MengTo/Skills/tree/83a47fee32f0b6349bff1fede99257a5ef03dc93/agent-skills/web-design/add-mouse-driven-orbit",
+      "source": {
+        "repo": "MengTo/Skills",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "path": "agent-skills/web-design/add-mouse-driven-orbit",
+        "licenseFiles": [
+          "LICENSE"
+        ]
+      },
+      "license": "MIT",
+      "licenseUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/LICENSE",
+      "downloadAllowed": true,
+      "requirements": [
+        "支持 Agent Skills 的 AI 工具",
+        "可运行的 Three.js / WebGL 前端项目"
+      ],
+      "usage": "将“套件/”内列出的 3 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。\n\n按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。\n\n根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。\n\n有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。\n\n新开对话或重新加载 Skills，确认工具能读取 add-mouse-driven-orbit；随后填写并发送下面的调用提示词。",
+      "prompt": "请读取并使用 add-mouse-driven-orbit 完成下面的任务。配套的 3 个 Skills 已随资源提供，按原文需要的阶段调用。\n\n任务：为一个浏览器三维展品加入随指针变化的环绕预览。输入：模型、相机初始位置、交互范围。交付：可交互三维视角与预览。验收：检查视角边界、无指针设备体验和帧耗时。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：可交互三维视角与预览。\n完成后检查：\n1. 检查交付项是否齐全：可交互三维视角与预览。\n2. 打开场景文件并查看预览；对照输入参考、尺寸和当前阶段检查模型、材质、灯光或动画，确认后再进入下一阶段。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+      "notes": "中文示例依据固定版本整理，交付文件保持原文。运行依赖和宿主以来源为准。",
+      "verifiedAt": "2026-11-29T15:11:48.471Z",
+      "popularity": {
+        "provider": "GitHub",
+        "scope": "repository",
+        "stars": 8617,
+        "forks": 987,
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "repositoryUrl": "https://github.com/MengTo/Skills"
+      },
+      "review": {
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "sourceChecked": true,
+        "structureChecked": true,
+        "licenseChecked": true,
+        "reason": "核对固定提交、可交付范围与 MIT 许可证，补充中文用途和验收示例。"
+      },
+      "maintenance": {
+        "pushedAt": "2026-11-29T09:56:40Z",
+        "archived": false
+      },
+      "guide": {
+        "purpose": "为一个浏览器三维展品加入随指针变化的环绕预览",
+        "inputs": [
+          "模型",
+          "相机初始位置",
+          "交互范围"
+        ],
+        "outputs": [
+          "可交互三维视角与预览"
+        ],
+        "steps": [
+          "在目标项目准备任务材料并阅读配套说明。",
+          "按原文步骤制作可单独预览的小样。",
+          "检查视角边界、无指针设备体验和帧耗时。"
+        ],
+        "taskExample": "为一个浏览器三维展品加入随指针变化的环绕预览。输入：模型、相机初始位置、交互范围。交付：可交互三维视角与预览。验收：检查视角边界、无指针设备体验和帧耗时。",
+        "example": "请读取并使用 add-mouse-driven-orbit 完成下面的任务。配套的 3 个 Skills 已随资源提供，按原文需要的阶段调用。\n\n任务：为一个浏览器三维展品加入随指针变化的环绕预览。输入：模型、相机初始位置、交互范围。交付：可交互三维视角与预览。验收：检查视角边界、无指针设备体验和帧耗时。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：可交互三维视角与预览。\n完成后检查：\n1. 检查交付项是否齐全：可交互三维视角与预览。\n2. 打开场景文件并查看预览；对照输入参考、尺寸和当前阶段检查模型、材质、灯光或动画，确认后再进入下一阶段。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+        "verification": [
+          "检查交付项是否齐全：可交互三维视角与预览。",
+          "打开场景文件并查看预览；对照输入参考、尺寸和当前阶段检查模型、材质、灯光或动画，确认后再进入下一阶段。",
+          "按上方检查结果验收；未实际执行或未生成的结果应明确标记。"
+        ],
+        "commands": []
+      },
+      "availability": {
+        "status": "available"
+      },
+      "cost": {
+        "status": "free",
+        "evidence": "原始 Skill 由 MIT 许可提供；运行宿主、素材和外部服务费用按自身环境核对。"
+      },
+      "delivery": {
+        "kind": "bundle",
+        "status": "verified",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "entrySha256": "1f470eb9a8086d1083d20d9c8bc3558ad9d6e4207d9e5bedb3560d7ddac494d7",
+        "related": [
+          "agent-skills/game-development/build-game-camera-controls/SKILL.md",
+          "agent-skills/web-design/threejs/SKILL.md"
+        ],
+        "docsUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/README.md",
+        "usageVerified": true,
+        "skillPaths": [
+          "agent-skills/game-development/build-game-camera-controls/SKILL.md",
+          "agent-skills/web-design/add-mouse-driven-orbit/SKILL.md",
+          "agent-skills/web-design/threejs/SKILL.md"
+        ],
+        "filePaths": [
+          "LICENSE",
+          "README.md",
+          "agent-skills/game-development/build-game-camera-controls/SKILL.md",
+          "agent-skills/web-design/add-mouse-driven-orbit/SKILL.md",
+          "agent-skills/web-design/add-mouse-driven-orbit/demo/PROMPT.md",
+          "agent-skills/web-design/add-mouse-driven-orbit/demo/assets/card-ethos.jpg",
+          "agent-skills/web-design/add-mouse-driven-orbit/demo/assets/lexend-latin.woff2",
+          "agent-skills/web-design/add-mouse-driven-orbit/demo/assets/three.min.js",
+          "agent-skills/web-design/add-mouse-driven-orbit/demo/index.html",
+          "agent-skills/web-design/threejs/SKILL.md"
+        ],
+        "warnings": [],
+        "scopeVersion": 2,
+        "referenceRoot": "agent-skills",
+        "reason": "按入口及其递归引用整理交付范围；包含 3 个 Skills 和使用所需文件，排除无关仓库内容。",
+        "skillsRoot": "agent-skills",
+        "setup": [
+          "将“套件/”内列出的 3 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。",
+          "按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。",
+          "根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。",
+          "有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。",
+          "新开对话或重新加载 Skills，确认工具能读取 add-mouse-driven-orbit；随后填写并发送下面的调用提示词。"
+        ],
+        "host": "可读写项目文件的 Agent Skills 宿主；按条目准备浏览器、Node.js 或 Python"
+      },
+      "usageContext": "threejs"
+    },
+    {
+      "id": "mengto-skills-build-wireframe-scan-reveal",
+      "type": "skill",
+      "displayName": "三维线框扫描揭示动画",
+      "description": "为原创三维样品制作线框扫描揭示动画",
+      "categories": [
+        "3D 设计"
+      ],
+      "tags": [
+        "Three.js"
+      ],
+      "language": "en",
+      "publisher": "MengTo",
+      "sourceKind": "社区作者仓库",
+      "sourceUrl": "https://github.com/MengTo/Skills/tree/83a47fee32f0b6349bff1fede99257a5ef03dc93/agent-skills/web-design/build-wireframe-scan-reveal",
+      "source": {
+        "repo": "MengTo/Skills",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "path": "agent-skills/web-design/build-wireframe-scan-reveal",
+        "licenseFiles": [
+          "LICENSE"
+        ]
+      },
+      "license": "MIT",
+      "licenseUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/LICENSE",
+      "downloadAllowed": true,
+      "requirements": [
+        "支持 Agent Skills 的 AI 工具",
+        "可运行的 Three.js / WebGL 前端项目"
+      ],
+      "usage": "将“套件/”内列出的 3 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。\n\n按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。\n\n根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。\n\n有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。\n\n新开对话或重新加载 Skills，确认工具能读取 build-wireframe-scan-reveal；随后填写并发送下面的调用提示词。",
+      "prompt": "请读取并使用 build-wireframe-scan-reveal 完成下面的任务。配套的 3 个 Skills 已随资源提供，按原文需要的阶段调用。\n\n任务：为原创三维样品制作线框扫描揭示动画。输入：三维模型、揭示顺序、色板。交付：含线框扫描效果的网页样例。验收：检查扫描边缘、遮挡与效果关闭后的显示。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：含线框扫描效果的网页样例。\n完成后检查：\n1. 检查交付项是否齐全：含线框扫描效果的网页样例。\n2. 打开场景文件并查看预览；对照输入参考、尺寸和当前阶段检查模型、材质、灯光或动画，确认后再进入下一阶段。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+      "notes": "中文示例依据固定版本整理，交付文件保持原文。运行依赖和宿主以来源为准。",
+      "verifiedAt": "2026-11-29T15:11:48.471Z",
+      "popularity": {
+        "provider": "GitHub",
+        "scope": "repository",
+        "stars": 8617,
+        "forks": 987,
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "repositoryUrl": "https://github.com/MengTo/Skills"
+      },
+      "review": {
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "sourceChecked": true,
+        "structureChecked": true,
+        "licenseChecked": true,
+        "reason": "核对固定提交、可交付范围与 MIT 许可证，补充中文用途和验收示例。"
+      },
+      "maintenance": {
+        "pushedAt": "2026-11-29T09:56:40Z",
+        "archived": false
+      },
+      "guide": {
+        "purpose": "为原创三维样品制作线框扫描揭示动画",
+        "inputs": [
+          "三维模型",
+          "揭示顺序",
+          "色板"
+        ],
+        "outputs": [
+          "含线框扫描效果的网页样例"
+        ],
+        "steps": [
+          "在目标项目准备任务材料并阅读配套说明。",
+          "按原文步骤制作可单独预览的小样。",
+          "检查扫描边缘、遮挡与效果关闭后的显示。"
+        ],
+        "taskExample": "为原创三维样品制作线框扫描揭示动画。输入：三维模型、揭示顺序、色板。交付：含线框扫描效果的网页样例。验收：检查扫描边缘、遮挡与效果关闭后的显示。",
+        "example": "请读取并使用 build-wireframe-scan-reveal 完成下面的任务。配套的 3 个 Skills 已随资源提供，按原文需要的阶段调用。\n\n任务：为原创三维样品制作线框扫描揭示动画。输入：三维模型、揭示顺序、色板。交付：含线框扫描效果的网页样例。验收：检查扫描边缘、遮挡与效果关闭后的显示。\n输入资料：{{输入资料}}\n具体要求：{{具体要求}}\n\n请先确认所需工具已连接、输入齐全，再按 Skill 原文步骤执行。\n交付：含线框扫描效果的网页样例。\n完成后检查：\n1. 检查交付项是否齐全：含线框扫描效果的网页样例。\n2. 打开场景文件并查看预览；对照输入参考、尺寸和当前阶段检查模型、材质、灯光或动画，确认后再进入下一阶段。\n3. 按上方检查结果验收；未实际执行或未生成的结果应明确标记。",
+        "verification": [
+          "检查交付项是否齐全：含线框扫描效果的网页样例。",
+          "打开场景文件并查看预览；对照输入参考、尺寸和当前阶段检查模型、材质、灯光或动画，确认后再进入下一阶段。",
+          "按上方检查结果验收；未实际执行或未生成的结果应明确标记。"
+        ],
+        "commands": []
+      },
+      "availability": {
+        "status": "available"
+      },
+      "cost": {
+        "status": "free",
+        "evidence": "原始 Skill 由 MIT 许可提供；运行宿主、素材和外部服务费用按自身环境核对。"
+      },
+      "delivery": {
+        "kind": "bundle",
+        "status": "verified",
+        "ref": "83a47fee32f0b6349bff1fede99257a5ef03dc93",
+        "checkedAt": "2026-11-29T15:11:48.471Z",
+        "entrySha256": "daaa8ef15435580ae7934fb1c9d8797d2d71038b90be707e3edd49e9c8c1cb54",
+        "related": [
+          "agent-skills/web-design/animation-on-scroll/SKILL.md",
+          "agent-skills/web-design/technical-wireframe-info-layout/SKILL.md"
+        ],
+        "docsUrl": "https://github.com/MengTo/Skills/blob/83a47fee32f0b6349bff1fede99257a5ef03dc93/README.md",
+        "usageVerified": true,
+        "skillPaths": [
+          "agent-skills/web-design/animation-on-scroll/SKILL.md",
+          "agent-skills/web-design/build-wireframe-scan-reveal/SKILL.md",
+          "agent-skills/web-design/technical-wireframe-info-layout/SKILL.md"
+        ],
+        "filePaths": [
+          "LICENSE",
+          "README.md",
+          "agent-skills/web-design/animation-on-scroll/SKILL.md",
+          "agent-skills/web-design/build-wireframe-scan-reveal/SKILL.md",
+          "agent-skills/web-design/build-wireframe-scan-reveal/demo/PROMPT.md",
+          "agent-skills/web-design/build-wireframe-scan-reveal/demo/assets/card-ethos.jpg",
+          "agent-skills/web-design/build-wireframe-scan-reveal/demo/assets/lexend-latin.woff2",
+          "agent-skills/web-design/build-wireframe-scan-reveal/demo/assets/three.min.js",
+          "agent-skills/web-design/build-wireframe-scan-reveal/demo/index.html",
+          "agent-skills/web-design/technical-wireframe-info-layout/SKILL.md"
+        ],
+        "warnings": [],
+        "scopeVersion": 2,
+        "referenceRoot": "agent-skills",
+        "reason": "按入口及其递归引用整理交付范围；包含 3 个 Skills 和使用所需文件，排除无关仓库内容。",
+        "skillsRoot": "agent-skills/web-design",
+        "setup": [
+          "将“套件/”内列出的 3 个 Skill 的完整目录安装到所用 AI 工具的 Skills 目录，保留原目录名称、脚本和参考资料；单文档则按该工具的单文档导入方式使用。",
+          "按资源列出的 Skill 目录安装或让 AI 读取 SKILL.md，保留内部 references、scripts 和 assets 的相对路径；仅加入个人库不会安装运行依赖。",
+          "根据任务安装原文要求的依赖，并使用自己的项目、素材和目标环境；3D 条目主要面向浏览器中的 Three.js/WebGL，不等同于 Blender 自动建模插件。",
+          "有配套目录时一并保留；原文中的可选风格推荐不代表当前任务必须全部安装。先完成小样，再按原文验收。",
+          "新开对话或重新加载 Skills，确认工具能读取 build-wireframe-scan-reveal；随后填写并发送下面的调用提示词。"
+        ],
+        "host": "可读写项目文件的 Agent Skills 宿主；按条目准备浏览器、Node.js 或 Python"
+      },
+      "usageContext": "threejs"
     }
   ],
   "categories": [

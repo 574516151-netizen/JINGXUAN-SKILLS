@@ -1,7 +1,7 @@
 const fs=require('node:fs/promises'),path=require('node:path'),https=require('node:https');
 const policy=require('../electron/engine/github-hot-policy');
 const {enrich}=require('../electron/engine/github-hot-guides');
-const {prepare:prepareGuides,newState,cached:cachedGuide,CONTENT}=require('./github-hot-guide-queue.cjs'),{createCompleter}=require('./github-hot-guide-ai.cjs'),{assertPublished,isReady,pendingItem,isUnfinished}=require('../electron/engine/github-hot-admission');
+const {prepare:prepareGuides,newState,cached:cachedGuide,CONTENT}=require('./github-hot-guide-queue.cjs'),{createCompleter}=require('./github-hot-guide-ai.cjs'),{assertPublished,isReady,pendingItem,isUnfinished,reviewedGuides}=require('../electron/engine/github-hot-admission');
 const {summarize}=require('../electron/engine/github-hot-status');
 const DAY=86400000;
 function request(url,{token='',accept='application/vnd.github+json',maxBytes=4*1024*1024,redirects=3}={}){
@@ -42,24 +42,53 @@ function normalize(repo,editorial,readme,now){const custom=editorial[repo.full_n
  for(const key of ['scenarios','usage','requirements','quickStart'])if(custom[key])item[key]=custom[key];
  return item;}
 function metricFor(repo,snapshots,now,trending){const target=Date.parse(now)-policy.WEEK_MS,candidates=snapshots.filter(s=>Math.abs(Date.parse(s.at)-target)<=policy.SNAPSHOT_TOLERANCE_MS&&Number.isSafeInteger(s.stars?.[repo.id])&&s.stars[repo.id]>=0);candidates.sort((a,b)=>Math.abs(Date.parse(a.at)-target)-Math.abs(Date.parse(b.at)-target)||Date.parse(a.at)-Date.parse(b.at));if(candidates.length)return {delta:Math.max(0,repo.stars-candidates[0].stars[repo.id]),metric:'snapshot',observedAt:now,periodStart:candidates[0].at,periodEnd:now};return trending.find(x=>x.id===repo.id)||null;}
-function guideTargets(items,metrics,pending={}){const eligible=new Set(items.map(i=>i.id));return [...new Set([...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX).map(r=>r.id).concat(items.filter(r=>metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX).map(r=>r.id),Object.keys(pending).filter(id=>eligible.has(id))))];}
+function guideTargets(items,metrics,pending={}){const eligible=new Set(items.map(i=>i.id));return [...new Set([...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.STAR_MAX).map(r=>r.id).concat(items.filter(r=>metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX).map(r=>r.id),Object.keys(pending).filter(id=>eligible.has(id))))];}
 function guidePriorities(items,metrics,previous){
- const stars=[...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX);
+ const stars=[...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.STAR_MAX);
  const weekly=items.filter(r=>metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX);
- const prior={stars:new Map(previous?.boards?.stars?.map(x=>[x.id,x])||[]),weekly:new Map(previous?.boards?.weekly?.map(x=>[x.id,x])||[])};
+ const prior={stars:new Map(previous?policy.starRows(previous).map(x=>[x.id,x]):[]),weekly:new Map(previous?.boards?.weekly?.map(x=>[x.id,x])||[])};
  // Keep the current edition's new entries prioritized during later daily runs,
  // rather than losing their priority immediately after publishing the edition.
  const priorities={};if(previous)for(const [kind,rows]of [['stars',stars],['weekly',weekly]])for(const item of rows)if(!prior[kind].has(item.id)||prior[kind].get(item.id).change===null)priorities[item.id]=1;
  for(const item of weekly.slice(0,30))priorities[item.id]=0;
  return priorities;
 }
+async function fetchEligibleRepositories(fetch, token) {
+ const search = async (range, page) => {
+  const query=encodeURIComponent('stars:'+range+' archived:false fork:false');
+  const data=JSON.parse((await fetch('https://api.github.com/search/repositories?q='+query+'&sort=stars&order=desc&per_page=100&page='+page,{token})).toString());
+  if(data.incomplete_results||!Array.isArray(data.items)||!Number.isInteger(data.total_count)||data.total_count<0)throw Error('GitHub 搜索结果不完整，保留原榜单');
+  return data;
+ };
+ const read = async (min,max) => {
+  const first=await search(max===undefined?'>'+policy.THRESHOLD:min+'..'+max,1);
+  if(first.total_count>1000){
+   const upper=max??first.items[0]?.stargazers_count;
+   if(!Number.isSafeInteger(upper)||upper<=min)throw Error('同星级候选超出 GitHub 查询上限，保留原榜单');
+   const middle=Math.floor((min+upper)/2);
+   return (await read(middle+1,upper)).concat(await read(min,middle));
+  }
+  const rows=[...first.items],range=max===undefined?'>'+policy.THRESHOLD:min+'..'+max;
+  for(let page=2;page<=Math.ceil(first.total_count/100);page++)rows.push(...(await search(range,page)).items);
+  if(rows.length<first.total_count)throw Error('候选采集不完整，保留原榜单');
+  return rows;
+ };
+ const repos=await read(policy.THRESHOLD+1);
+ return [...new Map(repos.filter(r=>r.stargazers_count>policy.THRESHOLD&&!r.archived&&!r.fork&&!r.disabled).map(r=>[r.full_name.toLowerCase(),r])).values()];
+}
+function expandStars(items,previous,used) {
+ const sorted=[...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id));
+ const all=policy.boardRows(sorted,previous?policy.starRows(previous):[],null,policy.STAR_MAX);
+ const stars=all.slice(0,policy.MAX),rows=all.slice(policy.MAX),byId=new Map(sorted.map(x=>[x.id,x]));
+ const base=new Set([...used,...stars.map(r=>r.id)]);
+ return {stars,highStars:{limit:policy.STAR_MAX,rows,items:rows.filter(r=>!base.has(r.id)).map(r=>byId.get(r.id))}};
+}
 async function collect({directory,editorialFile,token='',publish=false,now=new Date().toISOString(),fetch=request,complete,aiConfig,aiKeys,maxGuideCompletions=6,retryPending=false}){
  if(!Number.isInteger(maxGuideCompletions)||maxGuideCompletions<0||maxGuideCompletions>1000)throw Error('单轮补全数量无效');
  await fs.mkdir(directory,{recursive:true});const read=async(name,fallback)=>{try{return JSON.parse(await fs.readFile(path.join(directory,name),'utf8'));}catch(e){if(e.code==='ENOENT')return fallback;throw e;}};
  const guideState=await read('github-hot-guide-state.json',newState());guideState.drafts??={};for(const [key,d]of Object.entries(guideState.drafts))if(!d?.savedAt||Date.parse(now)-Date.parse(d.savedAt)>7*DAY)delete guideState.drafts[key];
  const old=await read('github-hot.json',null),state=await read('github-hot-state.json',{snapshots:[],readmes:{}}),editorial=JSON.parse(await fs.readFile(editorialFile,'utf8'));if(old)policy.validateFeed(old);
- const repos=[];let total=0;for(let page=1;page<=10;page++){const data=JSON.parse((await fetch('https://api.github.com/search/repositories?q='+encodeURIComponent('stars:>'+policy.THRESHOLD+' archived:false fork:false')+'&sort=stars&order=desc&per_page=100&page='+page,{token})).toString());if(data.incomplete_results||!Array.isArray(data.items)||!Number.isInteger(data.total_count))throw Error('GitHub 搜索结果不完整，保留原榜单');total=data.total_count;if(total>1000)throw Error('候选超过搜索上限，需要拆分查询后才能发布');repos.push(...data.items);if(repos.length>=total)break;}
- const eligible=[...new Map(repos.filter(r=>r.stargazers_count>policy.THRESHOLD&&!r.archived&&!r.fork&&!r.disabled).map(r=>[r.full_name.toLowerCase(),r])).values()];if(repos.length<total)throw Error('候选采集不完整');
+ const eligible=await fetchEligibleRepositories(fetch,token);
  let trending=[],trendingError='';try{trending=parseTrending((await fetch('https://github.com/trending?since=weekly',{accept:'text/html'})).toString(),now);}catch(_){trendingError='GitHub 周榜暂不可用；只使用已积累的七天快照';}
  const snapshots=state.snapshots.filter(s=>Date.parse(now)-Date.parse(s.at)<45*DAY&&Date.parse(s.at)<Date.parse(now)-12*3600000);snapshots.push({at:now,stars:Object.fromEntries(eligible.map(r=>[r.full_name.toLowerCase(),r.stargazers_count]))});
  const beijing=new Date(Date.parse(now)+8*3600000),editionDate=beijing.toISOString().slice(0,10),monday=beijing.getUTCDay()===1,policyChanged=old&&(old.thresholdExclusive!==policy.THRESHOLD||old.maxItems!==policy.MAX||old.guidePolicyVersion!==3||(old.weeklyPolicyVersion||1)!==policy.WEEKLY_POLICY_VERSION);
@@ -73,17 +102,45 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
  if(aiKeys===undefined){try{aiKeys=JSON.parse(process.env.COCKPIT_HOT_GUIDE_KEYS||'{}');}catch(_){throw Error('中文补全凭据配置异常');}}
  if(process.env.COCKPIT_GEMINI_API_KEY)aiKeys={...aiKeys,gemini:process.env.COCKPIT_GEMINI_API_KEY};
  const completer=complete||(aiConfig?.enabled&&Object.keys(aiKeys).length?createCompleter({providers:aiConfig.providers,keys:aiKeys,budget:guideState.budget,drafts:guideState.drafts}):undefined);
- const prepared=await prepareGuides({items:allItems,targets,priorities,state:guideState,complete:completer,now,maxPerRun:maxGuideCompletions,checkpoint:value=>atomic(path.join(directory,'github-hot-guide-state.json'),value)}),items=allItems.map(item=>prepared.items.find(r=>r.id===item.id)||pendingItem(item,guideState.pending[item.id],now)).filter(Boolean);
+ const retainGuide = reviewedGuides(old);
+ const prepared=await prepareGuides({items:allItems,targets,priorities,state:guideState,complete:completer,now,maxPerRun:maxGuideCompletions,checkpoint:value=>atomic(path.join(directory,'github-hot-guide-state.json'),value)});
+ const preparedById = new Map(prepared.items.map(item => [item.id,item]));
+ const items = allItems.flatMap(item => {
+  const approved = preparedById.get(item.id);
+  if (approved) return [approved];
+  const pending = pendingItem(item,guideState.pending[item.id],now);
+  return pending ? [retainGuide(pending)] : [];
+ });
  const updateStatus=summarize(guideState,now);
- if(old){old.guidePolicyVersion=3;old.updateStatus=updateStatus;old.generatedAt=now;for(const e of old.editions)for(let n=0;n<e.items.length;n++){const item=e.items[n];if(!isUnfinished(item))continue;const current=allItems.find(r=>r.id===item.id)||item,ready=cachedGuide(current,guideState);if(isReady(ready)){const replacement={...item,...Object.fromEntries(['description','readmeExcerpt','readmeUrl','readmeFetchedAt',...CONTENT].map(k=>[k,ready[k]]))};delete replacement.publication;e.items[n]=replacement;}}old.guidePolicyVersion=3;await atomic(path.join(directory,'github-hot.json'),policy.validateFeed(old));}
+ if (old) {
+  old.guidePolicyVersion=3;old.updateStatus=updateStatus;old.generatedAt=now;
+  const currentById = new Map(allItems.map(item => [item.id,item]));
+  for (const edition of old.editions) {
+   const update = item => {
+    if (!isUnfinished(item)) return item;
+    const ready = cachedGuide(currentById.get(item.id) || item,guideState);
+    if (!isReady(ready)) return retainGuide(item);
+    const { publication, previousGuide, ...replacement } = item;
+    for (const key of ['description','readmeExcerpt','readmeUrl','readmeFetchedAt',...CONTENT]) replacement[key] = ready[key];
+    return replacement;
+   };
+   edition.items = edition.items.map(update);
+   if (edition.highStars) edition.highStars.items=edition.highStars.items.map(update);
+   const records=policy.editionItems(edition);
+   if (Number.isInteger(edition.guideReadyCount)) edition.guideReadyCount = records.filter(isReady).length;
+   if (Number.isInteger(edition.guidePendingCount)) edition.guidePendingCount = records.filter(isUnfinished).length;
+  }
+  await atomic(path.join(directory,'github-hot.json'),policy.validateFeed(old));
+ }
  await atomic(path.join(directory,'github-hot-guide-state.json'),guideState);
  await atomic(path.join(directory,'github-hot-state.json'),{snapshots,readmes});
  if(!shouldPublish||!items.length)return {published:false,candidates:allItems.length,ready:prepared.items.length,pending:prepared.pendingCount,completed:prepared.completed,reason:!items.length?'awaiting-complete-chinese-guides':'edition-preserved'};
 
- const stars=policy.boardRows([...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)),previous?.boards.stars),weeklyItems=items.filter(r=>metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)),weekly=policy.boardRows(weeklyItems,previous?.boards.weekly,r=>metrics.get(r.id));
- const used=new Set([...stars,...weekly].map(r=>r.id)),edition={id:editionId,thresholdExclusive:policy.THRESHOLD,publishedAt:now,windowStart:new Date(Date.parse(now)-7*DAY).toISOString(),windowEnd:now,candidateCount:allItems.length,guideReadyCount:items.filter(isReady).length,guidePendingCount:prepared.pendingCount,coverage:'GitHub 搜索中 Star > '+policy.THRESHOLD+'、非 Fork、未归档的公开仓库。每榜最多 '+policy.MAX+' 项；不足显示实际数量。满足基础收录条件即先展示；中文介绍未完成时标注中文介绍未补齐，只提供官方原文和来源链接，核对通过后更新。周热榜只包含可验证七天增长的项目，不代表 GitHub 官方全球 Top'+policy.MAX+'。',weeklyNote:'周增长优先使用最接近七天的真实 Star 快照，允许采集时刻偏差 ±12 小时，并逐项展示实际起止时间；净增下降按 0 展示。缺少合格快照时采用 GitHub 周榜页面的 stars this week。'+(trendingError?' '+trendingError:'')+(readmeFailures?' 部分 README 暂不可用，保留原文入口。':''),items:items.filter(r=>used.has(r.id)),boards:{stars,weekly}};
+ const weeklyItems=items.filter(r=>metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)),weekly=policy.boardRows(weeklyItems,previous?.boards.weekly,r=>metrics.get(r.id));
+ const {stars,highStars}=expandStars(items,previous,weekly.map(row=>row.id));
+ const used=new Set([...stars,...weekly].map(r=>r.id)),edition={id:editionId,thresholdExclusive:policy.THRESHOLD,publishedAt:now,windowStart:new Date(Date.parse(now)-7*DAY).toISOString(),windowEnd:now,candidateCount:allItems.length,guideReadyCount:items.filter(isReady).length,guidePendingCount:prepared.pendingCount,coverage:'GitHub 搜索中 Star > '+policy.THRESHOLD+'、非 Fork、未归档的公开仓库。高星榜最多 '+policy.STAR_MAX+' 项，周榜最多 '+policy.MAX+' 项，不足显示实际数量。原文更新后，已核对的中文导读保留供参考。周热榜只包含可验证七天增长的项目，不代表 GitHub 官方全球 Top'+policy.MAX+'。',weeklyNote:'周增长优先使用最接近七天的真实 Star 快照，允许采集时刻偏差 ±12 小时，并逐项展示实际起止时间；净增下降按 0 展示。缺少合格快照时采用 GitHub 周榜页面的 stars this week。'+(trendingError?' '+trendingError:'')+(readmeFailures?' 部分 README 暂不可用，保留原文入口。':''),items:items.filter(r=>used.has(r.id)),boards:{stars,weekly},highStars};
  const feed={schemaVersion:1,guidePolicyVersion:3,weeklyPolicyVersion:policy.WEEKLY_POLICY_VERSION,updateStatus,thresholdExclusive:policy.THRESHOLD,maxItems:policy.MAX,generatedAt:now,editions:[edition,...(old?.editions||[]).map(e=>({...e,thresholdExclusive:e.thresholdExclusive??old.thresholdExclusive}))].slice(0,12)};policy.validateFeed(feed);assertPublished(feed);
- await atomic(path.join(directory,'github-hot.json'),feed);return {published:true,candidates:allItems.length,stars:stars.length,weekly:weekly.length,ready:prepared.items.length,pending:prepared.pendingCount,completed:prepared.completed,readmeFailures};
+ await atomic(path.join(directory,'github-hot.json'),feed);return {published:true,candidates:allItems.length,stars:stars.length+highStars.rows.length,weekly:weekly.length,ready:prepared.items.length,pending:prepared.pendingCount,completed:prepared.completed,readmeFailures};
 }
 async function atomic(file,value){
  const pending=file+'.tmp';
@@ -96,5 +153,5 @@ async function atomic(file,value){
   }
  }
 }
-module.exports={collect,parseTrending,metricFor,normalize,categoryFor,request,plainReadme,guideTargets,guidePriorities};
+module.exports={collect,parseTrending,metricFor,normalize,categoryFor,request,plainReadme,guideTargets,guidePriorities,fetchEligibleRepositories,expandStars};
 if(require.main===module){const args=process.argv.slice(2),value=key=>args[args.indexOf(key)+1];collect({directory:path.resolve(args.includes('--directory')?value('--directory'):'catalog/github-hot-data'),editorialFile:path.resolve(args.includes('--editorial')?value('--editorial'):'catalog/github-hot-editorial.json'),token:process.env.GITHUB_TOKEN||'',publish:args.includes('--publish'),retryPending:args.includes('--retry-guides'),maxGuideCompletions:args.includes('--collect-only')?0:6}).then(result=>console.log(JSON.stringify(result))).catch(error=>{console.error(error.message);process.exitCode=1;});}

@@ -2,8 +2,8 @@
 const assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=require('node:path'),os=require('node:os');
 const {isReady,sourceHash,isLimited,isPending}=require('../electron/engine/github-hot-admission'),{collect}=require('../scripts/github-hot-collect.cjs'),{complete}=require('./helpers/github-hot-fixture.cjs'),policy=require('../electron/engine/github-hot-policy');
 (async()=>{const root=await fs.mkdtemp(path.join(os.tmpdir(),'hot-guide-public-'));try{
- const candidates=Array.from({length:502},(_,i)=>({id:'fixture/candidate-'+i,stars:90000-i})),targets=require('../scripts/github-hot-collect.cjs').guideTargets(candidates,new Map(),{'fixture/candidate-501':{attempts:1},'fixture/no-longer-eligible':{attempts:1}});assert.equal(targets.length,501);assert(targets.includes('fixture/candidate-501'));assert(!targets.includes('fixture/no-longer-eligible'));
- const metrics=new Map(candidates.map((x,i)=>[x.id,{delta:1000-i}])),previous={boards:{stars:candidates.slice(0,499).map(x=>({id:x.id})),weekly:candidates.slice(0,499).map(x=>({id:x.id}))}},priorities=require('../scripts/github-hot-collect.cjs').guidePriorities(candidates,metrics,previous);assert(candidates.slice(0,30).every(x=>priorities[x.id]===0));assert.equal(priorities[candidates[499].id],1);assert.equal(priorities[candidates[498].id],undefined);assert.equal(priorities[candidates[501].id],undefined);
+ const candidates=Array.from({length:1002},(_,i)=>({id:'fixture/candidate-'+i,stars:90000-i})),targets=require('../scripts/github-hot-collect.cjs').guideTargets(candidates,new Map(),{'fixture/candidate-1001':{attempts:1},'fixture/no-longer-eligible':{attempts:1}});assert.equal(targets.length,1001);assert(targets.includes('fixture/candidate-1001'));assert(!targets.includes('fixture/no-longer-eligible'));
+ const metrics=new Map(candidates.map((x,i)=>[x.id,{delta:1002-i}])),previous={boards:{stars:candidates.slice(0,499).map(x=>({id:x.id})),weekly:candidates.slice(0,499).map(x=>({id:x.id}))}},priorities=require('../scripts/github-hot-collect.cjs').guidePriorities(candidates,metrics,previous);assert(candidates.slice(0,30).every(x=>priorities[x.id]===0));assert.equal(priorities[candidates[499].id],1);assert.equal(priorities[candidates[498].id],undefined);assert.equal(priorities[candidates[1001].id],undefined);
  previous.boards.weekly[498].change=null;assert.equal(require('../scripts/github-hot-collect.cjs').guidePriorities(candidates,metrics,previous)[candidates[498].id],1);
  const now='2026-10-18T02:00:00Z',editorialFile=path.join(root,'editorial.json');await fs.writeFile(editorialFile,'{}');
  const rows=[0,1].map(i=>({full_name:'fixture/admission-'+i,description:'Drawing library for converting vector images into editable shapes and labels.',stargazers_count:100000-i,forks_count:1,topics:['drawing'],archived:false,fork:false,pushed_at:now}));
@@ -30,5 +30,37 @@ const {isReady,sourceHash,isLimited,isPending}=require('../electron/engine/githu
  assert.deepEqual(attempted,[stalled.id,stalled.id,stalled.id,queued.id]);
  const resumed=await prepare({...params,now:'2026-10-25T02:00:00Z',complete:async (item,time)=>complete(item,time)});
  assert.equal(resumed.completed,1);assert(!queue.pending[stalled.id]);
+ const fallbackDirectory=path.join(root,'retained-guide');
+ readmeSuffix='';
+ const original=await collect({directory:fallbackDirectory,editorialFile,fetch,now,publish:true,complete});
+ assert.equal(original.completed,2);
+ const refetched=path.join(fallbackDirectory,'github-hot-state.json');
+ const emptyReadmes=JSON.parse(await fs.readFile(refetched,'utf8'));emptyReadmes.readmes={};await fs.writeFile(refetched,JSON.stringify(emptyReadmes));
+ readmeSuffix=' Official example was revised with additional usage notes.';
+ const newDate='2026-10-20T02:00:00Z';
+ await collect({directory:fallbackDirectory,editorialFile,fetch,now:newDate,publish:true,maxGuideCompletions:0,complete});
+ const fallbackFile=path.join(fallbackDirectory,'github-hot.json');
+ const retained=policy.validateFeed(JSON.parse(await fs.readFile(fallbackFile,'utf8')));
+ const current=retained.editions[0].items[0], previousEditionItem=retained.editions[1].items[0];
+ assert(isPending(current));assert(!current.guide);assert.equal(current.previousGuide.summary,previousEditionItem.summary);
+ assert.notEqual(current.readmeExcerpt,current.previousGuide.readmeExcerpt);
+ const invalid=structuredClone(retained);invalid.editions[0].items[0].previousGuide.id='fixture/unrelated';
+ assert.throws(()=>policy.validateFeed(invalid),/旧版中文导读无效/);
+ await collect({directory:fallbackDirectory,editorialFile,fetch,now:'2026-10-21T02:00:00Z',complete});
+ const approved=policy.validateFeed(JSON.parse(await fs.readFile(fallbackFile,'utf8'))).editions[0];
+ assert(approved.items.every(isReady));assert(approved.items.every(item=>!item.previousGuide));
+ assert.deepEqual(approved.boards,retained.editions[0].boards);
+ const {expandStars,fetchEligibleRepositories}=require('../scripts/github-hot-collect.cjs');
+ const expanded=expandStars(candidates,null,[candidates[510].id]);
+ assert.equal(expanded.stars.length,500);assert.equal(expanded.highStars.rows.length,500);
+ assert.equal(expanded.highStars.rows.at(-1).rank,1000);assert.equal(expanded.highStars.items.length,499);
+ const githubRows=candidates.map((item,i)=>({full_name:item.id,stargazers_count:100000-i*30}));
+ const fetched=await fetchEligibleRepositories(async url=>{
+  const params=new URL(url).searchParams, [min,max]=params.get('q').match(/stars:(?:>(\d+)|(\d+)\.\.(\d+))/).slice(1).filter(Boolean).map(Number);
+  const rows=githubRows.filter(row=>max?row.stargazers_count>=min&&row.stargazers_count<=max:row.stargazers_count>min);
+  const start=(Number(params.get('page'))-1)*100;
+  return Buffer.from(JSON.stringify({total_count:rows.length,items:rows.slice(start,start+100)}));
+ },'');
+ assert.equal(fetched.length,1002);assert.deepEqual(new Set(fetched.map(row=>row.full_name)),new Set(candidates.map(row=>row.id)));
  console.log('Pending-first publication: source-only projects visible for queued/all failure reasons, retry completed, source cache reused, old ranks retained.');
  }finally{assert.equal(path.dirname(root),os.tmpdir());await fs.rm(root,{recursive:true,force:true});}})().catch(e=>{console.error(e);process.exitCode=1;});

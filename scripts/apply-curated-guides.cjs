@@ -5,11 +5,15 @@ function build(item,draft,now){
  const result={...item,summary:draft.summary,usage:draft.purpose,scenarios:draft.scenarios,requirements:draft.requirements,quickStart:draft.steps.map((s,i)=>(i+1)+'. '+s).join('\n'),guide,editorialStatus:'中文导读 · 官方原文已核对'};delete result.publication;
  const issues=problems(result);if(issues.length)throw Error(item.id+': '+issues.join(', '));policy.validateRepo(result);return result;
 }
-function apply({directory,sourceDirectory,drafts,batch,write=false,cacheUnpublished=false,aliases=[],now=new Date().toISOString()}){
+function apply({directory,sourceDirectory,drafts,batch,write=false,cacheUnpublished=false,preserveReviewed=false,aliases=[],now=new Date().toISOString()}){
  const files=['github-hot.json','github-hot-guide-state.json','github-hot-state.json','github-hot-curation-audit.json'],before=Object.fromEntries(files.map(n=>[n,fs.existsSync(path.join(directory,n))?fs.readFileSync(path.join(directory,n)):null]));
  const feed=JSON.parse(before[files[0]]),state=JSON.parse(before[files[1]]),raw=JSON.parse(before[files[2]]),audit=before[files[3]]?JSON.parse(before[files[3]]):{schemaVersion:1,batches:[]},boards=JSON.stringify(feed.editions.map(e=>e.boards)),results=[];
  for(const draft of drafts){const input=JSON.parse(fs.readFileSync(path.join(sourceDirectory,draft.id.replaceAll('/','--')+'.source.json')));if(input.id!==draft.id)throw Error('Source identity mismatch');const result=build(input,draft,now),content=Object.fromEntries(CONTENT.map(k=>[k,result[k]]));let copies=0;
-  for(const edition of feed.editions)for(let i=0;i<edition.items.length;i++)if(edition.items[i].id===draft.id){const old=edition.items[i];edition.items[i]={...old,...Object.fromEntries(['description','readmeExcerpt','readmeUrl','readmeFetchedAt',...CONTENT].map(k=>[k,result[k]]))};delete edition.items[i].publication;copies++;}
+  for(const edition of feed.editions)for(const items of [edition.items,edition.highStars?.items||[]]){
+   const i=items.findIndex(item=>item.id===draft.id);if(i<0)continue;
+   const {publication,previousGuide,...old}=items[i];if(preserveReviewed&&isReady(old))continue;
+   items[i]={...old,...Object.fromEntries(['description','readmeExcerpt','readmeUrl','readmeFetchedAt',...CONTENT].map(k=>[k,result[k]]))};copies++;
+  }
   if(!copies&&!cacheUnpublished)throw Error('Project absent from published editions: '+draft.id);
   state.guides[draft.id]={sourceHash:sourceHash(result),completedAt:now,content};delete state.pending[draft.id];for(const key of Object.keys(state.drafts||{}))if(key.startsWith(draft.id+'|'))delete state.drafts[key];
   raw.readmes[draft.id]={text:result.readmeExcerpt,url:result.readmeUrl,fetchedAt:result.readmeFetchedAt};results.push({id:draft.id,sourceHash:sourceHash(result),editionCopies:copies});
@@ -17,10 +21,10 @@ function apply({directory,sourceDirectory,drafts,batch,write=false,cacheUnpublis
  const retiredAliases=[];
  for(const alias of aliases){
   if(!policy.repoPattern.test(alias.from)||!policy.repoPattern.test(alias.to)||alias.from===alias.to||!results.some(r=>r.id===alias.to)||alias.evidenceUrl!=='https://api.github.com/repos/'+alias.from||!Number.isFinite(Date.parse(alias.checkedAt)))throw Error('Invalid or unreviewed repository alias');
-  if(feed.editions.some(e=>e.items.some(r=>r.id===alias.from)))throw Error('Published alias needs a separate migration: '+alias.from);
+  if(feed.editions.some(e=>policy.editionItems(e).some(r=>r.id===alias.from)))throw Error('Published alias needs a separate migration: '+alias.from);
   delete state.pending[alias.from];for(const key of Object.keys(state.drafts||{}))if(key.startsWith(alias.from+'|'))delete state.drafts[key];retiredAliases.push(alias);
  }
- for(const edition of feed.editions){edition.guideReadyCount=edition.items.filter(isReady).length;edition.guidePendingCount=edition.items.length-edition.guideReadyCount;}
+ for(const edition of feed.editions){const records=policy.editionItems(edition);edition.guideReadyCount=records.filter(isReady).length;edition.guidePendingCount=records.length-edition.guideReadyCount;}
  feed.generatedAt=now;feed.updateStatus=summarize(state,now);if(JSON.stringify(feed.editions.map(e=>e.boards))!==boards)throw Error('Historical rankings changed');policy.validateFeed(feed);
  audit.batches=[...new Map(audit.batches.filter(entry=>entry.batch!==batch).map(entry=>[entry.batch,entry])).values()];
  audit.batches.push({batch,reviewedAt:now,method:'source-reading-and-structure-check',projects:results,...(retiredAliases.length?{retiredAliases}:{})});

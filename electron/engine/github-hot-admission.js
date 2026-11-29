@@ -31,6 +31,34 @@ function isLimited(item){const p=item.publication;return p?.status==='rate-limit
 const PENDING_SUMMARY='中文介绍未补齐 · 请查看官方原文';
 function isPending(item){const p=item.publication;return p?.status==='pending'&&typeof p.reason==='string'&&/^[a-z0-9-]{1,80}$/.test(p.reason)&&p.sourceHash===sourceHash(item)&&Number.isFinite(Date.parse(p.queuedAt))&&(p.attemptedAt==null||Number.isFinite(Date.parse(p.attemptedAt)))&&(p.nextAttemptAt==null||Number.isFinite(Date.parse(p.nextAttemptAt)))&&item.summary===PENDING_SUMMARY&&!item.guide&&item.scenarios?.length===0&&item.usage===''&&item.quickStart===''&&item.requirements==='中文说明待补齐，使用前请核对官方 README。'&&item.editorialStatus==='中文介绍未补齐 · 仅提供官方原文';}
 const isUnfinished=item=>isPending(item)||isLimited(item);
+const PREVIOUS_FIELDS = ['id','description','readmeExcerpt','readmeUrl','checkedAt','readmeFetchedAt','summary','scenarios','usage','requirements','quickStart','guide'];
+function previousGuideFor(item, prior) {
+ if (!prior || prior.id !== item.id || sourceHash(prior) === sourceHash(item) || !isReady(prior)) return null;
+ const oldestPermitted = Date.parse(item.readmeFetchedAt || item.checkedAt);
+ const reviewedSource = Date.parse(prior.readmeFetchedAt || prior.checkedAt);
+ try {
+  require('./github-hot-policy').httpsUrl(prior.readmeUrl);
+ } catch { return null; }
+ if (!Number.isFinite(reviewedSource) || !(reviewedSource <= oldestPermitted) || !Array.isArray(prior.scenarios) || typeof prior.summary !== 'string' || typeof prior.requirements !== 'string' || typeof prior.readmeExcerpt !== 'string' || prior.readmeExcerpt.length > 24000) return null;
+ return Object.fromEntries(PREVIOUS_FIELDS.filter(key => Object.hasOwn(prior,key)).map(key => [key,prior[key]]));
+}
+function retainPreviousGuide(item, prior) {
+ const previous = [prior,item.previousGuide].map(value=>previousGuideFor(item,value)).filter(Boolean)
+  .sort((a,b)=>Date.parse(b.readmeFetchedAt||b.checkedAt)-Date.parse(a.readmeFetchedAt||a.checkedAt))[0];
+ return previous ? {...item,previousGuide:previous} : item;
+}
+function reviewedGuides(feed) {
+ const itemsById = new Map();
+ for (const edition of feed?.editions || []) {
+  for (const item of require('./github-hot-policy').editionItems(edition)) {
+   const reviewed = isReady(item) ? item : item.previousGuide;
+   if (!reviewed) continue;
+   if (!itemsById.has(item.id)) itemsById.set(item.id, []);
+   itemsById.get(item.id).push(reviewed);
+  }
+ }
+ return item => (itemsById.get(item.id) || []).reduce(retainPreviousGuide, item);
+}
 const isPublishable=(item,version=3)=>isReady(item)||([2,3].includes(version)&&isLimited(item))||(version===3&&isPending(item));
 function pendingItem(item,pending={},now=item.checkedAt){
  // Source metadata must still satisfy the repository gate. No failed AI draft is published.
@@ -41,6 +69,28 @@ function pendingItem(item,pending={},now=item.checkedAt){
  delete value.guide;return isPending(value)?value:null;
 }
 function limitedItem(item,pending){if(pending?.reason!=='http-429'||pending.sourceHash!==sourceHash(item))return null;const value={...item,summary:'中文介绍未补齐 · 请查看官方原文',scenarios:[],usage:'',quickStart:'',requirements:'中文说明待补齐，使用前请核对官方 README。',editorialStatus:'模型限流 · 中文介绍未补齐',publication:{status:'rate-limited',reason:'http-429',sourceHash:pending.sourceHash,attemptedAt:pending.lastAttemptAt,nextAttemptAt:pending.nextAttemptAt}};delete value.guide;return isLimited(value)?value:null;}
-function assertPublished(feed){for(const e of feed.editions)for(const item of e.items)if(!isPublishable(item,feed.guidePolicyVersion||1))throw Error('GitHub 热榜项目缺少完整中文导读：'+item.id);return feed;}
-function visibleFeed(feed){let hidden=0;const editions=feed.editions.map(e=>{const items=e.items.map(item=>isUnfinished(item)?item:enrich(item)).filter(item=>{if(isPublishable(item,feed.guidePolicyVersion||1))return true;hidden++;return false;}),ids=new Set(items.map(i=>i.id));const boards=Object.fromEntries(['stars','weekly'].map(kind=>{const filtered=e.boards[kind].filter(row=>ids.has(row.id)),changed=filtered.length!==e.boards[kind].length;return [kind,filtered.map((r,i)=>({...r,rank:i+1,...(changed?{change:null,streak:1}:{})}))];}));return {...e,items,boards};});return {feed:{...feed,editions},hidden};}
-module.exports={SOURCE_FIELDS,SUMMARY_MIN_HAN,sourceText,sourceHash,hanCount,chinese,problems,isReady,isLimited,isPending,isUnfinished,isPublishable,limitedItem,pendingItem,assertPublished,visibleFeed};
+function assertPublished(feed){for(const e of feed.editions)for(const item of require('./github-hot-policy').editionItems(e)){
+ if(!isPublishable(item,feed.guidePolicyVersion||1))throw Error('GitHub 热榜项目缺少完整中文导读：'+item.id);
+ if(item.previousGuide!==undefined&&(!isUnfinished(item)||!previousGuideFor(item,item.previousGuide)))throw Error('GitHub 热榜旧版中文导读无效：'+item.id);
+}return feed;}
+function visibleFeed(feed) {
+ let hidden=0;
+ const visible = items => items.map(item=>isUnfinished(item)?item:enrich(item)).filter(item=>{
+  if(isPublishable(item,feed.guidePolicyVersion||1))return true;
+  hidden++;return false;
+ });
+ const editions=feed.editions.map(e=>{
+  const items=visible(e.items),ids=new Set(items.map(i=>i.id));
+  const boards=Object.fromEntries(['stars','weekly'].map(kind=>{
+   const filtered=e.boards[kind].filter(row=>ids.has(row.id)),changed=filtered.length!==e.boards[kind].length;
+   return [kind,filtered.map((r,i)=>({...r,rank:i+1,...(changed?{change:null,streak:1}:{})}))];
+  }));
+  if (!e.highStars) return {...e,items,boards};
+  const extra=visible(e.highStars.items);
+  for(const item of extra)ids.add(item.id);
+  const rows=e.highStars.rows.filter(row=>ids.has(row.id)).map((row,i)=>({...row,rank:boards.stars.length+i+1}));
+  return {...e,items,boards,highStars:{...e.highStars,items:extra,rows}};
+ });
+ return {feed:{...feed,editions},hidden};
+}
+module.exports={SOURCE_FIELDS,SUMMARY_MIN_HAN,sourceText,sourceHash,hanCount,chinese,problems,isReady,isLimited,isPending,isUnfinished,isPublishable,limitedItem,pendingItem,reviewedGuides,assertPublished,visibleFeed};
