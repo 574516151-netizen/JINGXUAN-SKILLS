@@ -13229,7 +13229,7 @@
       "sourceHash": "dcb019a9a071f6640738b5a78d872f1899226c156128342ae0fdebc23af25405",
       "firstSeenAt": "2026-11-08T07:17:38.888Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/OpenMontageInc/OpenMontage/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13238,7 +13238,7 @@
       "sourceHash": "308c63d469cf6574a3cf4a8c51091f2565da65399a7d4fc7a04327d9b156b4e4",
       "firstSeenAt": "2026-11-10T08:23:48.506Z",
       "attempts": 2,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/storytold/photocraft/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-11T07:43:59.074Z"
@@ -13248,7 +13248,7 @@
       "sourceHash": "c37900ed692b1d276532f07f58f871cc6b118395df1d3686dc84812ec0100d50",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 3,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/HKUDS/DeepTutor/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-11-28T08:53:50.350Z",
@@ -13261,7 +13261,7 @@
       "sourceHash": "e1183165848a41837618e656de5bcd78f2e539e4d3d8eaa8db7d44c4d594da93",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/emilkowalski/skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13270,7 +13270,7 @@
       "sourceHash": "f21f6f2db2f6b4e46de365f9f1f83620f71f32707722516e19f922577e6c2307",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/meta/docusaurus/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13279,7 +13279,7 @@
       "sourceHash": "53bd49e044336f18cda3712e88a768610273f81513310f085d74f47da82e8e8b",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 3,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/boykopovar/AnyPS5/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-11-28T08:53:50.350Z",
@@ -13292,7 +13292,7 @@
       "sourceHash": "caa10c8812247caec14e09abea3286bf39981cbb9f6fd290af59eb41215213f5",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/google/guava/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13301,7 +13301,7 @@
       "sourceHash": "acd0c278e6c7e2d5334c437cda81fa6fd1fed38cccd7d1da3229bfa354902e86",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/KeygraphHQ/shannon/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13310,7 +13310,7 @@
       "sourceHash": "1c7040f4ce6b8d08ed47e4c5a3f08aaaffa5fe1692661252135f83666d49dda9",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/obsidianmd/obsidian-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13319,7 +13319,7 @@
       "sourceHash": "a22c25c17535e0b0a5c22d1092f716ebbc99c55780c23c665243c7dab33bac6a",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/astral-sh/ruff/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13328,7 +13328,7 @@
       "sourceHash": "2344411ef174d46b031db3c34d373dcd06a7389a57da6dca3038efc95c4084da",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 1,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/herdrdev/herdr/blob/master/README.md",
       "reason": "daily-budget-exhausted",
       "lastAttemptAt": "2026-11-18T14:45:03.018Z",
@@ -13340,7 +13340,7 @@
       "sourceHash": "3963ac97b38b6f43aecc266d63aadc7acd88c8bf2256ee06f06b9d170b79b432",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/microsoft/qlib/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13349,7 +13349,7 @@
       "sourceHash": "04d64a26d762caad03518f2c379908b18e5201c98308b7faf4e7ac4583feabd0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13358,7 +13358,7 @@
       "sourceHash": "6aba91ed355f024080daf64cd7d66457a06404a5dc9ffa2755a86d194e91ac97",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/eternity4719/HowToLiveBetter/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13367,7 +13367,7 @@
       "sourceHash": "633040e298da468b2bf907458a6e7c745f4e7ea6d852c67d53aeecaf569a76e3",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/remotion-dev/remotion/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13376,7 +13376,7 @@
       "sourceHash": "7647409c6d73758be212785d9b70cb07251440957c52cd219e2124ba432942eb",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/LadybirdBrowser/ladybird/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13385,7 +13385,7 @@
       "sourceHash": "a252827b60813a6a0bf92816a9a1f450169fa83b3a0744fc3bc0ddbb7afc93ad",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/ChrisTitusTech/winutil/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13394,7 +13394,7 @@
       "sourceHash": "b7501f86f8115a2a2fc61ae6ac25f836078ebde69764b9cb5a714c57f89c976b",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/upstash/context7/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13403,7 +13403,7 @@
       "sourceHash": "f8c44b14605461264e681f4ff731128ee426803c40a422590bba378825fc1e75",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/keras-team/keras/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13412,7 +13412,7 @@
       "sourceHash": "7e5a433f4aaa171e209cfaadf4ffbc51cf2cc87115738f10f8af3fb5f0fee114",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/bilawalsidhu/gods-eye-view/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13421,7 +13421,7 @@
       "sourceHash": "f33247a7911d8c45484211a7c91d2231b06372d1a52e9f02ae2db5127d9102e0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/commaai/openpilot/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13430,7 +13430,7 @@
       "sourceHash": "71db95de2171621b626b388c08b9822b204dd62ac3117b5199205551a52ff132",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/tw93/Pake/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13439,7 +13439,7 @@
       "sourceHash": "ab2071b420c7aca2f63d89dafac159fc928b10b9a98ff068c607ba7d6711d2a2",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/ultralytics/ultralytics/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13448,7 +13448,7 @@
       "sourceHash": "387e33eb7073ea3793afaf64703fb99defd30a201d5bb9f57cb5f4bb0b177aa7",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/Raphire/Win11Debloat/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13457,7 +13457,7 @@
       "sourceHash": "23f3a397239df45b4eb244d633ced3bbe0203114cb0f28bb6f0fc430c663f4f6",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/makeplane/plane/blob/preview/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13466,7 +13466,7 @@
       "sourceHash": "a47bc184f89921ce078fa3933ed7f66ec43853d485cea9e88f450ec3aafe2196",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/1c7/chinese-independent-developer/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13475,7 +13475,7 @@
       "sourceHash": "49fba492f053cddaa99a36269e062631ff39c20148f5faf2e6b482216d63fc7a",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/rclone/rclone/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13484,7 +13484,7 @@
       "sourceHash": "31a57dc81228e81b7911da2465bba0741b9f6274d801d31a527069f9989798d0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/h5bp/Front-end-Developer-Interview-Questions/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13493,7 +13493,7 @@
       "sourceHash": "301ae4522a57c9ceeb0cb82d4970865d8c767e673056c4d241e7fdcc75ad6254",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/vectorize-io/hindsight/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13502,7 +13502,7 @@
       "sourceHash": "07871d61d06a7445d9c877288864d63c295bb0f5b258ad3ae2442312807405b8",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/agalwood/Motrix/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13511,7 +13511,7 @@
       "sourceHash": "2e6813463659c3ffb19b2bb2b906e4c8d6bd03127b54b4866734e84e15cca6d0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/h5bp/html5-boilerplate/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13520,7 +13520,7 @@
       "sourceHash": "09e50b431be66fba2d8fd033d846587d507610fd2efdb56c262b38a144c82379",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/Imbad0202/academic-research-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13529,7 +13529,7 @@
       "sourceHash": "fc8d7e4f726e078feb9d3ef9e140e05d1bcaa290c73b2b035cc8bd22e7d5be58",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/multica-ai/multica/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13538,7 +13538,7 @@
       "sourceHash": "9005018b15feda556ae301e45d8368e6306e362e1ef8917fbaa356146c91090a",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/ngosang/trackerslist/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13547,7 +13547,7 @@
       "sourceHash": "720f96e432d7adb53ba630de080a6811e4f518b12bbf843e514d8bb5e80970d0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13556,7 +13556,7 @@
       "sourceHash": "242218ed1b693fb466bc33c8415b2a01e62c3c54ec7c0421a8e2390dc2584303",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/ggml-org/whisper.cpp/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13565,7 +13565,7 @@
       "sourceHash": "692196dce118c1f52bb56e5a9803def3b752151d75cd00729dad7c58941839d7",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/apple/container/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13574,7 +13574,7 @@
       "sourceHash": "1dd10ed4f4ee464a9cb39a3f329b69c42b53be925f31e46747a5d6a2e64d1213",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/justjavac/wechat-miniapp-radar/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13583,7 +13583,7 @@
       "sourceHash": "c06fb45b8102d439554d99f6182f60154f8820b71c990000f345ec8b60aabf4a",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/huginn/huginn/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13592,7 +13592,7 @@
       "sourceHash": "a5393d1172091e7d58569279bbcdaf18feb58be13fdaf89f6ed9e569f73a8b30",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/ClickHouse/ClickHouse/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13601,7 +13601,7 @@
       "sourceHash": "dcb8633e5eed24849396b58d9980edc9a2799ba58ac865e4a18971b45190c919",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/mastodon/mastodon/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13610,7 +13610,7 @@
       "sourceHash": "1f2c3ebc61c6e3eacb2638f3df7f8877eb556671d1ddee398f1f714475a7a5b2",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/nlohmann/json/blob/develop/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13618,32 +13618,38 @@
       "id": "tashfeenahmed/freellmapi",
       "sourceHash": "51b89c7a20f653d143a6e23f820e039e0950ab1dc45d48e1089c106765f137ca",
       "firstSeenAt": "2026-11-13T07:53:25.885Z",
-      "attempts": 3,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "attempts": 4,
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/tashfeenahmed/freellmapi/blob/main/README.md",
       "reason": "guide-validation-failed",
-      "lastAttemptAt": "2026-11-27T09:39:18.927Z",
+      "lastAttemptAt": "2026-11-29T08:42:09.498Z",
       "validationIssues": [
         "missing-chinese-scenarios"
       ],
-      "nextAttemptAt": "2026-11-27T10:39:18.927Z",
-      "qualityFailures": 2
+      "nextAttemptAt": "2026-12-01T08:42:09.498Z",
+      "qualityFailures": 3
     },
     "alibaba/open-code-review": {
       "id": "alibaba/open-code-review",
       "sourceHash": "811f0f91f5533c92df72e135d4bd043bc4758ff6047235f44ab7ac69c2794dba",
       "firstSeenAt": "2026-11-15T07:49:34.532Z",
-      "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/alibaba/open-code-review/blob/main/README.md",
-      "reason": "awaiting-chinese-guide"
+      "reason": "guide-validation-failed",
+      "lastAttemptAt": "2026-11-29T08:42:09.498Z",
+      "validationIssues": [
+        "invalid-chinese-audience"
+      ],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-11-29T09:42:09.498Z"
     },
     "aider-ai/aider": {
       "id": "aider-ai/aider",
       "sourceHash": "ee1cb448eb750c421e0de8c2d6e903ad52f911e4f9fe11cf6c311fefa1b356c1",
       "firstSeenAt": "2026-11-15T07:49:34.532Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/Aider-AI/aider/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13652,7 +13658,7 @@
       "sourceHash": "8897f88cd8d1874f9da8d7df5f2bbe4ce3ad18b45abd74bf66de97941b91bbe7",
       "firstSeenAt": "2026-11-16T07:57:11.232Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/JustVugg/colibri/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13661,7 +13667,7 @@
       "sourceHash": "7e950a49b21324319066192d50885a65fc05613afbfd712711214c6e1fdc5504",
       "firstSeenAt": "2026-11-18T08:29:56.737Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/HKUDS/nanobot/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13670,7 +13676,7 @@
       "sourceHash": "89b224f71c1375136f2ecd1575e79b75d4ca3f45865758642ff4a7f754dce558",
       "firstSeenAt": "2026-11-18T14:45:03.018Z",
       "attempts": 3,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/jingyaogong/minimind/blob/master/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-28T08:53:50.350Z",
@@ -13685,7 +13691,7 @@
       "sourceHash": "c2a61347d88c0150717f12f511853b072ef7fca5d79b87eec0a18ed40a16d057",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 3,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-28T08:53:50.350Z",
@@ -13702,7 +13708,7 @@
       "sourceHash": "636c4c1ee22d04f38a7c891dd4bb69df40008b9dce1e175a345ad1cfdaf59854",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/Alishahryar1/free-claude-code/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13711,7 +13717,7 @@
       "sourceHash": "7f5b65f64111b95ba577840f4ac3d45775753ce4fed9dbf89647ebc98d3bd5cc",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 2,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/Gathin23/cleanyourtv/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-20T08:30:18.519Z",
@@ -13726,7 +13732,7 @@
       "sourceHash": "16ffd02509fc425005e8e3c023e06e45dbc1e43408c9cacf33120e625e3272dc",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/GokuMohandas/Made-With-ML/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13735,7 +13741,7 @@
       "sourceHash": "8fef40cb47a5dcad34e78c02c5969164421d1d5bec4c9d5f60f6e23eb2742b90",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/hugohe3/ppt-master/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13744,7 +13750,7 @@
       "sourceHash": "329c8b55dffb71eddec749ffc34cd046a2559a36bf021a2bb35b170a66162de4",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13753,7 +13759,7 @@
       "sourceHash": "ca2ec7ac6304b30fc8403b4f2bf3e8dff329e545e20ca275e3410143404ad102",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/ai-job-search-dev/ai-job-search/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13762,7 +13768,7 @@
       "sourceHash": "667ce0b3e0685d69df2ac897faf5a5bbe5f32c6daada78f27aa289adf8148475",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/coollabsio/coolify/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13771,7 +13777,7 @@
       "sourceHash": "daf287df1ef475f67bdc3300258f75736940c72276c40f1b7afe6046c129aefa",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/marktext/marktext/blob/develop/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13789,7 +13795,7 @@
       "sourceHash": "2011f8422e3a9817e2d4cae691f1ad45cc527da6349507a94f45dee79452d22e",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/penpot/penpot/blob/develop/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13798,7 +13804,7 @@
       "sourceHash": "23e9735e4100d9988bd19d4b712bd5988155ef266dc4c5dc7fe042b7264c43e8",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/meilisearch/meilisearch/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13806,17 +13812,21 @@
       "id": "zylon-ai/private-gpt",
       "sourceHash": "507f4d3cddeb7464810afc3432833146e693f7d3a9e27e8b10ba8f853862c01a",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
-      "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/zylon-ai/private-gpt/blob/main/README.md",
-      "reason": "awaiting-chinese-guide"
+      "reason": "source-review-rejected",
+      "lastAttemptAt": "2026-11-29T08:42:09.498Z",
+      "validationIssues": [],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-11-29T09:42:09.498Z"
     },
     "azl397985856/leetcode": {
       "id": "azl397985856/leetcode",
       "sourceHash": "39a2ddac6d96cc5be17f90589ef3bde24c24bf4f93ea2dc3d33badfdc02b5e36",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/azl397985856/leetcode/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13825,7 +13835,7 @@
       "sourceHash": "857e752bc73b46a8223ae4f139f4176b65f7b3de383ce57ed288365f6e10edb5",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/bmad-code-org/BMAD-METHOD/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13834,7 +13844,7 @@
       "sourceHash": "9168748d0f9b448defbd1a2f2bda6f345314b59faa0a12ca036837131772e0e4",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13843,7 +13853,7 @@
       "sourceHash": "1d429cae6f392cbc267e9881128f477053decd3a994012c2117a0401e8b7d59e",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/jesseduffield/lazydocker/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13852,7 +13862,7 @@
       "sourceHash": "bc640697e9f7773d1f2065cf423c1880b5542234d44709c84f0e457db656d7e0",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/prettier/prettier/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13861,7 +13871,7 @@
       "sourceHash": "acd8d8f1a7975c490bc9f61a763246dd050fd7ccbb3a3da3e354b1e4520470e0",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/roboflow/supervision/blob/develop/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13870,7 +13880,7 @@
       "sourceHash": "158ab4ded1b7da94d20b0d75e25c515d53936330316f275bfdecda096b358fb8",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/mudler/LocalAI/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13879,7 +13889,7 @@
       "sourceHash": "0eae1054a6915bbcc2c0d91d54c6d0280018f0132643cae04564c81277beefef",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/chenglou/pretext/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13888,7 +13898,7 @@
       "sourceHash": "ddcf6e9021f1db22432704dd28a67b852fb79ad662feee372791b9712c00be7c",
       "firstSeenAt": "2026-11-21T08:15:37.975Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/calcom/cal.diy/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13897,7 +13907,7 @@
       "sourceHash": "b1a62f82184ae0abd0efd21dce924f3bf4f55a544a22b798d9fd2efc00fb695c",
       "firstSeenAt": "2026-11-22T07:57:57.081Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/sansan0/TrendRadar/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13905,17 +13915,24 @@
       "id": "bilibili/gpt-sovits",
       "sourceHash": "c4a50276a16ad4c7d2b90bf58b05251ec9fcd410d3840461af856563a09e702f",
       "firstSeenAt": "2026-11-24T10:53:35.648Z",
-      "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
-      "reason": "awaiting-chinese-guide"
+      "reason": "guide-validation-failed",
+      "lastAttemptAt": "2026-11-29T08:42:09.498Z",
+      "validationIssues": [
+        "missing-chinese-scenarios",
+        "missing-chinese-start-steps"
+      ],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-11-29T09:42:09.498Z"
     },
     "mhsanaei/3x-ui": {
       "id": "mhsanaei/3x-ui",
       "sourceHash": "109001e8b9d487412d2ed2a6e7af89fca74db184dda51b0b80d331dd07a2fc0a",
       "firstSeenAt": "2026-11-24T10:53:35.648Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/MHSanaei/3x-ui/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13924,7 +13941,7 @@
       "sourceHash": "53c9c1d943c20cd6fd0bc73208bedabcf1b15412a0a0c12e409dde5aee4e9041",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 3,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/blader/humanizer/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-28T08:53:50.350Z",
@@ -13939,7 +13956,7 @@
       "sourceHash": "ed74c355b4fde3aa642271ba5d48225893aebe27c12f7ea2df6885025faeebd9",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13948,7 +13965,7 @@
       "sourceHash": "8b20f04ec0ad679943363db4f2d0fabe873892284e974f66f5c7873fef201bcc",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/Homebrew/brew/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13957,7 +13974,7 @@
       "sourceHash": "31040f644266f79cd276d78adc5364f2f8ad2907c820c4901cf90e2510d7c7eb",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/NanmiCoder/MediaCrawler/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13966,7 +13983,7 @@
       "sourceHash": "64b2d9d8821965c5347fb093ceb0873aa0d12d134bbe9e3f2094378edca3e3b7",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/webpack/webpack/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13975,7 +13992,7 @@
       "sourceHash": "1e1297c72d6c658148fae4961158ad79c9363f4207e119cbbd18ac6c7b725c46",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/bojieli/ai-agent-book/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13984,7 +14001,7 @@
       "sourceHash": "210c52d094063611fcbac5df08ca43d4e418e693c086f7d54641a16159e0d4a1",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/aaif-goose/goose/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13993,7 +14010,7 @@
       "sourceHash": "dd122589e5aaecd07da7dda7b6d242279587256c27fecbc36706e19a24a45920",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/Yuan1z0825/nature-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14002,7 +14019,7 @@
       "sourceHash": "2f958cc10d0bd0ebac2dd48d53addba6313ddff1ef5ed633b91fd46b95db9316",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/vercel-labs/agent-browser/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14011,7 +14028,7 @@
       "sourceHash": "1198a200cf464a8a3744959cf17922449244545efb771e8ec02d7ff7defaf5c0",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/dbeaver/dbeaver/blob/devel/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14020,7 +14037,7 @@
       "sourceHash": "9319f4fa5ce28dd5463e5d87f379a2f653b141da6f4f8e2e5e4adc5cd75d497d",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/team-spotube/spotube/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14029,7 +14046,7 @@
       "sourceHash": "e075ba8be5be27e483fd2e3453dbadc8229378b18982ca7751789096769f50a8",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/TanStack/query/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14038,7 +14055,7 @@
       "sourceHash": "742eaea218c364224d845c6df4547c9780cb121730e084298bb5b41fd06d415b",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/cypress-io/cypress/blob/develop/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14047,7 +14064,7 @@
       "sourceHash": "6a0222588ab277e20106f66f1acfd1998637965e41da485068f344472c745ddf",
       "firstSeenAt": "2026-11-27T09:39:18.927Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14055,39 +14072,43 @@
       "id": "pingdotgg/t3code",
       "sourceHash": "ea45275e84c3914d4c021edfb7fb8b03d2867daf982beb0e05cfec4f069e665d",
       "firstSeenAt": "2026-11-28T08:53:50.350Z",
-      "attempts": 1,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "attempts": 2,
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/pingdotgg/t3code/blob/main/README.md",
       "reason": "guide-validation-failed",
-      "lastAttemptAt": "2026-11-28T08:53:50.350Z",
+      "lastAttemptAt": "2026-11-29T08:42:09.498Z",
       "validationIssues": [
         "missing-chinese-scenarios"
       ],
-      "qualityFailures": 1,
-      "nextAttemptAt": "2026-11-28T09:53:50.350Z"
+      "qualityFailures": 2,
+      "nextAttemptAt": "2026-11-29T09:42:09.498Z"
     },
     "vialibrex/flclash": {
       "id": "vialibrex/flclash",
       "sourceHash": "b1d796c15fa10279e6f89d19c4a586fe907126b14e539c3eda2295d11d3606ed",
       "firstSeenAt": "2026-11-28T08:53:50.350Z",
-      "attempts": 0,
-      "lastSeenAt": "2026-11-28T08:53:50.350Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-11-29T08:42:09.498Z",
       "readmeUrl": "https://github.com/Vialibrex/FlClash/blob/main/README.md",
-      "reason": "awaiting-chinese-guide"
+      "reason": "source-review-rejected",
+      "lastAttemptAt": "2026-11-29T08:42:09.498Z",
+      "validationIssues": [],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-11-29T09:42:09.498Z"
     }
   },
   "budget": {
-    "day": "2026-11-28",
+    "day": "2026-11-29",
     "counts": {
       "openrouter": 17
     },
     "lastValidation": {
-      "id": "jingyaogong/minimind",
+      "id": "alibaba/open-code-review",
       "model": "nvidia/nemotron-3.5-lightning:free",
       "issues": [
-        "missing-chinese-scenarios"
+        "invalid-chinese-audience"
       ],
-      "checkedAt": "2026-11-28T08:53:50.350Z"
+      "checkedAt": "2026-11-29T08:42:09.498Z"
     }
   },
   "drafts": {
@@ -14134,30 +14155,30 @@
           }
         ]
       },
-      "savedAt": "2026-11-27T09:39:18.927Z",
+      "savedAt": "2026-11-29T08:42:09.498Z",
       "validationIssues": [
         "missing-chinese-scenarios"
       ]
     },
     "alibaba/open-code-review|openrouter/nvidia/nemotron-3.5-lightning:free": {
-      "sourceHash": "cda1504b63b0dba4d00a08382735294eb212e6c0e8944a9fb7204d3021d900fd",
+      "sourceHash": "811f0f91f5533c92df72e135d4bd043bc4758ff6047235f44ab7ac69c2794dba",
       "draft": {
         "kind": "cli",
-        "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. 混合架构代码审查工具：确定性管道 + LLM Agent，精确行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL注入），兼容 OpenAI 与 Anthropic。",
-        "purpose": "作为 AI 驱动的代码审查 CLI 工具，读取 Git Diff，通过具备工具使用能力的 Agent 发送更改的文件到可配置的 LLM，生成带行级精确性的结构化审查注释。支持全文审查（ocr scan）用于审计不熟悉的代码库或无有意义 Diff 的目录。",
+        "summary": "Secure, fast, efficient, battle-tested at Alibaba's scale. 混合架构代码审查工具：确定性管道 + LLM Agent，精确行级注释，内置多语言规则集（NPE、线程安全、XSS、SQL注入），OpenAI & Anthropic 兼容。",
+        "purpose": "作为 AI 驱动的代码审查 CLI 工具，读取 Git Diff，通过具备工具使用能力的 Agent 发送更改的文件到可配置的 LLM，生成带行级精确性的结构化审查注释，并支持 OCR Scan 审查无意义 Diff 的整个文件或目录。",
         "audience": "开发者",
         "scenarios": [
-          "利用内置多语言规则集（NPE、线程安全、XSS、SQL注入）进行代码缺陷检测",
-          "通过行级精确性生成结构化审查注释",
-          "使用 ocr scan 审计整个文件或目录以进行代码审计",
-          "在大规模开源项目中提升代码审查效率和质量"
+          "利用 AI 自动化代码审查流程，快速发现代码缺陷",
+          "通过行级精确注释提升代码质量和安全性",
+          "使用 OCR Scan 功能审查无意义 Diff 的整个文件或目录",
+          "在多种编程语言中应用内置的安全规则集进行静态检查"
         ],
         "steps": [
-          "运行 npx skills add alibaba/open-code-review 安装技能",
-          "配置 LLM 提供商和模型：执行 ocr config provider 并选定内置提供商或添加自定义提供商，随后执行 ocr config model 选定模型"
+          "运行 npx skills add alibaba/open-code-review 安装技能并选择所需的 Agent",
+          "配置 LLM 提供商和模型以启用代码审查功能"
         ],
-        "requirements": "Git >= 2.41，Open Code Review 依赖 Git 进行 Diff 生成、代码搜索和仓库操作",
-        "verification": "检查 ocr review 命令是否成功生成带行级精确性的结构化审查注释，并验证内置多语言规则检测是否已识别出代码缺陷",
+        "requirements": "操作系统：Windows、macOS 或 Linux；Git 版本 >= 2.41，用于 Diff 生成、代码搜索和仓库操作",
+        "verification": "检查 OCR 命令是否可用，并确认 LLM 提供商和模型配置是否正确",
         "evidence": [
           {
             "field": "summary",
@@ -14169,7 +14190,7 @@
           },
           {
             "field": "scenarios",
-            "quote": "e project for the community. Simply configure a model endpoint to get started.\n\nIt reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can read full file contents, search the codebase, inspect other changed files for context, and produce deep reviews — not just surface-leve"
+            "quote": "d.\n\nIt reads Git diffs, sends changed files to a configurable LLM via an agent with tool-use capabilities, and generates structured review comments with line-level precision. The agent can read full file contents, search the codebase, inspect other changed files for context, and produce deep reviews — not just surface-level diff feedback. Beyond diff review, `ocr scan` reviews entire files for aud"
           },
           {
             "field": "steps",
@@ -14181,7 +14202,7 @@
           }
         ]
       },
-      "savedAt": "2026-11-24T10:53:35.648Z",
+      "savedAt": "2026-11-29T08:42:09.498Z",
       "validationIssues": [
         "invalid-chinese-audience"
       ]
@@ -14469,7 +14490,7 @@
           "源码 MIT 许可，可自行 fork 并在个人品牌下重新构建"
         ],
         "steps": [
-          "下载对应系统的桌面应用或使用 Homebrew/Brew 命令安装 T3 Code",
+          "下载对应系统的桌面应用或使用 Homebrew 命令安装 T3 Code",
           "运行 t3 命令启动服务器并打开 Web 界面，或使用 npx t3@latest 尝试运行",
           "安装并登录目标 AI 代理（如 Claude Code 运行 claude auth login 或 Codex 运行 codex login）",
           "在 T3 Code 中配置 Provider，完成代理与 T3 Code 的连接",
@@ -14493,7 +14514,7 @@
           },
           {
             "field": "steps",
-            "quote": "| Debian, Ubuntu | `.deb` from [Releases](https://github.com/pingdotgg/t3code/releases) |\n\n### Command line\n\nThis installs the `t3` command. Run `t3` to start the server and open the web app.\n\n```bash\ncurl -fsSL https://t3.codes/install.sh | sh\n```\n\nOn Windows, in PowerShell:\n\n```powershell\nirm https://t3.codes/install.ps1 | iex\n```\n\nTo try it once without an install, run `npx t3@latest`.\n\n"
+            "quote": "| macOS          | `brew install --cask t3-code`                                        |\n| Windows        | `winget install T3Tools.T3Code` or `scoop install extras/t3code`     |\n| Arch Linux     | `yay -S t3code-bin`                                                  |\n| Nix            | `nix profile add github:NixOS/nixpkgs/nixos-unstable#t3code`         |\n"
           },
           {
             "field": "verification",
@@ -14501,9 +14522,163 @@
           }
         ]
       },
-      "savedAt": "2026-11-28T08:53:50.350Z",
+      "savedAt": "2026-11-29T08:42:09.498Z",
       "validationIssues": [
         "missing-chinese-scenarios"
+      ]
+    },
+    "vialibrex/flclash|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "b1d796c15fa10279e6f89d19c4a586fe907126b14e539c3eda2295d11d3606ed",
+      "draft": {
+        "kind": "app",
+        "summary": "FlClash是一个基于ClashMeta核心的多平台代理客户端，提供简洁易用的界面，支持Android、Windows、macOS和Linux平台，开源免费且无广告，采用Material You设计语言。",
+        "purpose": "用于通过订阅链接或本地文件导入代理配置，实现规则分流、代理组管理、延迟测试、系统代理和TUN模式，并提供连接实时监控、DNS查询查看和日志记录功能，支持开源免费无广告的使用。",
+        "audience": "代理用户",
+        "scenarios": [
+          "在Android、Windows、macOS和Linux等多平台设备上统一管理代理配置",
+          "通过订阅链接快速导入并更新代理规则并使用内置编辑器自定义规则",
+          "使用TUN模式进行系统级流量劫持和规则分流",
+          "实时监控代理连接状态、请求详情和DNS查询情况"
+        ],
+        "steps": [
+          "从GitHub Releases或官网下载对应平台的安装包或APK",
+          "首次启动macOS时可能需要绕过系统安全限制，或设置FLCLASH_ACCEPT_DISCLAIMER=1环境变量跳过确认",
+          "通过订阅链接或本地文件导入代理配置",
+          "在应用内配置代理组、规则和自定义设置",
+          "启用系统代理或TUN模式开始代理上网",
+          "通过实时视图验证连接是否正常工作"
+        ],
+        "requirements": "需要下载对应操作系统的安装包或APK，首次启动macOS可能需要绕过系统安全限制或设置环境变量接受免责声明",
+        "verification": "检查应用内的实时连接视图是否显示正在传输流量，确认DNS查询和代理节点状态正常",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.\n\n# FlClash\n\nA multi-platform proxy client based on ClashMeta. Simple to use, open source and ad-free.\n\n**English** · [简体中文](README_zh_CN.md)\n\n[](https://github.com/chen08209/FlClash/releases/latest)\n[](https://github.com/chen08209/FlClash/releases)\n[](LICENSE)\n[](https://t.me/FlClash)\n\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "- **Profiles** from a subscription link or a file, with a built-in editor, override scripts, and custom rules,\n  proxies and proxy groups.\n- **Live views** of connections, requests, DNS queries and logs.\n- **Material You design with Apple-style interaction**: dynamic color, light and dark themes, continuous corners,\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "[Website](https://chen08209.github.io/FlClash) · [Download](#download) · [Changelog](CHANGELOG.md) · [Build from source](#build-from-source)\n\n\n\n\n  \n    \n    \n  \n\n\n## Features\n\n- **One app for Android, Windows, macOS and Linux**, with x64 and ARM64 builds on the desktop.\n- **mihomo (Clash.Meta) core** with rule routing, proxy groups, latency tests, system proxy and TUN mode.\n"
+          },
+          {
+            "field": "steps",
+            "quote": "| Linux | `.deb`, `.rpm` and AppImage, for x64 and ARM64 | See the tray note below. |\n\n\n  \n  \n\n\n**Homebrew**\n\n```bash\nbrew tap chen08209/tap\nbrew install --cask flclash\n```\n\n**macOS first launch**\n\nThe app is not notarized, so macOS refuses to open it the first time. After dragging it to Applications, run\n"
+          },
+          {
+            "field": "verification",
+            "quote": "clash://install-config?url=\n```\n\n**Automate on Android.** Tasker, MacroDroid and similar apps can start, stop or toggle the proxy by starting an\nactivity with one of these actions:\n\n```text\ncom.follow.clash.action.START\ncom.follow.clash.action.STOP\ncom.follow.clash.action.TOGGLE\n```\n\nFrom a computer, the same works over adb:\n\n```bash\nadb shell am start -a com.follow.clash.action.TOGGLE\n```\n\n"
+          }
+        ]
+      },
+      "savedAt": "2026-11-29T08:42:09.498Z",
+      "reviewIssues": [
+        "summary: 缺失关键前置条件（如 Flutter 3.50、Go 1.27、Rust 环境）和完整的构建依赖说明；purpose: 遗漏了订阅链接导入、代理组、规则自定义、TUN 模式等具体功能细节；scenarios: 缺失了 Android TV 支持、Quick Settings 磁贴、adb 远程控制、WebDAV 备份还原等关键场景；steps: 步骤过于简化，未提及 Flutter/Go/Rust 环境搭建、各平台特定构建工具（如 Inno Setup、appdmg、appimagetool）以及 macOS 首次启动的免责声明接受流程；verification: 仅提及‘检查实时连接视图’，缺失了订阅链接导入验证、TUN 模式流量劫持确认、系统代理状态检查等具体方法；evidence: 引用的证据片段多为片段性描述，未能覆盖构建环境、平台特有配置或完整的使用流程。"
+      ]
+    },
+    "bilibili/gpt-sovits|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "c4a50276a16ad4c7d2b90bf58b05251ec9fcd410d3840461af856563a09e702f",
+      "draft": {
+        "kind": "app",
+        "summary": "GPT-SoVITS是一个强大的少样本语音转换和文本转语音WebUI，支持零样本和仅1分钟训练数据的少样本语音克隆，提供中文、英文、日文、韩文、粤语等跨语言语音合成功能，并集成了声纹分离、训练集自动分割、中文ASR和文本标注等辅助工具。",
+        "purpose": "用于语音合成、语音转换和少样本语音克隆，通过最少1分钟的训练数据即可训练高质量TTS模型，支持跨语言语音生成和语音特征转换。",
+        "audience": "语音合成爱好者、研究人员、开发者",
+        "scenarios": [
+          "使用5秒钟 vocal sample 进行零样本文本转语音",
+          "使用1分钟训练数据进行少样本语音克隆",
+          "跨语言语音合成，如英文、日文、韩文、粤文合成中文",
+          "利用WebUI工具进行声纹分离和训练集自动分割",
+          "创建中文语音数据集并标注文本",
+          "生成高质量语音用于内容创作或研究",
+          "进行语音特征转换和声纹迁移",
+          "体验高速推理性能，如在4090上RTF仅为0.014"
+        ],
+        "steps": [
+          "创建conda环境并安装依赖：conda create -n GPTSoVits python=3.10 && conda activate GPTSoVits && pip install -r requirements.txt",
+          "安装FFmpeg：conda install ffmpeg 或根据系统下载 ffmpeg.exe 并放入项目根目录",
+          "克隆或下载GPT-SoVITS仓库至本地",
+          "启动WebUI：python app.py 或 python launch.py",
+          "上传或录制训练语音（至少1分钟）并进行自动分割标注",
+          "开始训练或使用零样本/少样本模式进行语音合成"
+        ],
+        "requirements": "Python 3.10 环境，至少1分钟训练语音数据，FFmpeg 软件及其命令行工具，足够的显存（建议 8GB+）",
+        "verification": "检查生成的语音是否能清晰再现目标声纹，文本内容是否准确对应输入文本，以及推理速度RTF是否符合预期（如 4090 上约 0.014）",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)\n\n# GPT-SoVITS-WebUI\n\nA Powerful Few-shot Voice Conversion and Text-to-Speech WebUI.\n\n[](https://github.com/RVC-Boss/GPT-SoVITS)\n\n\n\n -->\n\n[](https://www.python.org)\n[](https://github.com/RVC-Boss/gpt-sovits/releases)\n\n[](https://colab.research.google.com/github/RVC-Boss/GPT-SoVITS/blob/main/Colab-WebUI.ipynb)\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "1 min voice data can also be used to train a good TTS model! (few shot voice cloning)\n\n# GPT-SoVITS-WebUI\n\nA Powerful Few-shot Voice Conversion and Text-to-Speech WebUI.\n\n[](https://github.com/RVC-Boss/GPT-SoVITS)\n\n\n\n -->\n\n[](https://www.python.org)\n[](https://github.com/RVC-Boss/gpt-sovits/releases)\n\n[](https://colab.research.google.com/github/RVC-Boss/GPT-SoVITS/blob/main/Colab-WebUI.ipynb)\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "3. **Cross-lingual Support:** Inference in languages different from the training dataset, currently supporting English, Japanese, Korean, Cantonese and Chinese.\n\n4. **WebUI Tools:** Integrated tools include voice accompaniment separation, automatic training set segmentation, Chinese ASR, and text labeling, assisting beginners in creating training datasets and GPT/SoVITS models.\n\n"
+          },
+          {
+            "field": "steps",
+            "quote": "**Zero-Shot TTS Speaker Similarity Comparison Image on SeedTTS Eval Testset_CN2020**\n\n\n\n\n## Install\n\n#### Install Dependences\n\n```bash\nconda create -n GPTSoVits python=3.10\nconda activate GPTSoVits\n\npip install -r extra-req.txt --no-deps\npip install -r requirements.txt\n```\n\n\n\n#### Install FFmpeg\n\n##### Conda Users\n\n```bash\nconda activate GPTSoVits\nconda install ffmpeg\n```\n\n"
+          },
+          {
+            "field": "verification",
+            "quote": "0.028 tested in 4060Ti, 0.014 tested in 4090 (1400words~=4min, inference time is 3.36s), 0.526 in M4 CPU. You can test our [huggingface demo](https://lj1995-gpt-sovits-proplus.hf.space/) (half H200) to experience high-speed inference .\n\n请不要尬黑GPT-SoVITS推理速度慢，谢谢！\n\n**User guide: [简体中文](https://www.yuque.com/baicaigongchang1145haoyuangong/ib3g1e) | [English](https://rentry.co/GPT-SoVITS-guide#/)**\n\n"
+          }
+        ]
+      },
+      "savedAt": "2026-11-29T08:42:09.498Z",
+      "validationIssues": [
+        "missing-chinese-scenarios",
+        "missing-chinese-start-steps"
+      ]
+    },
+    "zylon-ai/private-gpt|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "507f4d3cddeb7464810afc3432833146e693f7d3a9e27e8b10ba8f853862c01a",
+      "draft": {
+        "kind": "app",
+        "summary": "PrivateGPT是一个开源的API层，将本地AI模型转化为生产级AI应用，支持RAG、技能、工具、MCP、Text-to-SQL等功能，兼容任意OpenAI兼容的推理服务器。",
+        "purpose": "作为本地AI模型的高层构建块，让用户无需重新构建后端即可开发私有AI产品，支持标准消息API、文件导入、检索、内置工具、数据库访问等功能。",
+        "audience": "开发者、AI爱好者",
+        "scenarios": [
+          "使用本地模型构建私有AI应用并保护数据隐私",
+          "利用PrivateGPT API快速搭建RAG检索系统并带有引用",
+          "在本地环境中测试和演示AI功能的工作台UI",
+          "将PrivateGPT作为Claude Desktop或Microsoft Excel等工具的本地后端"
+        ],
+        "steps": [
+          "在macOS上使用Homebrew安装：brew tap zylon-ai/tap && brew install private-gpt",
+          "使用UV工具在Linux或Windows上安装private-gpt[core]并指定Python 3.11"
+        ],
+        "requirements": "需要一个运行中的OpenAI兼容的LLM服务器，Ollama是最简便的起点",
+        "verification": "检查API是否正常运行并能返回模型列表，通过UI上传文档并验证检索结果是否带有引用",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.\n\n**PrivateGPT is the open-source API layer that turns local models into production AI applications.**\n\n[](https://github.com/zylon-ai/private-gpt/actions/workflows/tests.yml?query=branch%3Amain)\n[](https://docs.privategpt.dev/)\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compatible inference server.\n\n**PrivateGPT is the open-source API layer that turns local models into production AI applications.**\n\n[](https://github.com/zylon-ai/private-gpt/actions/workflows/tests.yml?query=branch%3Amain)\n[](https://docs.privategpt.dev/)\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "**4. Open the UI**\n\nGo to [http://localhost:8080/ui](http://localhost:8080/ui). The API is at `http://localhost:8080` and follows the [Anthropic API](https://docs.privategpt.dev/api-reference/api-reference) spec.\n\n\n\nThe UI is useful for:\n\n- Sending messages.\n- Selecting models from /v1/models.\n- Uploading documents.\n- Testing retrieval with citations.\n- Enabling tools per chat.\n"
+          },
+          {
+            "field": "steps",
+            "quote": "> For Docker, full installation options, and model configuration see the [full Quickstart guide](https://docs.privategpt.dev/getting-started/quickstart).\n\n**Prerequisites:** You need a running OpenAI-compatible LLM server. [Ollama](https://docs.privategpt.dev/providers/ollama) is the easiest starting point.\n\n**1. Install PrivateGPT**\n\n```bash\n# macOS\nbrew tap zylon-ai/tap\nbrew install private-gpt\n"
+          },
+          {
+            "field": "verification",
+            "quote": "**4. Open the UI**\n\nGo to [http://localhost:8080/ui](http://localhost:8080/ui). The API is at `http://localhost:8080` and follows the [Anthropic API](https://docs.privategpt.dev/api-reference/api-reference) spec.\n\n\n\nThe UI is useful for:\n\n- Sending messages.\n- Selecting models from /v1/models.\n- Uploading documents.\n- Testing retrieval with citations.\n- Enabling tools per chat.\n"
+          }
+        ]
+      },
+      "savedAt": "2026-11-29T08:42:09.498Z",
+      "reviewIssues": [
+        "summary: 缺少关键功能说明（如RAG、MCP、Text-to-SQL等），仅保留了最基础的定义；purpose: 与source中完整的功能列表不匹配，仅提及了‘标准消息API’而忽略了核心能力；scenarios: 直接引用了source中的UI使用要点，缺乏概括性总结且格式不统一；steps: 遗漏了Windows平台的完整安装命令（仅保留了macOS和部分Linux命令），且跳过了LLM服务器启动这一关键前置条件；verification: 仅描述了UI操作，未提供具体的API验证方法或结果对比依据。"
       ]
     }
   }
