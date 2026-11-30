@@ -13891,21 +13891,21 @@
       "id": "boykopovar/anyps5",
       "sourceHash": "53bd49e044336f18cda3712e88a768610273f81513310f085d74f47da82e8e8b",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
-      "attempts": 3,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "attempts": 4,
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/boykopovar/AnyPS5/blob/main/README.md",
       "reason": "source-review-rejected",
-      "lastAttemptAt": "2026-11-28T08:53:50.350Z",
+      "lastAttemptAt": "2026-11-30T09:50:02.113Z",
       "validationIssues": [],
-      "qualityFailures": 3,
-      "nextAttemptAt": "2026-11-30T08:53:50.350Z"
+      "qualityFailures": 4,
+      "nextAttemptAt": "2026-12-02T09:50:02.113Z"
     },
     "keygraphhq/shannon": {
       "id": "keygraphhq/shannon",
       "sourceHash": "acd0c278e6c7e2d5334c437cda81fa6fd1fed38cccd7d1da3229bfa354902e86",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/KeygraphHQ/shannon/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13914,7 +13914,7 @@
       "sourceHash": "04d64a26d762caad03518f2c379908b18e5201c98308b7faf4e7ac4583feabd0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13923,7 +13923,7 @@
       "sourceHash": "6aba91ed355f024080daf64cd7d66457a06404a5dc9ffa2755a86d194e91ac97",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/eternity4719/HowToLiveBetter/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13932,7 +13932,7 @@
       "sourceHash": "a252827b60813a6a0bf92816a9a1f450169fa83b3a0744fc3bc0ddbb7afc93ad",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/ChrisTitusTech/winutil/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13941,7 +13941,7 @@
       "sourceHash": "7e5a433f4aaa171e209cfaadf4ffbc51cf2cc87115738f10f8af3fb5f0fee114",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/bilawalsidhu/gods-eye-view/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13950,7 +13950,7 @@
       "sourceHash": "f33247a7911d8c45484211a7c91d2231b06372d1a52e9f02ae2db5127d9102e0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/commaai/openpilot/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13959,7 +13959,7 @@
       "sourceHash": "a47bc184f89921ce078fa3933ed7f66ec43853d485cea9e88f450ec3aafe2196",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/1c7/chinese-independent-developer/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13968,7 +13968,7 @@
       "sourceHash": "2e6813463659c3ffb19b2bb2b906e4c8d6bd03127b54b4866734e84e15cca6d0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/h5bp/html5-boilerplate/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13977,7 +13977,7 @@
       "sourceHash": "09e50b431be66fba2d8fd033d846587d507610fd2efdb56c262b38a144c82379",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/Imbad0202/academic-research-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13986,7 +13986,7 @@
       "sourceHash": "fc8d7e4f726e078feb9d3ef9e140e05d1bcaa290c73b2b035cc8bd22e7d5be58",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/multica-ai/multica/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13995,7 +13995,7 @@
       "sourceHash": "9005018b15feda556ae301e45d8368e6306e362e1ef8917fbaa356146c91090a",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/ngosang/trackerslist/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14003,17 +14003,23 @@
       "id": "justjavac/wechat-miniapp-radar",
       "sourceHash": "1dd10ed4f4ee464a9cb39a3f329b69c42b53be925f31e46747a5d6a2e64d1213",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
-      "attempts": 0,
-      "lastSeenAt": "2026-11-29T15:02:43.289Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/justjavac/wechat-miniapp-radar/blob/main/README.md",
-      "reason": "awaiting-chinese-guide"
+      "reason": "guide-validation-failed",
+      "lastAttemptAt": "2026-11-30T09:50:02.113Z",
+      "validationIssues": [
+        "missing-chinese-scenarios"
+      ],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-11-30T10:50:02.113Z"
     },
     "huginn/huginn": {
       "id": "huginn/huginn",
       "sourceHash": "c06fb45b8102d439554d99f6182f60154f8820b71c990000f345ec8b60aabf4a",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/huginn/huginn/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14022,7 +14028,7 @@
       "sourceHash": "1f2c3ebc61c6e3eacb2638f3df7f8877eb556671d1ddee398f1f714475a7a5b2",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/nlohmann/json/blob/develop/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14030,25 +14036,25 @@
       "id": "ebony-vinyl/dsh-our-free-model",
       "sourceHash": "c2a61347d88c0150717f12f511853b072ef7fca5d79b87eec0a18ed40a16d057",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
-      "attempts": 3,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "attempts": 4,
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
       "reason": "guide-validation-failed",
-      "lastAttemptAt": "2026-11-28T08:53:50.350Z",
+      "lastAttemptAt": "2026-11-30T09:50:02.113Z",
       "validationIssues": [
         "invalid-chinese-audience",
         "missing-chinese-scenarios",
         "missing-chinese-start-steps"
       ],
-      "qualityFailures": 3,
-      "nextAttemptAt": "2026-11-30T08:53:50.350Z"
+      "qualityFailures": 4,
+      "nextAttemptAt": "2026-12-02T09:50:02.113Z"
     },
     "alishahryar1/free-claude-code": {
       "id": "alishahryar1/free-claude-code",
       "sourceHash": "636c4c1ee22d04f38a7c891dd4bb69df40008b9dce1e175a345ad1cfdaf59854",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/Alishahryar1/free-claude-code/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14057,7 +14063,7 @@
       "sourceHash": "7f5b65f64111b95ba577840f4ac3d45775753ce4fed9dbf89647ebc98d3bd5cc",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 2,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/Gathin23/cleanyourtv/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-20T08:30:18.519Z",
@@ -14072,7 +14078,7 @@
       "sourceHash": "329c8b55dffb71eddec749ffc34cd046a2559a36bf021a2bb35b170a66162de4",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14081,7 +14087,7 @@
       "sourceHash": "ca2ec7ac6304b30fc8403b4f2bf3e8dff329e545e20ca275e3410143404ad102",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/ai-job-search-dev/ai-job-search/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14090,7 +14096,7 @@
       "sourceHash": "667ce0b3e0685d69df2ac897faf5a5bbe5f32c6daada78f27aa289adf8148475",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/coollabsio/coolify/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14108,7 +14114,7 @@
       "sourceHash": "39a2ddac6d96cc5be17f90589ef3bde24c24bf4f93ea2dc3d33badfdc02b5e36",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/azl397985856/leetcode/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14117,7 +14123,7 @@
       "sourceHash": "857e752bc73b46a8223ae4f139f4176b65f7b3de383ce57ed288365f6e10edb5",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/bmad-code-org/BMAD-METHOD/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14126,7 +14132,7 @@
       "sourceHash": "9168748d0f9b448defbd1a2f2bda6f345314b59faa0a12ca036837131772e0e4",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14135,7 +14141,7 @@
       "sourceHash": "158ab4ded1b7da94d20b0d75e25c515d53936330316f275bfdecda096b358fb8",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/mudler/LocalAI/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14144,7 +14150,7 @@
       "sourceHash": "b1a62f82184ae0abd0efd21dce924f3bf4f55a544a22b798d9fd2efc00fb695c",
       "firstSeenAt": "2026-11-22T07:57:57.081Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/sansan0/TrendRadar/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14153,7 +14159,7 @@
       "sourceHash": "c4a50276a16ad4c7d2b90bf58b05251ec9fcd410d3840461af856563a09e702f",
       "firstSeenAt": "2026-11-24T10:53:35.648Z",
       "attempts": 1,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-29T08:42:09.498Z",
@@ -14169,7 +14175,7 @@
       "sourceHash": "109001e8b9d487412d2ed2a6e7af89fca74db184dda51b0b80d331dd07a2fc0a",
       "firstSeenAt": "2026-11-24T10:53:35.648Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T15:02:43.289Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/MHSanaei/3x-ui/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14178,7 +14184,7 @@
       "sourceHash": "53c9c1d943c20cd6fd0bc73208bedabcf1b15412a0a0c12e409dde5aee4e9041",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 3,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/blader/humanizer/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-28T08:53:50.350Z",
@@ -14193,7 +14199,7 @@
       "sourceHash": "31040f644266f79cd276d78adc5364f2f8ad2907c820c4901cf90e2510d7c7eb",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/NanmiCoder/MediaCrawler/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14202,7 +14208,7 @@
       "sourceHash": "1e1297c72d6c658148fae4961158ad79c9363f4207e119cbbd18ac6c7b725c46",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/bojieli/ai-agent-book/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14211,7 +14217,7 @@
       "sourceHash": "210c52d094063611fcbac5df08ca43d4e418e693c086f7d54641a16159e0d4a1",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/aaif-goose/goose/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14219,17 +14225,23 @@
       "id": "cypress-io/cypress",
       "sourceHash": "742eaea218c364224d845c6df4547c9780cb121730e084298bb5b41fd06d415b",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
-      "attempts": 0,
-      "lastSeenAt": "2026-11-29T08:42:09.498Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/cypress-io/cypress/blob/develop/README.md",
-      "reason": "awaiting-chinese-guide"
+      "reason": "guide-validation-failed",
+      "lastAttemptAt": "2026-11-30T09:50:02.113Z",
+      "validationIssues": [
+        "missing-chinese-scenarios"
+      ],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-11-30T10:50:02.113Z"
     },
     "sickn33/agentic-awesome-skills": {
       "id": "sickn33/agentic-awesome-skills",
       "sourceHash": "6a0222588ab277e20106f66f1acfd1998637965e41da485068f344472c745ddf",
       "firstSeenAt": "2026-11-27T09:39:18.927Z",
       "attempts": 0,
-      "lastSeenAt": "2026-11-29T15:02:43.289Z",
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
       "readmeUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14245,20 +14257,55 @@
       "validationIssues": [],
       "qualityFailures": 1,
       "nextAttemptAt": "2026-11-29T09:42:09.498Z"
+    },
+    "concord-net/flclash": {
+      "id": "concord-net/flclash",
+      "sourceHash": "d48d92ee655cb3a4f7127566f59457bdb00439e7910327acd9fc8b4fa360692d",
+      "firstSeenAt": "2026-11-30T09:50:02.113Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
+      "readmeUrl": "https://github.com/concord-net/FlClash/blob/main/README.md",
+      "reason": "source-review-rejected",
+      "lastAttemptAt": "2026-11-30T09:50:02.113Z",
+      "validationIssues": [],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-11-30T10:50:02.113Z"
+    },
+    "serhii-londar/open-source-mac-os-apps": {
+      "id": "serhii-londar/open-source-mac-os-apps",
+      "sourceHash": "6fa5fb1fd3fb09ed99f6b6618dc3ccfe9eb0301f3081d35c015f62ae4aede231",
+      "firstSeenAt": "2026-11-30T09:50:02.113Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
+      "readmeUrl": "https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/README.md",
+      "reason": "source-review-rejected",
+      "lastAttemptAt": "2026-11-30T09:50:02.113Z",
+      "validationIssues": [],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-11-30T10:50:02.113Z"
+    },
+    "bevyengine/bevy": {
+      "id": "bevyengine/bevy",
+      "sourceHash": "3c8b88108acf4ab7deedd37082db729cbff74048517155151db4101af2d50cab",
+      "firstSeenAt": "2026-11-30T09:50:02.113Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-11-30T09:50:02.113Z",
+      "readmeUrl": "https://github.com/bevyengine/bevy/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
     }
   },
   "budget": {
-    "day": "2026-11-29",
+    "day": "2026-11-30",
     "counts": {
-      "openrouter": 17
+      "openrouter": 18
     },
     "lastValidation": {
-      "id": "alibaba/open-code-review",
+      "id": "cypress-io/cypress",
       "model": "nvidia/nemotron-3.5-lightning:free",
       "issues": [
-        "invalid-chinese-audience"
+        "missing-chinese-scenarios"
       ],
-      "checkedAt": "2026-11-29T08:42:09.498Z"
+      "checkedAt": "2026-11-30T09:50:02.113Z"
     }
   },
   "drafts": {
@@ -14312,7 +14359,7 @@
           }
         ]
       },
-      "savedAt": "2026-11-28T08:53:50.350Z",
+      "savedAt": "2026-11-30T09:50:02.113Z",
       "validationIssues": [
         "invalid-chinese-audience",
         "missing-chinese-scenarios",
@@ -14361,7 +14408,7 @@
           }
         ]
       },
-      "savedAt": "2026-11-28T08:53:50.350Z",
+      "savedAt": "2026-11-30T09:50:02.113Z",
       "reviewIssues": [
         "原文复核未通过，请重新逐项检查。"
       ]
@@ -14526,6 +14573,202 @@
       "validationIssues": [
         "missing-chinese-scenarios",
         "missing-chinese-start-steps"
+      ]
+    },
+    "concord-net/flclash|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "d48d92ee655cb3a4f7127566f59457bdb00439e7910327acd9fc8b4fa360692d",
+      "draft": {
+        "kind": "app",
+        "summary": "FlClash是一款基于ClashMeta核心的多平台代理客户端，提供简洁易用的界面，支持Android、Windows、macOS和Linux平台，开源免费且无广告。",
+        "purpose": "用于通过ClashMeta核心实现代理流量的转发、规则路由、延迟测试和系统代理，支持订阅链接导入、自定义规则和代理组管理。",
+        "audience": "代理用户、开发者",
+        "scenarios": [
+          "在移动设备和桌面系统上进行科学上网和网络流量代理",
+          "通过订阅链接快速导入和更新代理节点配置",
+          "进行网络延迟测试和流量监控查看",
+          "在Android TV和桌面系统上使用系统代理或TUN模式"
+        ],
+        "steps": [
+          "从GitHub Releases或官网下载对应平台的安装包",
+          "安装后首次启动需接受免责声明，可通过环境变量FLCLASH_ACCEPT_DISCLAIMER=1静默接受"
+        ],
+        "requirements": "需要科学上网需求的用户，拥有对应操作系统的设备",
+        "verification": "检查FlClash界面是否成功启动并显示代理连接状态，导入订阅链接后验证节点列表是否正确加载",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.\n\n# FlClash\n\nA multi-platform proxy client based on ClashMeta. Simple to use, open source and ad-free.\n\n**English** · [简体中文](README_zh_CN.md)\n\n[](https://github.com/chen08209/FlClash/releases/latest)\n[](https://github.com/chen08209/FlClash/releases)\n[](LICENSE)\n[](https://t.me/FlClash)\n\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.\n\n# FlClash\n\nA multi-platform proxy client based on ClashMeta. Simple to use, open source and ad-free.\n\n**English** · [简体中文](README_zh_CN.md)\n\n[](https://github.com/chen08209/FlClash/releases/latest)\n[](https://github.com/chen08209/FlClash/releases)\n[](LICENSE)\n[](https://t.me/FlClash)\n\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.\n\n# FlClash\n\nA multi-platform proxy client based on ClashMeta. Simple to use, open source and ad-free.\n\n**English** · [简体中文](README_zh_CN.md)\n\n[](https://github.com/chen08209/FlClash/releases/latest)\n[](https://github.com/chen08209/FlClash/releases)\n[](LICENSE)\n[](https://t.me/FlClash)\n\n"
+          },
+          {
+            "field": "steps",
+            "quote": "| Linux | `.deb`, `.rpm` and AppImage, for x64 and ARM64 | See the tray note below. |\n\n\n  \n  \n\n\n**Homebrew**\n\n```bash\nbrew tap chen08209/tap\nbrew install --cask flclash\n```\n\n**macOS first launch**\n\nThe app is not notarized, so macOS refuses to open it the first time. After dragging it to Applications, run\n"
+          },
+          {
+            "field": "verification",
+            "quote": "FlClash starts the core only after the disclaimer is accepted. Where nobody can click it, such as a container, set\n`FLCLASH_ACCEPT_DISCLAIMER=1` in the app's environment to accept it on first launch.\n\n## Usage\n\n**Import a profile from a link.** Opening a link in this form imports the subscription into FlClash. The `clashmeta://`\nand `flclash://` schemes work the same way.\n\n```text\n"
+          }
+        ]
+      },
+      "savedAt": "2026-11-30T09:50:02.113Z",
+      "reviewIssues": [
+        "summary: 与官方简介不符。官方明确为「开源免费且无广告」，draft中未提及开源/免费/无广告，仅称「开源免费且无广告」的关键信息缺失；purpose: 与官方目的描述不符。官方描述核心功能包含「rule routing, proxy groups, latency tests, system proxy and TUN mode」等，draft中仅提及「代理流量的转发、规则路由」并遗漏了延迟测试、系统代理、TUN模式等关键功能；scenarios: 与官方场景不符。官方明确列出「科学上网和网络流量代理」「通过订阅链接快速导入和更新代理节点配置」「进行网络延迟测试和流量监控查看」「在Android TV和桌面系统上使用系统代理或TUN模式」等具体场景，draft中仅列出了泛泛的使用场景且遗漏了关键功能对应的场景；steps: 与官方入门步骤不符。官方提供了下载渠道、首次启动免责声明接受方式、订阅链接导入方式、Android自动化操作等具体步骤，draft中仅列出了下载和首次启动两项，且描述不完整；requirements: 与官方前置条件不符。官方明确列出了各平台的构建依赖（Android需SDK/NDK，Windows需GCC/Inno Setup，macOS需Xcode/Node.js，Linux需Debian/Ubuntu等）和使用要求，draft中仅泛指「需要科学上"
+      ]
+    },
+    "serhii-londar/open-source-mac-os-apps|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "6fa5fb1fd3fb09ed99f6b6618dc3ccfe9eb0301f3081d35c015f62ae4aede231",
+      "draft": {
+        "kind": "list",
+        "summary": "收录1411款macOS开源应用的精选清单，涵盖音频、备份、浏览器、聊天、数据库、开发、编辑器、图形、生产力和实用程序等49个类别，旨在帮助用户发现和贡献免费开源软件。",
+        "purpose": "帮助用户浏览和发现macOS平台上的开源应用，提供分类浏览和搜索功能，支持社区贡献新应用和建议，便于寻找免费替代商业软件。",
+        "audience": "macOS用户、开发者、学生、技术爱好者",
+        "scenarios": [
+          "寻找macOS平台的免费开源替代商业软件",
+          "浏览不同类别的应用以满足特定需求",
+          "了解开源社区的最新应用动态",
+          "为开源应用项目做出贡献"
+        ],
+        "steps": [
+          "访问GitHub仓库浏览应用列表",
+          "使用分类目录浏览特定类型的应用"
+        ],
+        "requirements": "访问GitHub网站或克隆仓库以浏览应用列表",
+        "verification": "检查应用列表是否包含预期类别和数量的应用",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps\n\n# Awesome macOS Open Source Applications\n\n  A curated list of open source applications for macOS\n  \n    \n    \n    \n  \n  \n    \n    \n    \n  \n\n\n\n  Audio •\n  Backup •\n  Browser •\n  Chat •\n  Crypto •\n  Database •\n  Dev •\n  Editors •\n  Graphics •\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "  Productivity •\n  Utilities\n\n\nList of awesome open source applications for macOS. This list contains a lot of native, and cross-platform apps. The main goal of this repository is to find free open source apps and start contributing. Feel free to [contribute](CONTRIBUTING.md) to the list, any suggestions are welcome!\n\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps\n\n# Awesome macOS Open Source Applications\n\n  A curated list of open source applications for macOS\n  \n    \n    \n    \n  \n  \n    \n    \n    \n  \n\n\n\n  Audio •\n  Backup •\n  Browser •\n  Chat •\n  Crypto •\n  Database •\n  Dev •\n  Editors •\n  Graphics •\n"
+          },
+          {
+            "field": "steps",
+            "quote": "### 🎵 Audio (117)\n- [[Un]MuteMic](https://github.com/CocoaHea\n\n### ⬇️ Downloader (17)\n- [App Downloader](https://github.com/yep/app-downloader) - Easily search and download macOS apps from the huge `homebrew cask` app catalog. — `Swift`\n"
+          },
+          {
+            "field": "verification",
+            "quote": "  Productivity •\n  Utilities\n\n\nList of awesome open source applications for macOS. This list contains a lot of native, and cross-platform apps. The main goal of this repository is to find free open source apps and start contributing. Feel free to [contribute](CONTRIBUTING.md) to the list, any suggestions are welcome!\n\n"
+          }
+        ]
+      },
+      "savedAt": "2026-11-30T09:50:02.113Z",
+      "reviewIssues": [
+        "源文本为开源应用列表的目录和统计概览，缺少具体的入门步骤、使用场景细节、验证方法以及对应用分类的完整描述。"
+      ]
+    },
+    "justjavac/wechat-miniapp-radar|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "1dd10ed4f4ee464a9cb39a3f329b69c42b53be925f31e46747a5d6a2e64d1213",
+      "draft": {
+        "kind": "app",
+        "summary": "AI驱动的微信小程序生态技术选型、趋势追踪和迁移诊断工具，将小程序开发资源转化为可筛选、可评估、可对比的技术雷达",
+        "purpose": "帮助产品、研发和架构团队进行微信小程序技术选型，判断Taro、uni-app、原生小程序等方案的风险，并提供选型建议、对比、迁移诊断和生态周报功能",
+        "audience": "产品、研发、架构团队",
+        "scenarios": [
+          "正在做微信小程序技术选型的团队使用雷达页面按推荐状态、风险等级、资源类型、分类和适用场景浏览小程序生态资源",
+          "需要快速搜索资源并跳转常用页面的用户使用Quick Search功能",
+          "对比Taro、uni-app、原生小程序等核心方案的用户使用Compare功能",
+          "输入选型问题获得推荐结论、适用条件、迁移成本和下一步建议的用户使用Advisor功能",
+          "粘贴小程序项目配置识别框架依赖、过时方案和迁移风险的用户使用Doctor功能",
+          "查看小程序生态周报和近期风险信号的用户使用Weekly功能"
+        ],
+        "steps": [
+          "访问在线主站或GitHub仓库进入小程序雷达项目",
+          "在Radar页面按推荐状态、风险等级、资源类型、分类和适用场景浏览小程序生态资源",
+          "在Compare页面对比Taro、uni-app、原生小程序等核心方案",
+          "在Advisor页面输入选型问题获得推荐结论和迁移成本建议",
+          "在Doctor页面粘贴项目配置识别框架依赖和迁移风险",
+          "在Weekly页面查看小程序生态周报和近期风险信号"
+        ],
+        "requirements": "需要访问小程序雷达的在线服务或部署项目，具备微信小程序开发相关的技术选型需求",
+        "verification": "检查是否能成功浏览技术雷达资源、进行核心方案对比以及使用Advisor或Doctor功能获得诊断结果",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": ":traffic_light:小程序雷达：AI 驱动的小程序技术选型、趋势追踪和迁移诊断工具\n\n# 小程序雷达\n\n\nAI 驱动的小程序生态选型与风险评估工具，把微信小程序开发资源转化为可筛选、可评估、可对比的技术雷达。\n\n## 线上地址\n\n- 主站：\n\n## 适合谁\n\n- 正在做微信小程序技术选型的产品、研发和架构团队。\n- 需要判断 Taro、uni-app、原生小程序、组件库、云开发和 SDK 风险的团队。\n- 需要把历史 awesome 列表转成可筛选、可对比、可验证技术雷达的维护者。\n\n## 可以做什么\n\n- Radar：按推荐状态、风险等级、资源类型、分类和适用场景浏览小程序生态资源。\n- Quick Search：快速搜索资源并跳转常用页面。\n- Compare：对比 Taro、uni-app、原生小程序等核心方案。\n"
+          },
+          {
+            "field": "purpose",
+            "quote": ":traffic_light:小程序雷达：AI 驱动的小程序技术选型、趋势追踪和迁移诊断工具\n\n# 小程序雷达\n\n\nAI 驱动的小程序生态选型与风险评估工具，把微信小程序开发资源转化为可筛选、可评估、可对比的技术雷达。\n\n## 线上地址\n\n- 主站：\n\n## 适合谁\n\n- 正在做微信小程序技术选型的产品、研发和架构团队。\n- 需要判断 Taro、uni-app、原生小程序、组件库、云开发和 SDK 风险的团队。\n- 需要把历史 awesome 列表转成可筛选、可对比、可验证技术雷达的维护者。\n\n## 可以做什么\n\n- Radar：按推荐状态、风险等级、资源类型、分类和适用场景浏览小程序生态资源。\n- Quick Search：快速搜索资源并跳转常用页面。\n- Compare：对比 Taro、uni-app、原生小程序等核心方案。\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": ":traffic_light:小程序雷达：AI 驱动的小程序技术选型、趋势追踪和迁移诊断工具\n\n# 小程序雷达\n\n\nAI 驱动的小程序生态选型与风险评估工具，把微信小程序开发资源转化为可筛选、可评估、可对比的技术雷达。\n\n## 线上地址\n\n- 主站：\n\n## 适合谁\n\n- 正在做微信小程序技术选型的产品、研发和架构团队。\n- 需要判断 Taro、uni-app、原生小程序、组件库、云开发和 SDK 风险的团队。\n- 需要把历史 awesome 列表转成可筛选、可对比、可验证技术雷达的维护者。\n\n## 可以做什么\n\n- Radar：按推荐状态、风险等级、资源类型、分类和适用场景浏览小程序生态资源。\n- Quick Search：快速搜索资源并跳转常用页面。\n- Compare：对比 Taro、uni-app、原生小程序等核心方案。\n"
+          },
+          {
+            "field": "steps",
+            "quote": "- [tdesign-miniprogram ★1.3k+](https://github.com/Tencent/tdesign-miniprogram) - TDesign 适配微信小程序的组件库\n- [CloudBase Framework ★1.1k](https://github.com/Tencent/cloudbase-framework) - 腾讯云开发开源一键部署工具，支持部署小程序及云开发应用\n- [小程序开发教程](https://developers.weixin.qq.com/miniprogram/dev/framework/) - 微信小程序官方开发教程与基础框架说明\n\n## 使用入口\n\n- Radar 页面：`/radar`\n- Compare 页面：`/compare`\n- Advisor 页面：`/advisor`\n"
+          },
+          {
+            "field": "verification",
+            "quote": "- Advisor：输入选型问题，获得推荐结论、适用/不适用条件、迁移成本、下一步和证据来源。\n- Doctor：粘贴小程序项目配置，识别框架依赖、过时方案和迁移风险。\n- Weekly：查看小程序生态周报和近期风险信号。\n\n## 数据概览\n\n当前数据集中包含 237 个小程序生态资源。完整资源可在 Radar 页面和导出能力中查看。\n\n| 分类 | 资源数 |\n| --- | ---: |\n| 官方文档 | 6 |\n| 工具 | 44 |\n| 插件 | 13 |\n| 组件 | 64 |\n| 后端SDK组件 | 2 |\n| Demo | 106 |\n\n## 核心样例\n\n- [Taro ★30.6k+](https://github.com/NervJS/taro) - 使用 React 的方式开发小程序的框架，同时支持生成多端应用\n"
+          }
+        ]
+      },
+      "savedAt": "2026-11-30T09:50:02.113Z",
+      "validationIssues": [
+        "missing-chinese-scenarios"
+      ]
+    },
+    "cypress-io/cypress|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "742eaea218c364224d845c6df4547c9780cb121730e084298bb5b41fd06d415b",
+      "draft": {
+        "kind": "cli",
+        "summary": "Cypress是一个质量平台，为团队提供现代Web应用的端到端和组件测试，支持在真实浏览器中运行测试，提供时间旅行调试功能，可与AI代理集成，并支持在CI/CD环境中持续运行。",
+        "purpose": "用于编写和运行端到端及组件测试，实现时间旅行式调试，自动重新运行测试，并将测试集成到CI/CD流水线和AI助手中以实现自动化测试和故障修复。",
+        "audience": "前端开发者、QA工程师、团队协作成员",
+        "scenarios": [
+          "在本地开发环境中编写和运行端到端测试以验证应用功能",
+          "在CI/CD流水线中自动化运行测试以确保代码变更不产生回归",
+          "利用时间旅行调试功能查看测试执行的每一步以快速定位问题",
+          "将Cypress与AI代理集成，让AI自动运行测试、分析失败并尝试修复",
+          "使用Cypress Cloud进行测试结果的持续监控和失败重放分析",
+          "通过社区插件扩展视觉测试、可访问性检查和认证功能"
+        ],
+        "steps": [
+          "使用npm、Yarn、pnpm或Bun安装Cypress到项目中",
+          "在项目根目录下运行npx cypress open启动Cypress测试运行界面"
+        ],
+        "requirements": "需要Node.js环境和包管理器（npm、Yarn、pnpm或Bun），以及一个现代Web浏览器",
+        "verification": "确认Cypress测试运行界面成功打开，能够看到测试规格列表并能够执行测试",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "Fast, easy and reliable testing for anything that runs in a browser.\n\n### \n  AI writes the code. Cypress proves it works.\n\n\n\n\n  Run end-to-end and component tests in a real browser and rewind any failure.\n  Works wherever you do: your machine, CI, or your coding agent.\n\n\n\n  \n  \n  \n  \n\n\n\n  \n  \n  \n\n\n\n  \n\n\n## What is Cypress?\n\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "Fast, easy and reliable testing for anything that runs in a browser.\n\n### \n  AI writes the code. Cypress proves it works.\n\n\n\n\n  Run end-to-end and component tests in a real browser and rewind any failure.\n  Works wherever you do: your machine, CI, or your coding agent.\n\n\n\n  \n  \n  \n  \n\n\n\n  \n  \n  \n\n\n\n  \n\n\n## What is Cypress?\n\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "Fast, easy and reliable testing for anything that runs in a browser.\n\n### \n  AI writes the code. Cypress proves it works.\n\n\n\n\n  Run end-to-end and component tests in a real browser and rewind any failure.\n  Works wherever you do: your machine, CI, or your coding agent.\n\n\n\n  \n  \n  \n  \n\n\n\n  \n  \n  \n\n\n\n  \n\n\n## What is Cypress?\n\n"
+          },
+          {
+            "field": "steps",
+            "quote": "Install Cypress for Mac, Linux, or Windows with your package manager of choice, then [get started](https://on.cypress.io/install?utm_source=github&utm_medium=readme&utm_campaign=cypress-repo&utm_content=install-get-started).\n\n```bash\nnpm install cypress --save-dev   # npm\nyarn add cypress --dev           # Yarn\npnpm add cypress --save-dev      # pnpm\nbun add cypress --dev            # Bun\n```\n\n"
+          },
+          {
+            "field": "verification",
+            "quote": "### Quick start\n\nOpen Cypress from your project root:\n\n```bash\nnpx cypress open\n```\n\n**Coding with an AI agent?** Leave Cypress open and let the agent drive it from another terminal with [`cypress tap`](https://docs.cypress.io/app/tooling/cypress-tap?utm_source=github&utm_medium=readme&utm_campaign=cypress-repo&utm_content=quick-start-cypress-tap). It can run a spec, check its status, and read the"
+          }
+        ]
+      },
+      "savedAt": "2026-11-30T09:50:02.113Z",
+      "validationIssues": [
+        "missing-chinese-scenarios"
       ]
     }
   }
