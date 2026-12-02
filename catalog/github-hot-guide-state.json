@@ -13892,7 +13892,7 @@
       "sourceHash": "53bd49e044336f18cda3712e88a768610273f81513310f085d74f47da82e8e8b",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 4,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/boykopovar/AnyPS5/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-11-30T09:50:02.113Z",
@@ -13905,16 +13905,16 @@
       "sourceHash": "acd0c278e6c7e2d5334c437cda81fa6fd1fed38cccd7d1da3229bfa354902e86",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/KeygraphHQ/shannon/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "cheaper-inference/omniroute": {
       "id": "cheaper-inference/omniroute",
-      "sourceHash": "04d64a26d762caad03518f2c379908b18e5201c98308b7faf4e7ac4583feabd0",
+      "sourceHash": "c346de3a56fe41c568007f0d8fab1beab785bb899bb508ad2be700de257717b2",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13923,7 +13923,7 @@
       "sourceHash": "6aba91ed355f024080daf64cd7d66457a06404a5dc9ffa2755a86d194e91ac97",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/eternity4719/HowToLiveBetter/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13932,7 +13932,7 @@
       "sourceHash": "a252827b60813a6a0bf92816a9a1f450169fa83b3a0744fc3bc0ddbb7afc93ad",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/ChrisTitusTech/winutil/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13941,7 +13941,7 @@
       "sourceHash": "7e5a433f4aaa171e209cfaadf4ffbc51cf2cc87115738f10f8af3fb5f0fee114",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/bilawalsidhu/gods-eye-view/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13950,7 +13950,7 @@
       "sourceHash": "f33247a7911d8c45484211a7c91d2231b06372d1a52e9f02ae2db5127d9102e0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/commaai/openpilot/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13959,7 +13959,7 @@
       "sourceHash": "a47bc184f89921ce078fa3933ed7f66ec43853d485cea9e88f450ec3aafe2196",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/1c7/chinese-independent-developer/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13968,7 +13968,7 @@
       "sourceHash": "2e6813463659c3ffb19b2bb2b906e4c8d6bd03127b54b4866734e84e15cca6d0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/h5bp/html5-boilerplate/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13977,7 +13977,7 @@
       "sourceHash": "09e50b431be66fba2d8fd033d846587d507610fd2efdb56c262b38a144c82379",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/Imbad0202/academic-research-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13986,7 +13986,7 @@
       "sourceHash": "fc8d7e4f726e078feb9d3ef9e140e05d1bcaa290c73b2b035cc8bd22e7d5be58",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/multica-ai/multica/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13995,7 +13995,7 @@
       "sourceHash": "9005018b15feda556ae301e45d8368e6306e362e1ef8917fbaa356146c91090a",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/ngosang/trackerslist/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14004,7 +14004,7 @@
       "sourceHash": "1dd10ed4f4ee464a9cb39a3f329b69c42b53be925f31e46747a5d6a2e64d1213",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/justjavac/wechat-miniapp-radar/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-30T09:50:02.113Z",
@@ -14019,7 +14019,7 @@
       "sourceHash": "c06fb45b8102d439554d99f6182f60154f8820b71c990000f345ec8b60aabf4a",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/huginn/huginn/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14028,7 +14028,7 @@
       "sourceHash": "1f2c3ebc61c6e3eacb2638f3df7f8877eb556671d1ddee398f1f714475a7a5b2",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/nlohmann/json/blob/develop/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14036,34 +14036,40 @@
       "id": "ebony-vinyl/dsh-our-free-model",
       "sourceHash": "c2a61347d88c0150717f12f511853b072ef7fca5d79b87eec0a18ed40a16d057",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
-      "attempts": 4,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "attempts": 5,
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
       "reason": "guide-validation-failed",
-      "lastAttemptAt": "2026-11-30T09:50:02.113Z",
+      "lastAttemptAt": "2026-12-02T22:41:52.271Z",
       "validationIssues": [
         "invalid-chinese-audience",
         "missing-chinese-scenarios",
         "missing-chinese-start-steps"
       ],
-      "qualityFailures": 4,
-      "nextAttemptAt": "2026-12-02T09:50:02.113Z"
+      "qualityFailures": 5,
+      "nextAttemptAt": "2026-12-04T22:41:52.271Z"
     },
     "alishahryar1/free-claude-code": {
       "id": "alishahryar1/free-claude-code",
       "sourceHash": "636c4c1ee22d04f38a7c891dd4bb69df40008b9dce1e175a345ad1cfdaf59854",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
-      "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/Alishahryar1/free-claude-code/blob/main/README.md",
-      "reason": "awaiting-chinese-guide"
+      "reason": "guide-validation-failed",
+      "lastAttemptAt": "2026-12-02T22:41:52.271Z",
+      "validationIssues": [
+        "missing-chinese-scenarios"
+      ],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-12-02T23:41:52.271Z"
     },
     "gathin23/cleanyourtv": {
       "id": "gathin23/cleanyourtv",
       "sourceHash": "7f5b65f64111b95ba577840f4ac3d45775753ce4fed9dbf89647ebc98d3bd5cc",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 2,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/Gathin23/cleanyourtv/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-20T08:30:18.519Z",
@@ -14078,7 +14084,7 @@
       "sourceHash": "329c8b55dffb71eddec749ffc34cd046a2559a36bf021a2bb35b170a66162de4",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14087,7 +14093,7 @@
       "sourceHash": "ca2ec7ac6304b30fc8403b4f2bf3e8dff329e545e20ca275e3410143404ad102",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/ai-job-search-dev/ai-job-search/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14096,7 +14102,7 @@
       "sourceHash": "667ce0b3e0685d69df2ac897faf5a5bbe5f32c6daada78f27aa289adf8148475",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/coollabsio/coolify/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14114,7 +14120,7 @@
       "sourceHash": "39a2ddac6d96cc5be17f90589ef3bde24c24bf4f93ea2dc3d33badfdc02b5e36",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/azl397985856/leetcode/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14123,7 +14129,7 @@
       "sourceHash": "857e752bc73b46a8223ae4f139f4176b65f7b3de383ce57ed288365f6e10edb5",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/bmad-code-org/BMAD-METHOD/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14132,7 +14138,7 @@
       "sourceHash": "9168748d0f9b448defbd1a2f2bda6f345314b59faa0a12ca036837131772e0e4",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14141,7 +14147,7 @@
       "sourceHash": "158ab4ded1b7da94d20b0d75e25c515d53936330316f275bfdecda096b358fb8",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/mudler/LocalAI/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14150,7 +14156,7 @@
       "sourceHash": "b1a62f82184ae0abd0efd21dce924f3bf4f55a544a22b798d9fd2efc00fb695c",
       "firstSeenAt": "2026-11-22T07:57:57.081Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/sansan0/TrendRadar/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14158,24 +14164,24 @@
       "id": "bilibili/gpt-sovits",
       "sourceHash": "c4a50276a16ad4c7d2b90bf58b05251ec9fcd410d3840461af856563a09e702f",
       "firstSeenAt": "2026-11-24T10:53:35.648Z",
-      "attempts": 1,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "attempts": 2,
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
       "reason": "guide-validation-failed",
-      "lastAttemptAt": "2026-11-29T08:42:09.498Z",
+      "lastAttemptAt": "2026-12-02T22:41:52.271Z",
       "validationIssues": [
         "missing-chinese-scenarios",
         "missing-chinese-start-steps"
       ],
-      "qualityFailures": 1,
-      "nextAttemptAt": "2026-11-29T09:42:09.498Z"
+      "qualityFailures": 2,
+      "nextAttemptAt": "2026-12-02T23:41:52.271Z"
     },
     "mhsanaei/3x-ui": {
       "id": "mhsanaei/3x-ui",
       "sourceHash": "109001e8b9d487412d2ed2a6e7af89fca74db184dda51b0b80d331dd07a2fc0a",
       "firstSeenAt": "2026-11-24T10:53:35.648Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/MHSanaei/3x-ui/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-12-01T17:21:33.915Z",
@@ -14188,7 +14194,7 @@
       "sourceHash": "53c9c1d943c20cd6fd0bc73208bedabcf1b15412a0a0c12e409dde5aee4e9041",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 4,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/blader/humanizer/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-12-01T17:21:33.915Z",
@@ -14203,7 +14209,7 @@
       "sourceHash": "31040f644266f79cd276d78adc5364f2f8ad2907c820c4901cf90e2510d7c7eb",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/NanmiCoder/MediaCrawler/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14212,7 +14218,7 @@
       "sourceHash": "1e1297c72d6c658148fae4961158ad79c9363f4207e119cbbd18ac6c7b725c46",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/bojieli/ai-agent-book/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14221,7 +14227,7 @@
       "sourceHash": "210c52d094063611fcbac5df08ca43d4e418e693c086f7d54641a16159e0d4a1",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/aaif-goose/goose/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14230,7 +14236,7 @@
       "sourceHash": "742eaea218c364224d845c6df4547c9780cb121730e084298bb5b41fd06d415b",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/cypress-io/cypress/blob/develop/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-30T09:50:02.113Z",
@@ -14245,7 +14251,7 @@
       "sourceHash": "6a0222588ab277e20106f66f1acfd1998637965e41da485068f344472c745ddf",
       "firstSeenAt": "2026-11-27T09:39:18.927Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-12-01T17:21:33.915Z",
@@ -14271,7 +14277,7 @@
       "sourceHash": "d48d92ee655cb3a4f7127566f59457bdb00439e7910327acd9fc8b4fa360692d",
       "firstSeenAt": "2026-11-30T09:50:02.113Z",
       "attempts": 2,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/concord-net/FlClash/blob/main/README.md",
       "reason": "daily-budget-exhausted",
       "lastAttemptAt": "2026-12-01T17:21:33.915Z",
@@ -14284,7 +14290,7 @@
       "sourceHash": "6fa5fb1fd3fb09ed99f6b6618dc3ccfe9eb0301f3081d35c015f62ae4aede231",
       "firstSeenAt": "2026-11-30T09:50:02.113Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-11-30T09:50:02.113Z",
@@ -14297,7 +14303,7 @@
       "sourceHash": "3c8b88108acf4ab7deedd37082db729cbff74048517155151db4101af2d50cab",
       "firstSeenAt": "2026-11-30T09:50:02.113Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/bevyengine/bevy/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-12-01T17:21:33.915Z",
@@ -14309,28 +14315,60 @@
       "id": "hindsightai/hindsight",
       "sourceHash": "fff3987c96f33161277f01174e0704627a1cd9f1313f08bf82cc1b0e26582193",
       "firstSeenAt": "2026-12-01T17:21:33.915Z",
-      "attempts": 1,
-      "lastSeenAt": "2026-12-01T17:21:33.915Z",
+      "attempts": 2,
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
       "readmeUrl": "https://github.com/hindsightai/hindsight/blob/main/README.md",
       "reason": "source-review-rejected",
-      "lastAttemptAt": "2026-12-01T17:21:33.915Z",
+      "lastAttemptAt": "2026-12-02T22:41:52.271Z",
       "validationIssues": [],
+      "qualityFailures": 2,
+      "nextAttemptAt": "2026-12-02T23:41:52.271Z"
+    },
+    "tashfeenahmed/freellmapi": {
+      "id": "tashfeenahmed/freellmapi",
+      "sourceHash": "5e53d6d4113c1cc9c7bb885664ec72e340611c39493d3c77fbfcda83ac5796ff",
+      "firstSeenAt": "2026-12-02T22:41:52.271Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "readmeUrl": "https://github.com/tashfeenahmed/freellmapi/blob/main/README.md",
+      "reason": "guide-validation-failed",
+      "lastAttemptAt": "2026-12-02T22:41:52.271Z",
+      "validationIssues": [
+        "missing-chinese-scenarios",
+        "missing-chinese-start-steps"
+      ],
       "qualityFailures": 1,
-      "nextAttemptAt": "2026-12-01T18:21:33.915Z"
+      "nextAttemptAt": "2026-12-02T23:41:52.271Z"
+    },
+    "niko1221/strata": {
+      "id": "niko1221/strata",
+      "sourceHash": "8c7c14ec7086fc28ad99f5c35d45e427e9f69aabfaa7236105902de565a88a30",
+      "firstSeenAt": "2026-12-02T22:41:52.271Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "readmeUrl": "https://github.com/Niko1221/Strata/blob/main/README.md",
+      "reason": "guide-validation-failed",
+      "lastAttemptAt": "2026-12-02T22:41:52.271Z",
+      "validationIssues": [
+        "missing-chinese-scenarios"
+      ],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-12-02T23:41:52.271Z"
     }
   },
   "budget": {
-    "day": "2026-12-01",
+    "day": "2026-12-02",
     "counts": {
-      "openrouter": 20
+      "openrouter": 16
     },
     "lastValidation": {
-      "id": "blader/humanizer",
+      "id": "bilibili/gpt-sovits",
       "model": "nvidia/nemotron-3.5-lightning:free",
       "issues": [
-        "missing-chinese-scenarios"
+        "missing-chinese-scenarios",
+        "missing-chinese-start-steps"
       ],
-      "checkedAt": "2026-12-01T17:21:33.915Z"
+      "checkedAt": "2026-12-02T22:41:52.271Z"
     }
   },
   "drafts": {
@@ -14384,7 +14422,7 @@
           }
         ]
       },
-      "savedAt": "2026-11-30T09:50:02.113Z",
+      "savedAt": "2026-12-02T22:41:52.271Z",
       "validationIssues": [
         "invalid-chinese-audience",
         "missing-chinese-scenarios",
@@ -14594,7 +14632,7 @@
           }
         ]
       },
-      "savedAt": "2026-11-29T08:42:09.498Z",
+      "savedAt": "2026-12-02T22:41:52.271Z",
       "validationIssues": [
         "missing-chinese-scenarios",
         "missing-chinese-start-steps"
@@ -14884,9 +14922,9 @@
           }
         ]
       },
-      "savedAt": "2026-12-01T17:21:33.915Z",
+      "savedAt": "2026-12-02T22:41:52.271Z",
       "reviewIssues": [
-        "summary: 中文简介未准确对应官方英文原文。官方强调 'learn over time' 而非单纯 'recall conversation history'，草稿中仅提及 '随时间学习' 略显简化；purpose: 缺少关键的技术细节，如 25+ LLM 提供商支持、Docker/pip/Kubernetes/Cloud 四种部署方式及具体客户端安装命令，草稿仅泛泛而谈 '支持25+大语言模型提供商' 且未列出部署选项；scenarios: 缺少具体使用场景描述，如长期对话上下文保持、替代 RAG/知识图谱的使用场景等，草稿中仅列出模糊的 '长期学习和记忆'；steps: Docker 启动命令缺少关键环境变量（如 HINDSIGHT_API_LLM_API_KEY 的具体赋值方式）和卷挂载参数，pip 安装命令未完整，Kubernetes Helm 部署片段也未完整出现；verification: 与官方文档中 'API: http://localhost:8888' 和 UI: http://localhost:9999 的描述不符，草稿中仅模糊提及 '检查API服务是否正常启动'，缺少具体的启动成功验证方法；evidence: 引用的证据片段多为片段或无关内容，未能有效支撑草稿中的关键claim。"
+        "summary: 中文简介概括正确，但未引用原文关键技术细节（如 'eliminates shortcomings of RAG and knowledge graph', 'state-of-the-art performance on long term memory tasks'）。\npurpose: 中文描述存在概括偏差，未完整覆盖 25+ LLM 提供商细节、部署选项差异（Docker/Kubernetes/Cloud）及客户端安装命令。\naudience: 缺少原文中 'AI开发者、智能体工程师' 等具体分类，且未提及 'coding agents'、 'MCP' 等使用场景。\nscenarios: 简化过度，遗漏 '长期记忆任务基准测试（LongMemEval）'、 'Fortune 500 企业使用' 等关键依据。\nsteps: 仅保留 Docker 启动命令，遗漏 pip 安装、Kubernetes Helm 部署、Hindsight Cloud 托管等其他部署方式。\nrequirements: 仅列出 OpenAI API 密钥和 Docker，未提及 PostgreSQL、外部数据库、Helm 设置等前置条件。\nverification: 引用的证据与原文无关，原文验证方法为检查 API 服务是否启动（http://localhost:8888）并确认客户端可"
       ]
     },
     "mhsanaei/3x-ui|openrouter/nvidia/nemotron-3.5-lightning:free": {
@@ -15033,6 +15071,159 @@
       "savedAt": "2026-12-01T17:21:33.915Z",
       "reviewIssues": [
         "summary: 仅引用了README开头的几行，未涵盖Data-driven、ECS架构、模块化等关键设计目标；purpose: 与source中'What is Bevy?'段落完全重复，未提炼出具体用途；scenarios: 与source中Design Goals和About部分未建立对应关系，内容流于表面；steps: 仅保留了'检查Rust环境'和'克隆仓库'两条，漏掉了Setup guide、运行examples的具体命令；verification: 引用的证据片段为空或仅包含开头文字，缺乏实际可验证的结果描述；evidence: 多个字段引用的quote均为源文本的片段，未对应具体的中文导读内容。"
+      ]
+    },
+    "alishahryar1/free-claude-code|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "636c4c1ee22d04f38a7c891dd4bb69df40008b9dce1e175a345ad1cfdaf59854",
+      "draft": {
+        "kind": "cli",
+        "summary": "使用 Claude Code、Codex、Pi、OpenCode 等 12 种编码助手，通过单一终端工具免费获取 1.3B+ 代币，支持多模型和多 API 供应商，并提供浏览器原生会话功能，语音支持且符合使用条款。",
+        "purpose": "让用户无需付费即可使用多种编码模型和工具，统一管理不同的编码助手和 API 访问，实现代币使用的自由和灵活性，支持语音交互和浏览器原生会话。",
+        "audience": "开发者、程序员",
+        "scenarios": [
+          "在终端中使用多种编码助手进行代码编写和任务自动化",
+          "通过浏览器原生会话使用多模型编码工具，无需本地安装即可体验",
+          "使用不同的 API 供应商（Anthropic、OpenAI、Gemini）调用模型进行开发任务",
+          "在 IDE 或编辑器中集成多种编码模型，统一管理和调用",
+          "通过语音接口使用编码助手进行编程操作",
+          "在移动设备或手机上通过单一工具访问多种编码模型"
+        ],
+        "steps": [
+          "在 macOS 或 Linux 系统上运行安装脚本：curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh",
+          "按照提示选择至少一种编码助手，并可选启用 RTK 和 Headroom 进行 Token 优化"
+        ],
+        "requirements": "系统需支持 curl 和 Shell 执行脚本，或 Windows 系统需支持 PowerShell，具备 Python 和 uv 的基本环境，需要申请 Anthropic、OpenAI 或 Gemini 等 API 密钥。",
+        "verification": "运行 fcc-server --version 检查安装版本，确认命令行工具已成功安装并可用，随后选择编码助手并验证是否能正常调用模型。",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)\n\n# \n  \n    \n    \n  \n\n\n\n[](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE)\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)\n\n# \n  \n    \n    \n  \n\n\n\n[](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE)\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)\n\n# \n  \n    \n    \n  \n\n\n\n[](https://github.com/Alishahryar1/free-claude-code/blob/main/LICENSE)\n"
+          },
+          {
+            "field": "steps",
+            "quote": ") (`generateContent`). See [Use The API \n\n### 1. Install\n\nmacOS/Linux:\n\n```bash\ncurl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh\n```\n\nWindows PowerShell:\n\n```powershell\n& ([scriptblock]::Create((irm \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.ps1\")))\n```\n\n"
+          },
+          {
+            "field": "verification",
+            "quote": "When prompted, choose at least one coding agent and optionally enable [RTK](https://github.com/rtk-ai/rtk) + [Headroom](https://github.com/headroomlabs-ai/headroom) token optimization for supported agents.\n\n\n\n## Manage Your Installation\n\nRun `fcc-server --version` to check the installed version without starting FCC.\n\n\n\n### Uninstall\n\n"
+          }
+        ]
+      },
+      "savedAt": "2026-12-02T22:41:52.271Z",
+      "validationIssues": [
+        "missing-chinese-scenarios"
+      ]
+    },
+    "tashfeenahmed/freellmapi|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "5e53d6d4113c1cc9c7bb885664ec72e340611c39493d3c77fbfcda83ac5796ff",
+      "draft": {
+        "kind": "self",
+        "summary": "FreeLLMAPI聚合87个免费LLM提供商的1313个模型端点，通过单一/v1接口提供统一访问，支持智能路由和自动故障转移，个人实验使用。",
+        "purpose": "聚合多个免费LLM提供商的访问，提供统一的OpenAI兼容API接口，实现模型路由、故障转移和使用量跟踪，帮助用户在免费额度内使用多种模型。",
+        "audience": "AI开发者、研究人员",
+        "scenarios": [
+          "想要免费使用多个LLM模型的开发者",
+          "需要统一API接口访问不同提供商模型的用户",
+          "希望实现模型故障转移和路由的项目",
+          "个人实验和测试不同LLM模型的研究人员",
+          "需要跨提供商统一调用的AI应用集成"
+        ],
+        "steps": [
+          "curl -fsSL https://freellmapi.co/install.sh | bash",
+          "Open http://localhost:3001, add provider keys on the Keys page, reorder the Fallback Chain to taste, and grab your unified API key from the Keys page header"
+        ],
+        "requirements": "Docker环境，用于运行容器和设置freellmapi目录",
+        "verification": "检查容器是否成功启动并访问localhost:3001界面，并在Keys页面获取统一API key",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.\n\n# FreeLLMAPI\n\n**10.1 billion tokens per month.  87 free LLM providers. 1,313 free model endpoints. One OpenAI-compatible endpoint.**\n\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "Aggregate free tiers from dozens of providers, plus custom OpenAI-compatible chat, embedding, image, and audio endpoints, behind a single `/v1` API. Keys are stored encrypted. A router picks the best available model for each request, falls over to the next provider when one is rate-limited, and tracks per-key usage so you stay under every free-tier cap.\n\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.\n\n# FreeLLMAPI\n\n**10.1 billion tokens per month.  87 free LLM providers. 1,313 free model endpoints. One OpenAI-compatible endpoint.**\n\n"
+          },
+          {
+            "field": "steps",
+            "quote": "**One-liner** (Docker required — sets up `~/freellmapi`, generates an encryption key, pulls the image, and starts the container):\n\n```bash\ncurl -fsSL https://freellmapi.co/install.sh | bash\n```\n\nPrefer to read before you pipe to bash? [The script is here](https://freellmapi.co/install.sh). Re-running it is safe: your `.env` (and encryption key) is preserved and the container updates to `:latest`.\n\n"
+          },
+          {
+            "field": "verification",
+            "quote": "Open http://localhost:3001, add your provider keys on the **Keys** page, reorder the **Fallback Chain** to taste, and grab your unified API key from the **Keys** page header. That unified key is what you point your OpenAI SDK at.\n\n"
+          }
+        ]
+      },
+      "savedAt": "2026-12-02T22:41:52.271Z",
+      "validationIssues": [
+        "missing-chinese-scenarios",
+        "missing-chinese-start-steps"
+      ]
+    },
+    "niko1221/strata|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "8c7c14ec7086fc28ad99f5c35d45e427e9f69aabfaa7236105902de565a88a30",
+      "draft": {
+        "kind": "app",
+        "summary": "Qwen3.8-Flash-Next在任何消费级硬件上运行，提供一键安装的Windows/Linux版本，内置Strata推理引擎，可在本地运行OpenAI/Anthropic API，支持可选图像输入。",
+        "purpose": "在个人电脑上运行强大的AI模型，支持聊天、代码生成和图像处理，无需账号即可本地使用。",
+        "audience": "个人用户、开发者、AI爱好者",
+        "scenarios": [
+          "在个人电脑上本地运行大型语言模型进行对话交互",
+          "使用本地部署的方式进行代码辅助和编程任务",
+          "在低显存硬件上运行压缩模型进行图像处理工作",
+          "无需联网账号即可体验开源AI推理功能",
+          "使用Strata连接Claude Code或OpenCode等开发工具进行集成开发",
+          "在不同操作系统上快速尝试多种模型配置",
+          "利用本地推理保护隐私并降低使用成本",
+          "通过一键安装快速部署AI模型进行个人项目开发"
+        ],
+        "steps": [
+          "从GitHub releases页面下载对应系统的Strata安装包",
+          "运行安装程序并完成安装向导，首次启动会自动下载引擎",
+          "选择并下载适合硬件配置的模型包",
+          "启动Strata应用程序并开始与模型对话聊天",
+          "在终端中使用strata launch命令启动并选择模型",
+          "使用strata connect连接Claude Code或OpenCode等开发工具"
+        ],
+        "requirements": "拥有支持的NVIDIA/AMD/Intel硬件或Apple Silicon电脑，至少4GB显存建议下载SQ-10模型包",
+        "verification": "检查模型是否成功加载并开始生成回复，观察硬件资源使用情况确认推理过程正常运行",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.\n\n### Run powerful AI on your own computer.\n\nChat, code and work with images, locally.\n\n\n  Models · Install ·\n  Hardware · Tools ·\n  Help · Support\n\n\n\n  \n  \n  \n  \n\n\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.\n\n### Run powerful AI on your own computer.\n\nChat, code and work with images, locally.\n\n\n  Models · Install ·\n  Hardware · Tools ·\n  Help · Support\n\n\n\n  \n  \n  \n  \n\n\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "Qwen3.8-Flash-Next on any consumer hardware: one-click install for Windows / Linux. Strata inference engine, OpenAI/Anthropic API on localhost, optional image input.\n\n### Run powerful AI on your own computer.\n\nChat, code and work with images, locally.\n\n\n  Models · Install ·\n  Hardware · Tools ·\n  Help · Support\n\n\n\n  \n  \n  \n  \n\n\n"
+          },
+          {
+            "field": "steps",
+            "quote": "**[Download Strata for Windows, Linux or Mac →](https://github.com/Niko1221/Strata/releases/latest)**\n\nInstall the app, choose a model, and start chatting. There is one installer for each system. On first start the app\ndownloads the engine for your graphics card. [Help with the installer](docs/INSTALL.md#the-app).\n\n"
+          },
+          {
+            "field": "verification",
+            "quote": "curl -fsSL --connect-timeout 15 --max-time 120 https://github.com/Niko1221/Strata/releases/latest/download/install.sh -o install.sh && sh install.sh\n```\n\n**Windows PowerShell**\n\n```powershell\nirm -TimeoutSec 120 https://github.com/Niko1221/Strata/releases/latest/download/install.ps1 | iex\n```\n\nOn Windows, open a new terminal afterwards. Then:\n\n```sh\nstrata launch\n```\n\n"
+          }
+        ]
+      },
+      "savedAt": "2026-12-02T22:41:52.271Z",
+      "validationIssues": [
+        "missing-chinese-scenarios"
       ]
     }
   }
