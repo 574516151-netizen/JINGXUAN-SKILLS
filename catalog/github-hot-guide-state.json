@@ -13889,41 +13889,37 @@
   "pending": {
     "boykopovar/anyps5": {
       "id": "boykopovar/anyps5",
-      "sourceHash": "53bd49e044336f18cda3712e88a768610273f81513310f085d74f47da82e8e8b",
+      "sourceHash": "6f9a4d2a1ad0c94614788382cc1b4250a6c780b601bb2f03e85239222e414c2f",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
-      "attempts": 4,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/boykopovar/AnyPS5/blob/main/README.md",
-      "reason": "source-review-rejected",
-      "lastAttemptAt": "2026-11-30T09:50:02.113Z",
-      "validationIssues": [],
-      "qualityFailures": 4,
-      "nextAttemptAt": "2026-12-02T09:50:02.113Z"
+      "reason": "awaiting-chinese-guide"
     },
     "keygraphhq/shannon": {
       "id": "keygraphhq/shannon",
       "sourceHash": "acd0c278e6c7e2d5334c437cda81fa6fd1fed38cccd7d1da3229bfa354902e86",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/KeygraphHQ/shannon/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "cheaper-inference/omniroute": {
       "id": "cheaper-inference/omniroute",
-      "sourceHash": "c346de3a56fe41c568007f0d8fab1beab785bb899bb508ad2be700de257717b2",
+      "sourceHash": "fc25cafb68174e089e8cff5cad7dfdaea98c9f0ec6fe6d7ccdf1cbe149fa4f80",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/cheaper-inference/OmniRoute/blob/release/v3.8.55/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "eternity4719/howtolivebetter": {
       "id": "eternity4719/howtolivebetter",
-      "sourceHash": "6aba91ed355f024080daf64cd7d66457a06404a5dc9ffa2755a86d194e91ac97",
+      "sourceHash": "7f15b370a7898065a2655d2dfef49a5f879e443eb6d0caf89f9e7d111973de9c",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/eternity4719/HowToLiveBetter/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13932,7 +13928,7 @@
       "sourceHash": "a252827b60813a6a0bf92816a9a1f450169fa83b3a0744fc3bc0ddbb7afc93ad",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/ChrisTitusTech/winutil/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13941,7 +13937,7 @@
       "sourceHash": "7e5a433f4aaa171e209cfaadf4ffbc51cf2cc87115738f10f8af3fb5f0fee114",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/bilawalsidhu/gods-eye-view/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13950,16 +13946,16 @@
       "sourceHash": "f33247a7911d8c45484211a7c91d2231b06372d1a52e9f02ae2db5127d9102e0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/commaai/openpilot/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "1c7/chinese-independent-developer": {
       "id": "1c7/chinese-independent-developer",
-      "sourceHash": "a47bc184f89921ce078fa3933ed7f66ec43853d485cea9e88f450ec3aafe2196",
+      "sourceHash": "c3c697af6a54c8b2bbe1c0561b4955fce3dd00203c20a3173e43507991bd3882",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/1c7/chinese-independent-developer/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13968,7 +13964,7 @@
       "sourceHash": "2e6813463659c3ffb19b2bb2b906e4c8d6bd03127b54b4866734e84e15cca6d0",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/h5bp/html5-boilerplate/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -13977,25 +13973,25 @@
       "sourceHash": "09e50b431be66fba2d8fd033d846587d507610fd2efdb56c262b38a144c82379",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/Imbad0202/academic-research-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "multica-ai/multica": {
       "id": "multica-ai/multica",
-      "sourceHash": "fc8d7e4f726e078feb9d3ef9e140e05d1bcaa290c73b2b035cc8bd22e7d5be58",
+      "sourceHash": "257c7bb1b6386cd694fd4afe0ac16afae052e4604bb7d9c6c70769a710ead5a6",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/multica-ai/multica/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "ngosang/trackerslist": {
       "id": "ngosang/trackerslist",
-      "sourceHash": "9005018b15feda556ae301e45d8368e6306e362e1ef8917fbaa356146c91090a",
+      "sourceHash": "0ac8646541cbf09bb26a9b0fccb84abb24ea83a2694b27e28c1ae87b45a1203e",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/ngosang/trackerslist/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14004,7 +14000,7 @@
       "sourceHash": "1dd10ed4f4ee464a9cb39a3f329b69c42b53be925f31e46747a5d6a2e64d1213",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/justjavac/wechat-miniapp-radar/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-30T09:50:02.113Z",
@@ -14019,7 +14015,7 @@
       "sourceHash": "c06fb45b8102d439554d99f6182f60154f8820b71c990000f345ec8b60aabf4a",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/huginn/huginn/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14028,48 +14024,44 @@
       "sourceHash": "1f2c3ebc61c6e3eacb2638f3df7f8877eb556671d1ddee398f1f714475a7a5b2",
       "firstSeenAt": "2026-11-12T08:17:45.578Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/nlohmann/json/blob/develop/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "ebony-vinyl/dsh-our-free-model": {
       "id": "ebony-vinyl/dsh-our-free-model",
-      "sourceHash": "c2a61347d88c0150717f12f511853b072ef7fca5d79b87eec0a18ed40a16d057",
+      "sourceHash": "4cd2958b7f2edd6a0ae95af77d0dfcc0067f1f196d7afac22844449e272696ce",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
-      "attempts": 5,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-      "reason": "guide-validation-failed",
-      "lastAttemptAt": "2026-12-02T22:41:52.271Z",
-      "validationIssues": [
-        "invalid-chinese-audience",
-        "missing-chinese-scenarios",
-        "missing-chinese-start-steps"
-      ],
-      "qualityFailures": 5,
-      "nextAttemptAt": "2026-12-04T22:41:52.271Z"
+      "reason": "source-review-rejected",
+      "lastAttemptAt": "2026-12-04T01:58:25.440Z",
+      "validationIssues": [],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-12-04T02:58:25.440Z"
     },
     "alishahryar1/free-claude-code": {
       "id": "alishahryar1/free-claude-code",
       "sourceHash": "636c4c1ee22d04f38a7c891dd4bb69df40008b9dce1e175a345ad1cfdaf59854",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
-      "attempts": 1,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "attempts": 2,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/Alishahryar1/free-claude-code/blob/main/README.md",
       "reason": "guide-validation-failed",
-      "lastAttemptAt": "2026-12-02T22:41:52.271Z",
+      "lastAttemptAt": "2026-12-04T01:58:25.440Z",
       "validationIssues": [
         "missing-chinese-scenarios"
       ],
-      "qualityFailures": 1,
-      "nextAttemptAt": "2026-12-02T23:41:52.271Z"
+      "qualityFailures": 2,
+      "nextAttemptAt": "2026-12-04T02:58:25.440Z"
     },
     "gathin23/cleanyourtv": {
       "id": "gathin23/cleanyourtv",
       "sourceHash": "7f5b65f64111b95ba577840f4ac3d45775753ce4fed9dbf89647ebc98d3bd5cc",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 2,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/Gathin23/cleanyourtv/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-11-20T08:30:18.519Z",
@@ -14081,10 +14073,10 @@
     },
     "zhulinsen/daily_stock_analysis": {
       "id": "zhulinsen/daily_stock_analysis",
-      "sourceHash": "329c8b55dffb71eddec749ffc34cd046a2559a36bf021a2bb35b170a66162de4",
+      "sourceHash": "6061399bde93dfa77571f7934a3b5b32a0ab3f50f6823eeeedb8e5fb40d064df",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/ZhuLinsen/daily_stock_analysis/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14093,7 +14085,7 @@
       "sourceHash": "ca2ec7ac6304b30fc8403b4f2bf3e8dff329e545e20ca275e3410143404ad102",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/ai-job-search-dev/ai-job-search/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14102,7 +14094,7 @@
       "sourceHash": "667ce0b3e0685d69df2ac897faf5a5bbe5f32c6daada78f27aa289adf8148475",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/coollabsio/coolify/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14117,46 +14109,46 @@
     },
     "azl397985856/leetcode": {
       "id": "azl397985856/leetcode",
-      "sourceHash": "39a2ddac6d96cc5be17f90589ef3bde24c24bf4f93ea2dc3d33badfdc02b5e36",
+      "sourceHash": "39cabb47044b80a025ead90126d07de81fb36eb41be8d87a14d86f59b1cc1202",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/azl397985856/leetcode/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "bmad-code-org/bmad-method": {
       "id": "bmad-code-org/bmad-method",
-      "sourceHash": "857e752bc73b46a8223ae4f139f4176b65f7b3de383ce57ed288365f6e10edb5",
+      "sourceHash": "368b2f988ab5dba8192615ee89c3e80271f8017c3d3cd29d735c02da76014a07",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/bmad-code-org/BMAD-METHOD/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "voltagent/awesome-openclaw-skills": {
       "id": "voltagent/awesome-openclaw-skills",
-      "sourceHash": "9168748d0f9b448defbd1a2f2bda6f345314b59faa0a12ca036837131772e0e4",
+      "sourceHash": "ac9ab57f49454477e953d4bdc5b93dee7b27e8d07d59755c8a837c6a93c85e5d",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/VoltAgent/awesome-openclaw-skills/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "mudler/localai": {
       "id": "mudler/localai",
-      "sourceHash": "158ab4ded1b7da94d20b0d75e25c515d53936330316f275bfdecda096b358fb8",
+      "sourceHash": "a31621f6055a0e9a46b42163c550a533975c9bc5c717350cdcc216169b28a717",
       "firstSeenAt": "2026-11-19T08:45:20.131Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/mudler/LocalAI/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "sansan0/trendradar": {
       "id": "sansan0/trendradar",
-      "sourceHash": "b1a62f82184ae0abd0efd21dce924f3bf4f55a544a22b798d9fd2efc00fb695c",
+      "sourceHash": "91b17ae0f2ea83cea93d0fe4a731f085bf37f4c46ea618c9adc18702551e15a2",
       "firstSeenAt": "2026-11-22T07:57:57.081Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/sansan0/TrendRadar/blob/master/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14165,7 +14157,7 @@
       "sourceHash": "c4a50276a16ad4c7d2b90bf58b05251ec9fcd410d3840461af856563a09e702f",
       "firstSeenAt": "2026-11-24T10:53:35.648Z",
       "attempts": 2,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/bilibili/GPT-SoVITS/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-12-02T22:41:52.271Z",
@@ -14181,7 +14173,7 @@
       "sourceHash": "109001e8b9d487412d2ed2a6e7af89fca74db184dda51b0b80d331dd07a2fc0a",
       "firstSeenAt": "2026-11-24T10:53:35.648Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/MHSanaei/3x-ui/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-12-01T17:21:33.915Z",
@@ -14193,32 +14185,32 @@
       "id": "blader/humanizer",
       "sourceHash": "53c9c1d943c20cd6fd0bc73208bedabcf1b15412a0a0c12e409dde5aee4e9041",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
-      "attempts": 4,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "attempts": 5,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/blader/humanizer/blob/main/README.md",
       "reason": "guide-validation-failed",
-      "lastAttemptAt": "2026-12-01T17:21:33.915Z",
+      "lastAttemptAt": "2026-12-04T01:58:25.440Z",
       "validationIssues": [
         "missing-chinese-scenarios"
       ],
-      "qualityFailures": 4,
-      "nextAttemptAt": "2026-12-03T17:21:33.915Z"
+      "qualityFailures": 5,
+      "nextAttemptAt": "2026-12-06T01:58:25.440Z"
     },
     "nanmicoder/mediacrawler": {
       "id": "nanmicoder/mediacrawler",
       "sourceHash": "31040f644266f79cd276d78adc5364f2f8ad2907c820c4901cf90e2510d7c7eb",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/NanmiCoder/MediaCrawler/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "bojieli/ai-agent-book": {
       "id": "bojieli/ai-agent-book",
-      "sourceHash": "1e1297c72d6c658148fae4961158ad79c9363f4207e119cbbd18ac6c7b725c46",
+      "sourceHash": "d406a687b9326d9d3b4e3bfebfdadb3d4f9104f8d3cd71b0dec1f85d0d03f2f5",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/bojieli/ai-agent-book/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
@@ -14227,31 +14219,25 @@
       "sourceHash": "210c52d094063611fcbac5df08ca43d4e418e693c086f7d54641a16159e0d4a1",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
       "attempts": 0,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/aaif-goose/goose/blob/main/README.md",
       "reason": "awaiting-chinese-guide"
     },
     "cypress-io/cypress": {
       "id": "cypress-io/cypress",
-      "sourceHash": "742eaea218c364224d845c6df4547c9780cb121730e084298bb5b41fd06d415b",
+      "sourceHash": "f6ecb5da5d8a5ef80b65197a1e0c38cf3a083d6632baf13375080b56054ec754",
       "firstSeenAt": "2026-11-26T09:29:49.993Z",
-      "attempts": 1,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/cypress-io/cypress/blob/develop/README.md",
-      "reason": "guide-validation-failed",
-      "lastAttemptAt": "2026-11-30T09:50:02.113Z",
-      "validationIssues": [
-        "missing-chinese-scenarios"
-      ],
-      "qualityFailures": 1,
-      "nextAttemptAt": "2026-11-30T10:50:02.113Z"
+      "reason": "awaiting-chinese-guide"
     },
     "sickn33/agentic-awesome-skills": {
       "id": "sickn33/agentic-awesome-skills",
       "sourceHash": "6a0222588ab277e20106f66f1acfd1998637965e41da485068f344472c745ddf",
       "firstSeenAt": "2026-11-27T09:39:18.927Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-12-01T17:21:33.915Z",
@@ -14277,7 +14263,7 @@
       "sourceHash": "d48d92ee655cb3a4f7127566f59457bdb00439e7910327acd9fc8b4fa360692d",
       "firstSeenAt": "2026-11-30T09:50:02.113Z",
       "attempts": 2,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/concord-net/FlClash/blob/main/README.md",
       "reason": "daily-budget-exhausted",
       "lastAttemptAt": "2026-12-01T17:21:33.915Z",
@@ -14287,23 +14273,19 @@
     },
     "serhii-londar/open-source-mac-os-apps": {
       "id": "serhii-londar/open-source-mac-os-apps",
-      "sourceHash": "6fa5fb1fd3fb09ed99f6b6618dc3ccfe9eb0301f3081d35c015f62ae4aede231",
+      "sourceHash": "f2be2ef6883e23e95c165a808c76cd24bf536f04da86344b915c6964618d80ce",
       "firstSeenAt": "2026-11-30T09:50:02.113Z",
-      "attempts": 1,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/serhii-londar/open-source-mac-os-apps/blob/master/README.md",
-      "reason": "source-review-rejected",
-      "lastAttemptAt": "2026-11-30T09:50:02.113Z",
-      "validationIssues": [],
-      "qualityFailures": 1,
-      "nextAttemptAt": "2026-11-30T10:50:02.113Z"
+      "reason": "awaiting-chinese-guide"
     },
     "bevyengine/bevy": {
       "id": "bevyengine/bevy",
       "sourceHash": "3c8b88108acf4ab7deedd37082db729cbff74048517155151db4101af2d50cab",
       "firstSeenAt": "2026-11-30T09:50:02.113Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/bevyengine/bevy/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-12-01T17:21:33.915Z",
@@ -14316,7 +14298,7 @@
       "sourceHash": "fff3987c96f33161277f01174e0704627a1cd9f1313f08bf82cc1b0e26582193",
       "firstSeenAt": "2026-12-01T17:21:33.915Z",
       "attempts": 2,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/hindsightai/hindsight/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-12-02T22:41:52.271Z",
@@ -14328,24 +14310,25 @@
       "id": "tashfeenahmed/freellmapi",
       "sourceHash": "5e53d6d4113c1cc9c7bb885664ec72e340611c39493d3c77fbfcda83ac5796ff",
       "firstSeenAt": "2026-12-02T22:41:52.271Z",
-      "attempts": 1,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "attempts": 2,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/tashfeenahmed/freellmapi/blob/main/README.md",
       "reason": "guide-validation-failed",
-      "lastAttemptAt": "2026-12-02T22:41:52.271Z",
+      "lastAttemptAt": "2026-12-04T01:58:25.440Z",
       "validationIssues": [
+        "invalid-chinese-purpose",
         "missing-chinese-scenarios",
         "missing-chinese-start-steps"
       ],
-      "qualityFailures": 1,
-      "nextAttemptAt": "2026-12-02T23:41:52.271Z"
+      "qualityFailures": 2,
+      "nextAttemptAt": "2026-12-04T02:58:25.440Z"
     },
     "niko1221/strata": {
       "id": "niko1221/strata",
       "sourceHash": "8c7c14ec7086fc28ad99f5c35d45e427e9f69aabfaa7236105902de565a88a30",
       "firstSeenAt": "2026-12-02T22:41:52.271Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-02T22:41:52.271Z",
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/Niko1221/Strata/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-12-02T22:41:52.271Z",
@@ -14354,51 +14337,249 @@
       ],
       "qualityFailures": 1,
       "nextAttemptAt": "2026-12-02T23:41:52.271Z"
+    },
+    "mvanhorn/last30days-skill": {
+      "id": "mvanhorn/last30days-skill",
+      "sourceHash": "d3f8aca1423b77834761ff743c553d9e9e7106bca68be7dd4aa8fd0770946249",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/mvanhorn/last30days-skill/blob/main/README.md",
+      "reason": "guide-validation-failed",
+      "lastAttemptAt": "2026-12-04T01:58:25.440Z",
+      "validationIssues": [
+        "missing-chinese-scenarios"
+      ],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-12-04T02:58:25.440Z"
+    },
+    "webpack/webpack": {
+      "id": "webpack/webpack",
+      "sourceHash": "f20c5f0c1e84e4dc4c06465a425ad0c6c666628aab21a63bc9462374ebac8c4f",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 1,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/webpack/webpack/blob/main/README.md",
+      "reason": "guide-validation-failed",
+      "lastAttemptAt": "2026-12-04T01:58:25.440Z",
+      "validationIssues": [
+        "missing-chinese-scenarios",
+        "missing-chinese-start-steps"
+      ],
+      "qualityFailures": 1,
+      "nextAttemptAt": "2026-12-04T02:58:25.440Z"
+    },
+    "hugohe3/ppt-master": {
+      "id": "hugohe3/ppt-master",
+      "sourceHash": "47df1229b74c79f27832b1daf59e5835439a79992e9d2e05d06eff5a68c224d0",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/hugohe3/ppt-master/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "ladybirdbrowser/ladybird": {
+      "id": "ladybirdbrowser/ladybird",
+      "sourceHash": "06032e194a3b181882ea195d9e2bca8271b8655c23fe0ad8c478b2beb0616a38",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/LadybirdBrowser/ladybird/blob/master/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "hkuds/deeptutor": {
+      "id": "hkuds/deeptutor",
+      "sourceHash": "2c8e00819235d98632f871a19a9d634ce3a59598e4cc9111d642f97095d650a3",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/HKUDS/DeepTutor/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "jgraph/drawio-desktop": {
+      "id": "jgraph/drawio-desktop",
+      "sourceHash": "0f88ebacd8234e21d6c2e6dc2025f1dad08e49ec4c061fa70bf8d46204fac31c",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/jgraph/drawio-desktop/blob/dev/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "tw93/pake": {
+      "id": "tw93/pake",
+      "sourceHash": "8fd9f5f2ee4491cc4ba7653343a53767dcb6296bf19684fab7bde6698ccc8a8e",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/tw93/Pake/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "penpot/penpot": {
+      "id": "penpot/penpot",
+      "sourceHash": "b92586e58e5e907760f487e21b8647074acfca2fc33b2f1d09404fe5cc5b43e5",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/penpot/penpot/blob/develop/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "emilkowalski/skills": {
+      "id": "emilkowalski/skills",
+      "sourceHash": "f24a5095870dac4813e867f498197c8e3c07e4d2e4d6b1d4d73712edcefe57a0",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/emilkowalski/skills/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "twentyhq/twenty": {
+      "id": "twentyhq/twenty",
+      "sourceHash": "43572c53aecb3c29e12ffb2f710fe90e7e59edafcabd26d1ba9f51c3446b33dd",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/twentyhq/twenty/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "jamiepine/voicebox": {
+      "id": "jamiepine/voicebox",
+      "sourceHash": "281a5207e72eedd8fae6ab9293e4c4b96ee7926fa41451f01b88ffc427b096ac",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/jamiepine/voicebox/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "rust-unofficial/awesome-rust": {
+      "id": "rust-unofficial/awesome-rust",
+      "sourceHash": "1aa8db8c423852ed0afa21cd41f97c8a299f8e7c92807c3ab45c835a1e6b2005",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/rust-unofficial/awesome-rust/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "chromedevtools/chrome-devtools-mcp": {
+      "id": "chromedevtools/chrome-devtools-mcp",
+      "sourceHash": "2c1e2fe5352acb2ff5a0ebb3706b3c8f98a49eaa5aaf7a834729e778e3a9447a",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/ChromeDevTools/chrome-devtools-mcp/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "go-gitea/gitea": {
+      "id": "go-gitea/gitea",
+      "sourceHash": "c73360e9cac6a59b8044de93a3b7c28a5ffd087f4caf7d4f4fd95dcc6fd17d15",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/go-gitea/gitea/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "pmndrs/zustand": {
+      "id": "pmndrs/zustand",
+      "sourceHash": "f4d3d059b27b9df3d8cbf671041627eda587b07412cb30df24e14f8c0eee4505",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/pmndrs/zustand/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "agalwood/motrix": {
+      "id": "agalwood/motrix",
+      "sourceHash": "b4e0e7754677037ebf35f7cf91178da768619220cd8fe2aed9274104a8373907",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/agalwood/Motrix/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "obsidianmd/obsidian-skills": {
+      "id": "obsidianmd/obsidian-skills",
+      "sourceHash": "a764f1dc556435acc6a48a8adc326039587600d81dc8774e96ef664ebab2d570",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/obsidianmd/obsidian-skills/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "justvugg/colibri": {
+      "id": "justvugg/colibri",
+      "sourceHash": "f5def770aee6f47a22faa60c112a4d59a819e9aa157edba42f526ad2e97d82a3",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/JustVugg/colibri/blob/main/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "dkhamsing/open-source-ios-apps": {
+      "id": "dkhamsing/open-source-ios-apps",
+      "sourceHash": "f0696a9bfb9e36668c479a36263383ed90cb933673e5ba8c4623b2b9e7c28deb",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/dkhamsing/open-source-ios-apps/blob/master/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "dbeaver/dbeaver": {
+      "id": "dbeaver/dbeaver",
+      "sourceHash": "484d9e3d447a084ebd34f73ebb29d9dd8f9a0f82175b51ea750b25b8450ea1a7",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/dbeaver/dbeaver/blob/devel/README.md",
+      "reason": "awaiting-chinese-guide"
+    },
+    "roboflow/supervision": {
+      "id": "roboflow/supervision",
+      "sourceHash": "9041acb1f9fe805f2f6759e12aef25fdfa80356aa7b16c7617aca9d056b199ca",
+      "firstSeenAt": "2026-12-04T01:58:25.440Z",
+      "attempts": 0,
+      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "readmeUrl": "https://github.com/roboflow/supervision/blob/develop/README.md",
+      "reason": "awaiting-chinese-guide"
     }
   },
   "budget": {
-    "day": "2026-12-02",
+    "day": "2026-12-04",
     "counts": {
-      "openrouter": 16
+      "openrouter": 15
     },
     "lastValidation": {
-      "id": "bilibili/gpt-sovits",
+      "id": "webpack/webpack",
       "model": "nvidia/nemotron-3.5-lightning:free",
       "issues": [
         "missing-chinese-scenarios",
         "missing-chinese-start-steps"
       ],
-      "checkedAt": "2026-12-02T22:41:52.271Z"
+      "checkedAt": "2026-12-04T01:58:25.440Z"
     }
   },
   "drafts": {
     "ebony-vinyl/dsh-our-free-model|openrouter/nvidia/nemotron-3.5-lightning:free": {
-      "sourceHash": "c2a61347d88c0150717f12f511853b072ef7fca5d79b87eec0a18ed40a16d057",
+      "sourceHash": "4cd2958b7f2edd6a0ae95af77d0dfcc0067f1f196d7afac22844449e272696ce",
       "draft": {
         "kind": "app",
-        "summary": "在 dsh 中安装本插件后，无需登录、注册或填写 API Key 即可使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，完全免费且不限量，插件纯粹挂载不改内核、无构建步骤、零依赖。",
-        "purpose": "使用前沿大模型（如 DeepSeek V4.1 Flash、Kimi K3）进行对话交互，无需账号和密钥，支持思考强度调节、流式输出，并提供 OpenAI 兼容的本地转发端口供本机其他工具调用。",
-        "audience": "dsh 用户",
+        "summary": "dsh-our-free-model 是一个 DeepSeek Harness（dsh）的模型 provider 插件，用户无需登录、注册或填写 API Key 即可使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型，完全免费且不限量，插件以纯挂载方式运行，不改内核、无构建步骤、零依赖。",
+        "purpose": "让用户在 dsh 输入框中直接选择免费车道模型进行对话，无需账号和 Key，同时也支持用户自带账号和 Key 的模型接入，提供模型选择器、本地网关、用量看板等一体化功能，实现模型使用的自由和便捷。",
+        "audience": "dsh 用户、AI 开发者、需要免费使用前沿模型的个人或团队",
         "scenarios": [
-          "在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key",
-          "选择 Our Free Model 分组下的任意模型进行对话交互",
-          "通过设置页启用本地转发端口，使用 base URL 和 Key 调用模型",
-          "在设置页调整思考强度（Off/Low/High/Max 或 Light/Balanced/Deep）",
-          "查看用量看板监控 Token 使用情况，数据全部留在本机",
-          "遇到模型不可用时，选择器会自动过滤，仅保留可达模型",
-          "通过应用内升级功能保持插件版本更新",
-          "在 dsh-tui 等无 web server 环境中同样启动并使用模型"
+          "在 dsh 中无需登录即可使用 DeepSeek V4.1 Flash 等前沿模型进行对话",
+          "体验 Kimi K3 等免费车道模型的推理能力",
+          "在已有 dsh 环境中快速添加免费模型通道",
+          "使用本地网关和用量看板监控模型使用情况"
         ],
         "steps": [
-          "dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.9.1",
-          "安装完成后重启应用一次",
-          "打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型",
-          "在设置 → Our Free Model → 本地转发 中启用转发并复制 base URL 并生成 Key",
-          "其他工具通过 base URL 与 Key 即可调用这些模型",
-          "若端口被占用，插件会重试后顺延至下一个可用端口并在设置页标注实际端口"
+          "从 GitHub Releases 下载 Windows 桌面版或插件安装包",
+          "在已安装的 dsh 中安装插件包，无需构建步骤或零依赖",
+          "在 dsh 输入框的模型选择器中查看新增的免费车道模型组",
+          "直接选择免费模型开始对话，无需填写 API Key 或登录账号",
+          "如需使用自有账号模型，在选择器中输入对应的 provider 和 model 名称",
+          "通过插件内的设置页调整模型参数和查看用量看板"
         ],
-        "requirements": "已安装 dsh 并拥有对应 profile（如 web），具备网络访问上游网关的能力",
-        "verification": "在对话输入框选择模型后成功获取响应，或通过本地转发端口使用 base URL 和 Key 调用 GET /v1/models 返回模型列表",
+        "requirements": "已安装 DeepSeek Harness（dsh）应用程序，以及能够访问 GitHub Releases 下载安装包的网络环境",
+        "verification": "在 dsh 输入框的模型选择器中出现免费车道模型组（包括 DeepSeek V4.1 Flash、Kimi K3 等），且无需输入 API Key 即可开始对话，可通过用量看板查看模型使用情况",
         "evidence": [
           {
             "field": "summary",
@@ -14414,19 +14595,17 @@
           },
           {
             "field": "steps",
-            "quote": "dsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。\n\n**DSHEAC AIO / 桌面端：请先阅读本节**\n\n部分 DSHEAC AIO / 旧版桌面整合包在启动 web 服务之前会执行 profile 闸门，\n限制 profile 中的符号链接或目录 junction。若当前宿主包含该检查，可能报错：\n\n```\nPROFILE_UPGRADE_REQUIRED: offline dependency migration is not yet available\n```\n\n遇到该闸门时，不要使用 `link:` 依赖或 junction；使用应用内插件管理器，\n或下方的本地 tarball 安装。不同宿主的限制以自身日志和安装机制为准。\n"
+            "quote": "  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n  \n  \n  QQ 群：1049452906（OFM技术交流[19]）\n  \n  扫码加入群聊，交流插件使用心得、反馈问题与分享玩法。\n\n\n\n\n> 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n"
           },
           {
             "field": "verification",
-            "quote": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.\n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n"
+            "quote": "  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n  \n  \n  QQ 群：1049452906（OFM技术交流[19]）\n  \n  扫码加入群聊，交流插件使用心得、反馈问题与分享玩法。\n\n\n\n\n> 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n"
           }
         ]
       },
-      "savedAt": "2026-12-02T22:41:52.271Z",
-      "validationIssues": [
-        "invalid-chinese-audience",
-        "missing-chinese-scenarios",
-        "missing-chinese-start-steps"
+      "savedAt": "2026-12-04T01:58:25.440Z",
+      "reviewIssues": [
+        "源文本中未提及 '简体中文导读' 相关内容，无法根据官方简介和README整理简体中文导读"
       ]
     },
     "boykopovar/anyps5|openrouter/nvidia/nemotron-3.5-lightning:free": {
@@ -14526,7 +14705,7 @@
           }
         ]
       },
-      "savedAt": "2026-12-01T17:21:33.915Z",
+      "savedAt": "2026-12-04T01:58:25.440Z",
       "validationIssues": [
         "missing-chinese-scenarios"
       ]
@@ -15086,7 +15265,9 @@
           "使用不同的 API 供应商（Anthropic、OpenAI、Gemini）调用模型进行开发任务",
           "在 IDE 或编辑器中集成多种编码模型，统一管理和调用",
           "通过语音接口使用编码助手进行编程操作",
-          "在移动设备或手机上通过单一工具访问多种编码模型"
+          "在移动设备或手机上通过单一工具访问多种编码模型",
+          "在桌面应用中统一调度多种编码助手完成编程任务",
+          "利用 1.3B+ 免费代币进行大规模代码生成和重构"
         ],
         "steps": [
           "在 macOS 或 Linux 系统上运行安装脚本：curl -fsSL \"https://raw.githubusercontent.com/Alishahryar1/free-claude-code/main/scripts/install.sh\" | sh",
@@ -15117,7 +15298,7 @@
           }
         ]
       },
-      "savedAt": "2026-12-02T22:41:52.271Z",
+      "savedAt": "2026-12-04T01:58:25.440Z",
       "validationIssues": [
         "missing-chinese-scenarios"
       ]
@@ -15127,7 +15308,7 @@
       "draft": {
         "kind": "self",
         "summary": "FreeLLMAPI聚合87个免费LLM提供商的1313个模型端点，通过单一/v1接口提供统一访问，支持智能路由和自动故障转移，个人实验使用。",
-        "purpose": "聚合多个免费LLM提供商的访问，提供统一的OpenAI兼容API接口，实现模型路由、故障转移和使用量跟踪，帮助用户在免费额度内使用多种模型。",
+        "purpose": "Aggregate free tiers from dozens of providers, plus custom OpenAI-compatible chat, embedding, image, and audio endpoints, behind a single `/v1` API. Keys are stored encrypted. A router picks the best available model for each request, falls over to the next provider when one is rate-limited, and tracks per-key usage so you stay under every free-tier cap.",
         "audience": "AI开发者、研究人员",
         "scenarios": [
           "想要免费使用多个LLM模型的开发者",
@@ -15165,8 +15346,9 @@
           }
         ]
       },
-      "savedAt": "2026-12-02T22:41:52.271Z",
+      "savedAt": "2026-12-04T01:58:25.440Z",
       "validationIssues": [
+        "invalid-chinese-purpose",
         "missing-chinese-scenarios",
         "missing-chinese-start-steps"
       ]
@@ -15224,6 +15406,110 @@
       "savedAt": "2026-12-02T22:41:52.271Z",
       "validationIssues": [
         "missing-chinese-scenarios"
+      ]
+    },
+    "mvanhorn/last30days-skill|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "d3f8aca1423b77834761ff743c553d9e9e7106bca68be7dd4aa8fd0770946249",
+      "draft": {
+        "kind": "skill",
+        "summary": "AI 代理技能可在 Reddit、X、YouTube、TikTok、HN、Polymarket 等 15+ 源头上并行研究任意主题，通过点赞、浏览量、实时舆情和预测市场得分，由 AI Judge 综合合成为一份简短报告。",
+        "purpose": "搜索并综合社交媒体与平台内容，帮助用户快速获取多平台实时舆情数据，通过 AI 代理 Judge 将 Reddit upvotes、X likes、YouTube 字幕、TikTok 互动等多源信息转化为可执行的简报，替代传统编辑筛选流程。",
+        "audience": "AI 助手用户、研究人员、内容创作者",
+        "scenarios": [
+          "研究热点话题时需要从多个社交平台同时获取实时舆情数据",
+          "需要比较不同平台（如 Reddit、X、YouTube）对同一主题的讨论差异",
+          "想要快速获取 Polymarket 等预测市场对事件的概率判断",
+          "需要综合 Reddit upvotes、X likes、YouTube transcripts 等多源数据进行分析",
+          "作为 AI 代理用户希望一键搜索并生成跨平台的简报",
+          "进行市场情报或竞品调研时需要捕捉实时舆论导向",
+          "内容创作需要从多元来源获取灵感和当前热度数据",
+          "学术研究需要跨平台收集讨论和引用数据"
+        ],
+        "steps": [
+          "使用 /plugin marketplace add mvanhorn/last30days-skill 安装插件（Claude Code 推荐）",
+          "运行 /last30days 命令启动交互式设置向导，按提示输入 API key 或 skip 跳过",
+          "首次运行时系统会自动 unlock X、YouTube、TikTok 等平台",
+          "输入搜索主题，AI agent 将并行搜索所有已配置平台",
+          "等待 AI Judge 综合得分并生成一份简报",
+          "检查生成结果的平台覆盖范围和综合分析质量"
+        ],
+        "requirements": "需要访问各平台的 API key（Reddit、X、YouTube 等），或使用 Claude Code/Grok 等支持的 AI 客户端，首次使用需完成交互式 keychain 设置",
+        "verification": "检查生成的简报是否包含来自多个平台的实时数据（如 upvotes、likes、views 等），以及 AI Judge 的综合分析是否符合预期",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.\n\n# /last30days\n\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "Reddit upvotes. X likes. YouTube transcripts. TikTok engagement. Polymarket odds backed by real money and insider information. That's millions of people voting with their attention and their wallets every day. /last30days searches all of it in parallel, scores it by what real people actually engage with, and an AI agent judge synthesizes it into one brief.\n\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "More install options (claude.ai web, OpenClaw, manual) in the [Install](#install) section below.\n\nZero config. Reddit, HN, Polymarket, and GitHub work immediately, and so do patent filings and careers pages when your topic is a company. Run it once and the setup wizard unlocks X, YouTube, TikTok, arXiv, Techmeme, and more in 30 seconds.\n\n---\n\n"
+          },
+          {
+            "field": "steps",
+            "quote": "| Surface | Install | Updates |\n|---------|---------|---------|\n| **Claude Code** (recommended) | `/plugin marketplace add mvanhorn/last30days-skill` | Auto via marketplace, or `claude plugin update last30days@last30days-skill` |\n| **Grok** (xAI Build CLI) | `grok plugin marketplace add mvanhorn/last30days-skill` then `grok plugin install last30days` | `grok plugin update last30days` |\n"
+          },
+          {
+            "field": "verification",
+            "quote": "Google aggregates editors. /last30days searches people.\n\nYou can't get this search anywhere else because no single AI has access to all of it. Google search doesn't touch Reddit comments or X posts. ChatGPT has a deal with Reddit but can't search X or TikTok. Gemini has YouTube but not Reddit. Claude has none of them natively. Each platform is a walled garden with its own API, its\n\n## Install\n\n"
+          }
+        ]
+      },
+      "savedAt": "2026-12-04T01:58:25.440Z",
+      "validationIssues": [
+        "missing-chinese-scenarios"
+      ]
+    },
+    "webpack/webpack|openrouter/nvidia/nemotron-3.5-lightning:free": {
+      "sourceHash": "f20c5f0c1e84e4dc4c06465a425ad0c6c666628aab21a63bc9462374ebac8c4f",
+      "draft": {
+        "kind": "lib",
+        "summary": "一个用于 JavaScript 和其它资源的打包工具，能将多个模块打包成少量的资源，支持代码分割和通过 Loader 处理各类文件类型。",
+        "purpose": "用于将 JavaScript 文件和其它资源（如 CSS、图片、JSON 等）打包成浏览器可用的资源，支持代码分割实现按需加载，并通过 Loader 将不同规范的模块统一打包。",
+        "audience": "前端开发者",
+        "scenarios": [
+          "在浏览器中使用前端项目时对模块进行打包",
+          "使用代码分割实现应用程序部分的按需加载",
+          "通过 Loader 处理非 JavaScript 资源，如 CSS、图片、JSON 等",
+          "将 CommonJS、AMD、ES6 模块等不同规范统一打包",
+          "开发自定义 Loader 或 Plugin 以扩展打包能力"
+        ],
+        "steps": [
+          "使用 npm 安装 webpack: npm install --save-dev webpack",
+          "使用 yarn 安装 webpack: yarn add webpack --dev"
+        ],
+        "requirements": "已安装 Node.js 环境，并具备基本的前端项目结构",
+        "verification": "检查项目根目录下是否生成 node_modules 文件夹和 webpack 配置文件，确认命令行可执行 webpack 命令",
+        "evidence": [
+          {
+            "field": "summary",
+            "quote": "A bundler for javascript and friends. Packs many modules into a few bundled assets. Code Splitting allows for loading parts of the application on demand. Through \"loaders\", modules can be CommonJs, AMD, ES6 modules, CSS, Images, JSON, Coffeescript, LESS, ... and your custom stuff.\n\n[![npm][npm]][npm-url]\n\n[![node][node]][node-url]\n[![builds1][builds1]][builds1-url]\n"
+          },
+          {
+            "field": "purpose",
+            "quote": "    Webpack is a module bundler. Its main purpose is to bundle JavaScript files for usage in a browser, yet it is also capable of transforming, bundling, or packaging just about any resource or asset.\n  \n\n\n## Table of Contents\n\n- [Install](#install)\n- [Introduction](#introduction)\n- [Concepts](#concepts)\n- [Contributing](#contributing)\n- [Support](#support)\n"
+          },
+          {
+            "field": "scenarios",
+            "quote": "- [Special Thanks](#special-thanks-to)\n\n## Install\n\nInstall with npm:\n\n```bash\nnpm install --save-dev webpack\n```\n\nInstall with yarn:\n\n```bash\nyarn add webpack --dev\n```\n\n## Introduction\n\nWebpack is a bundler for modules. The main purpose is to bundle JavaScript\nfiles for usage in a browser, yet it is also capable of transforming, bundling,\nor packaging just about any resource or asset.\n\n**TL;DR**\n"
+          },
+          {
+            "field": "steps",
+            "quote": "- [Current project members](#current-project-members)\n  - [TSC (Technical Steering Committee)](#tsc-technical-steering-committee)\n  - [Maintenance](#maintenance)\n- [Sponsoring](#sponsoring)\n  - [Premium Partners](#premium-partners)\n  - [Gold Sponsors](#gold-sponsors)\n  - [Silver Sponsors](#silver-sponsors)\n  - [Bronze Sponsors](#bronze-sponsors)\n  - [Backers](#backers)\n"
+          },
+          {
+            "field": "verification",
+            "quote": "- [Current project members](#current-project-members)\n  - [TSC (Technical Steering Committee)](#tsc-technical-steering-committee)\n  - [Maintenance](#maintenance)\n- [Sponsoring](#sponsoring)\n  - [Premium Partners](#premium-partners)\n  - [Gold Sponsors](#gold-sponsors)\n  - [Silver Sponsors](#silver-sponsors)\n  - [Bronze Sponsors](#bronze-sponsors)\n  - [Backers](#backers)\n"
+          }
+        ]
+      },
+      "savedAt": "2026-12-04T01:58:25.440Z",
+      "validationIssues": [
+        "missing-chinese-scenarios",
+        "missing-chinese-start-steps"
       ]
     }
   }
