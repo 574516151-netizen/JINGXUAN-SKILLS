@@ -42,10 +42,10 @@ function normalize(repo,editorial,readme,now){const custom=editorial[repo.full_n
  for(const key of ['scenarios','usage','requirements','quickStart'])if(custom[key])item[key]=custom[key];
  return item;}
 function metricFor(repo,snapshots,now,trending){const target=Date.parse(now)-policy.WEEK_MS,candidates=snapshots.filter(s=>Math.abs(Date.parse(s.at)-target)<=policy.SNAPSHOT_TOLERANCE_MS&&Number.isSafeInteger(s.stars?.[repo.id])&&s.stars[repo.id]>=0);candidates.sort((a,b)=>Math.abs(Date.parse(a.at)-target)-Math.abs(Date.parse(b.at)-target)||Date.parse(a.at)-Date.parse(b.at));if(candidates.length)return {delta:Math.max(0,repo.stars-candidates[0].stars[repo.id]),metric:'snapshot',observedAt:now,periodStart:candidates[0].at,periodEnd:now};return trending.find(x=>x.id===repo.id)||null;}
-function guideTargets(items,metrics,pending={}){const eligible=new Set(items.map(i=>i.id));return [...new Set([...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.STAR_MAX).map(r=>r.id).concat(items.filter(r=>metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX).map(r=>r.id),Object.keys(pending).filter(id=>eligible.has(id))))];}
+function guideTargets(items,metrics,pending={}){const eligible=new Set(items.map(i=>i.id));return [...new Set([...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.STAR_MAX).map(r=>r.id).concat(items.filter(r=>r.stars>policy.THRESHOLD&&metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX).map(r=>r.id),Object.keys(pending).filter(id=>eligible.has(id))))];}
 function guidePriorities(items,metrics,previous){
  const stars=[...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.STAR_MAX);
- const weekly=items.filter(r=>metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX);
+ const weekly=items.filter(r=>r.stars>policy.THRESHOLD&&metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX);
  const prior={stars:new Map(previous?policy.starRows(previous).map(x=>[x.id,x]):[]),weekly:new Map(previous?.boards?.weekly?.map(x=>[x.id,x])||[])};
  // Keep the current edition's new entries prioritized during later daily runs,
  // rather than losing their priority immediately after publishing the edition.
@@ -55,33 +55,39 @@ function guidePriorities(items,metrics,previous){
 }
 async function fetchEligibleRepositories(fetch, token) {
  const search = async (range, page) => {
-  const query=encodeURIComponent('stars:'+range+' archived:false fork:false');
+  const query=encodeURIComponent('stars:'+range+' archived:false fork:false is:public');
   const data=JSON.parse((await fetch('https://api.github.com/search/repositories?q='+query+'&sort=stars&order=desc&per_page=100&page='+page,{token})).toString());
   if(data.incomplete_results||!Array.isArray(data.items)||!Number.isInteger(data.total_count)||data.total_count<0)throw Error('GitHub 搜索结果不完整，保留原榜单');
   return data;
  };
  const read = async (min,max) => {
-  const first=await search(max===undefined?'>'+policy.THRESHOLD:min+'..'+max,1);
+  const range=max===undefined?'>'+(min-1):min+'..'+max;
+  const first=await search(range,1);
   if(first.total_count>1000){
    const upper=max??first.items[0]?.stargazers_count;
    if(!Number.isSafeInteger(upper)||upper<=min)throw Error('同星级候选超出 GitHub 查询上限，保留原榜单');
    const middle=Math.floor((min+upper)/2);
    return (await read(middle+1,upper)).concat(await read(min,middle));
   }
-  const rows=[...first.items],range=max===undefined?'>'+policy.THRESHOLD:min+'..'+max;
+  const rows=[...first.items];
   for(let page=2;page<=Math.ceil(first.total_count/100);page++)rows.push(...(await search(range,page)).items);
   if(rows.length<first.total_count)throw Error('候选采集不完整，保留原榜单');
   return rows;
  };
- const repos=await read(policy.THRESHOLD+1);
- return [...new Map(repos.filter(r=>r.stargazers_count>policy.THRESHOLD&&!r.archived&&!r.fork&&!r.disabled).map(r=>[r.full_name.toLowerCase(),r])).values()];
+ const eligible = repos => repos.filter(r=>r.stargazers_count>policy.STAR_THRESHOLD&&!r.archived&&!r.fork&&!r.private&&!r.disabled);
+ const upper = eligible(await read(policy.THRESHOLD+1));
+ const lower = upper.length < policy.STAR_MAX ? eligible(await read(policy.STAR_THRESHOLD+1,policy.THRESHOLD)) : [];
+ return [...new Map(upper.concat(lower).map(r=>[r.full_name.toLowerCase(),r])).values()];
 }
 function expandStars(items,previous,used) {
  const sorted=[...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id));
  const all=policy.boardRows(sorted,previous?policy.starRows(previous):[],null,policy.STAR_MAX);
- const stars=all.slice(0,policy.MAX),rows=all.slice(policy.MAX),byId=new Map(sorted.map(x=>[x.id,x]));
+ const byId=new Map(sorted.map(x=>[x.id,x]));
+ const regular=all.filter(row=>byId.get(row.id).stars>policy.THRESHOLD);
+ const stars=regular.slice(0,policy.MAX),rows=regular.slice(policy.MAX),lower=all.slice(regular.length);
  const base=new Set([...used,...stars.map(r=>r.id)]);
- return {stars,highStars:{limit:policy.STAR_MAX,rows,items:rows.filter(r=>!base.has(r.id)).map(r=>byId.get(r.id))}};
+ return {stars,highStars:{limit:policy.STAR_MAX,rows,items:rows.filter(r=>!base.has(r.id)).map(r=>byId.get(r.id)),
+  lowerTier:{thresholdExclusive:policy.STAR_THRESHOLD,rows:lower,items:lower.map(row=>byId.get(row.id))}}};
 }
 async function collect({directory,editorialFile,token='',publish=false,now=new Date().toISOString(),fetch=request,complete,aiConfig,aiKeys,maxGuideCompletions=6,retryPending=false}){
  if(!Number.isInteger(maxGuideCompletions)||maxGuideCompletions<0||maxGuideCompletions>1000)throw Error('单轮补全数量无效');
@@ -94,9 +100,13 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
  const beijing=new Date(Date.parse(now)+8*3600000),editionDate=beijing.toISOString().slice(0,10),monday=beijing.getUTCDay()===1,policyChanged=old&&(old.thresholdExclusive!==policy.THRESHOLD||old.maxItems!==policy.MAX||old.guidePolicyVersion!==3||(old.weeklyPolicyVersion||1)!==policy.WEEKLY_POLICY_VERSION);
  let editionId=editionDate;const sameDay=old?.editions.filter(e=>e.id.slice(0,10)===editionDate)||[];if(sameDay.length&&policyChanged){let revision=2;while(sameDay.some(e=>e.id===editionDate+'-r'+revision))revision++;editionId=editionDate+'-r'+revision;}
  const shouldPublish=(!old||publish||monday)&&(!sameDay.length||policyChanged);
- let index=0,readmeFailures=0;const readmes={};await Promise.all(Array.from({length:4},async()=>{for(;;){const r=eligible[index++];if(!r)break;const id=r.full_name.toLowerCase(),cached=state.readmes[id];if(cached&&Date.parse(now)-Date.parse(cached.fetchedAt)<7*DAY){readmes[id]=cached;continue;}try{const data=JSON.parse((await fetch('https://api.github.com/repos/'+r.full_name+'/readme',{token,maxBytes:1024*1024})).toString());if(data.encoding!=='base64'||typeof data.content!=='string')throw Error();readmes[id]={text:plainReadme(Buffer.from(data.content,'base64').toString('utf8')),url:data.html_url||'https://github.com/'+r.full_name+'#readme',fetchedAt:now};}catch(_){readmeFailures++;if(cached)readmes[id]=cached;}}}));
- const allItems=eligible.map(r=>normalize(r,editorial,readmes[r.full_name.toLowerCase()],now)),metrics=new Map(allItems.map(r=>[r.id,metricFor(r,snapshots,now,trending)])),previous=old?.editions[0];
- const targets=guideTargets(allItems,metrics,guideState.pending),priorities=guidePriorities(allItems,metrics,previous);
+ const rankingItems=eligible.map(r=>({id:r.full_name.toLowerCase(),stars:r.stargazers_count}));
+ const metrics=new Map(rankingItems.filter(r=>r.stars>policy.THRESHOLD).map(r=>[r.id,metricFor(r,snapshots,now,trending)])),previous=old?.editions[0];
+ const targets=guideTargets(rankingItems,metrics,guideState.pending),priorities=guidePriorities(rankingItems,metrics,previous);
+ const targetIds=new Set(targets),readmeRepos=eligible.filter(r=>targetIds.has(r.full_name.toLowerCase()));
+ let index=0,readmeFailures=0;const readmes=Object.fromEntries(Object.entries(state.readmes).filter(([id])=>Object.hasOwn(snapshots.at(-1).stars,id)));
+ await Promise.all(Array.from({length:4},async()=>{for(;;){const r=readmeRepos[index++];if(!r)break;const id=r.full_name.toLowerCase(),cached=readmes[id];if(cached&&Date.parse(now)-Date.parse(cached.fetchedAt)<7*DAY)continue;try{const data=JSON.parse((await fetch('https://api.github.com/repos/'+r.full_name+'/readme',{token,maxBytes:1024*1024})).toString());if(data.encoding!=='base64'||typeof data.content!=='string')throw Error();readmes[id]={text:plainReadme(Buffer.from(data.content,'base64').toString('utf8')),url:data.html_url||'https://github.com/'+r.full_name+'#readme',fetchedAt:now};}catch(_){readmeFailures++;}}}));
+ const allItems=eligible.map(r=>normalize(r,editorial,readmes[r.full_name.toLowerCase()],now));
  if(retryPending)for(const id of targets)if(guideState.pending[id])delete guideState.pending[id].nextAttemptAt;
  if(aiConfig===undefined){try{aiConfig=JSON.parse(await fs.readFile(path.join(directory,'github-hot-ai-config.json'),'utf8'));}catch(e){if(e.code!=='ENOENT')throw Error('中文补全服务配置异常');}}
  if(aiKeys===undefined){try{aiKeys=JSON.parse(process.env.COCKPIT_HOT_GUIDE_KEYS||'{}');}catch(_){throw Error('中文补全凭据配置异常');}}
@@ -108,7 +118,7 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
  const items = allItems.flatMap(item => {
   const approved = preparedById.get(item.id);
   if (approved) return [approved];
-  const pending = pendingItem(item,guideState.pending[item.id],now);
+  const pending = pendingItem(item,guideState.pending[item.id],now,policy.STAR_THRESHOLD);
   return pending ? [retainGuide(pending)] : [];
  });
  const updateStatus=summarize(guideState,now);
@@ -126,6 +136,7 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
    };
    edition.items = edition.items.map(update);
    if (edition.highStars) edition.highStars.items=edition.highStars.items.map(update);
+   if (edition.highStars?.lowerTier) edition.highStars.lowerTier.items=edition.highStars.lowerTier.items.map(update);
    const records=policy.editionItems(edition);
    if (Number.isInteger(edition.guideReadyCount)) edition.guideReadyCount = records.filter(isReady).length;
    if (Number.isInteger(edition.guidePendingCount)) edition.guidePendingCount = records.filter(isUnfinished).length;
@@ -138,7 +149,7 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
 
  const weeklyItems=items.filter(r=>metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)),weekly=policy.boardRows(weeklyItems,previous?.boards.weekly,r=>metrics.get(r.id));
  const {stars,highStars}=expandStars(items,previous,weekly.map(row=>row.id));
- const used=new Set([...stars,...weekly].map(r=>r.id)),edition={id:editionId,thresholdExclusive:policy.THRESHOLD,publishedAt:now,windowStart:new Date(Date.parse(now)-7*DAY).toISOString(),windowEnd:now,candidateCount:allItems.length,guideReadyCount:items.filter(isReady).length,guidePendingCount:prepared.pendingCount,coverage:'GitHub 搜索中 Star > '+policy.THRESHOLD+'、非 Fork、未归档的公开仓库。高星榜最多 '+policy.STAR_MAX+' 项，周榜最多 '+policy.MAX+' 项，不足显示实际数量。原文更新后，已核对的中文导读保留供参考。周热榜只包含可验证七天增长的项目，不代表 GitHub 官方全球 Top'+policy.MAX+'。',weeklyNote:'周增长优先使用最接近七天的真实 Star 快照，允许采集时刻偏差 ±12 小时，并逐项展示实际起止时间；净增下降按 0 展示。缺少合格快照时采用 GitHub 周榜页面的 stars this week。'+(trendingError?' '+trendingError:'')+(readmeFailures?' 部分 README 暂不可用，保留原文入口。':''),items:items.filter(r=>used.has(r.id)),boards:{stars,weekly},highStars};
+ const used=new Set([...stars,...weekly].map(r=>r.id)),edition={id:editionId,thresholdExclusive:policy.THRESHOLD,publishedAt:now,windowStart:new Date(Date.parse(now)-7*DAY).toISOString(),windowEnd:now,candidateCount:allItems.length,guideReadyCount:items.filter(isReady).length,guidePendingCount:prepared.pendingCount,coverage:'高星榜收录 Star > '+policy.STAR_THRESHOLD+' 的公开仓库，周榜仍要求 Star > '+policy.THRESHOLD+'。两榜均排除 Fork 和归档仓库。高星榜最多 '+policy.STAR_MAX+' 项，周榜最多 '+policy.MAX+' 项，不足显示实际数量。原文更新后，已核对的中文导读保留供参考。周热榜只包含可验证七天增长的项目，不代表 GitHub 官方全球 Top'+policy.MAX+'。',weeklyNote:'周增长优先使用最接近七天的真实 Star 快照，允许采集时刻偏差 ±12 小时，并逐项展示实际起止时间；净增下降按 0 展示。缺少合格快照时采用 GitHub 周榜页面的 stars this week。'+(trendingError?' '+trendingError:'')+(readmeFailures?' 部分 README 暂不可用，保留原文入口。':''),items:items.filter(r=>used.has(r.id)),boards:{stars,weekly},highStars};
  const feed={schemaVersion:1,guidePolicyVersion:3,weeklyPolicyVersion:policy.WEEKLY_POLICY_VERSION,updateStatus,thresholdExclusive:policy.THRESHOLD,maxItems:policy.MAX,generatedAt:now,editions:[edition,...(old?.editions||[]).map(e=>({...e,thresholdExclusive:e.thresholdExclusive??old.thresholdExclusive}))].slice(0,12)};policy.validateFeed(feed);assertPublished(feed);
  await atomic(path.join(directory,'github-hot.json'),feed);return {published:true,candidates:allItems.length,stars:stars.length+highStars.rows.length,weekly:weekly.length,ready:prepared.items.length,pending:prepared.pendingCount,completed:prepared.completed,readmeFailures};
 }

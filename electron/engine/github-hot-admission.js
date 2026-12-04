@@ -60,9 +60,9 @@ function reviewedGuides(feed) {
  return item => (itemsById.get(item.id) || []).reduce(retainPreviousGuide, item);
 }
 const isPublishable=(item,version=3)=>isReady(item)||([2,3].includes(version)&&isLimited(item))||(version===3&&isPending(item));
-function pendingItem(item,pending={},now=item.checkedAt){
+function pendingItem(item,pending={},now=item.checkedAt,threshold){
  // Source metadata must still satisfy the repository gate. No failed AI draft is published.
- try{require('./github-hot-policy').validateRepo(item);}catch{return null;}
+ try{require('./github-hot-policy').validateRepo(item,threshold);}catch{return null;}
  const validDate=value=>typeof value==='string'&&Number.isFinite(Date.parse(value))?value:null;
  const matched=pending.sourceHash===sourceHash(item),queuedAt=validDate(matched&&pending.firstSeenAt)||validDate(now);if(!queuedAt)return null;
  const value={...item,summary:PENDING_SUMMARY,scenarios:[],usage:'',quickStart:'',requirements:'中文说明待补齐，使用前请核对官方 README。',editorialStatus:'中文介绍未补齐 · 仅提供官方原文',publication:{status:'pending',reason:matched?require('./github-hot-status').explain(pending.reason).code:'awaiting-chinese-guide',sourceHash:sourceHash(item),queuedAt,attemptedAt:validDate(matched&&pending.lastAttemptAt),nextAttemptAt:validDate(matched&&pending.nextAttemptAt)}};
@@ -89,7 +89,12 @@ function visibleFeed(feed) {
   const extra=visible(e.highStars.items);
   for(const item of extra)ids.add(item.id);
   const rows=e.highStars.rows.filter(row=>ids.has(row.id)).map((row,i)=>({...row,rank:boards.stars.length+i+1}));
-  return {...e,items,boards,highStars:{...e.highStars,items:extra,rows}};
+  const highStars={...e.highStars,items:extra,rows};
+  if(e.highStars.lowerTier){
+   const tier=e.highStars.lowerTier,tierItems=visible(tier.items),tierIds=new Set(tierItems.map(item=>item.id));
+   highStars.lowerTier={...tier,items:tierItems,rows:tier.rows.filter(row=>tierIds.has(row.id)).map((row,i)=>({...row,rank:boards.stars.length+rows.length+i+1}))};
+  }
+  return {...e,items,boards,highStars};
  });
  return {feed:{...feed,editions},hidden};
 }

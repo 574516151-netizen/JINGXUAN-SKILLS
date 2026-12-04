@@ -14298,7 +14298,7 @@
       "sourceHash": "fff3987c96f33161277f01174e0704627a1cd9f1313f08bf82cc1b0e26582193",
       "firstSeenAt": "2026-12-01T17:21:33.915Z",
       "attempts": 2,
-      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
       "readmeUrl": "https://github.com/hindsightai/hindsight/blob/main/README.md",
       "reason": "source-review-rejected",
       "lastAttemptAt": "2026-12-02T22:41:52.271Z",
@@ -14328,7 +14328,7 @@
       "sourceHash": "8c7c14ec7086fc28ad99f5c35d45e427e9f69aabfaa7236105902de565a88a30",
       "firstSeenAt": "2026-12-02T22:41:52.271Z",
       "attempts": 1,
-      "lastSeenAt": "2026-12-04T01:58:25.440Z",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
       "readmeUrl": "https://github.com/Niko1221/Strata/blob/main/README.md",
       "reason": "guide-validation-failed",
       "lastAttemptAt": "2026-12-02T22:41:52.271Z",
@@ -14539,6 +14539,4209 @@
       "lastSeenAt": "2026-12-04T01:58:25.440Z",
       "readmeUrl": "https://github.com/roboflow/supervision/blob/develop/README.md",
       "reason": "awaiting-chinese-guide"
+    },
+    "dovamir/awesome-design-patterns": {
+      "id": "dovamir/awesome-design-patterns",
+      "sourceHash": "f4ac6003b32f9d67e07428e9640c0dcb0a5eb8ded7d0163548fe1350371db39d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/DovAmir/awesome-design-patterns#readme"
+    },
+    "narkoz/hacker-scripts": {
+      "id": "narkoz/hacker-scripts",
+      "sourceHash": "8f2d2ac5cae2570c6e1e9591946592ae96a990cd63e0a3ad363b15dbb3ede902",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/NARKOZ/hacker-scripts#readme"
+    },
+    "slidevjs/slidev": {
+      "id": "slidevjs/slidev",
+      "sourceHash": "9848f69a6e75ef2ef5cdb0cd0ba00964b99ec10fa2c9298e57aca73824a63e86",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/slidevjs/slidev#readme"
+    },
+    "akullpp/awesome-java": {
+      "id": "akullpp/awesome-java",
+      "sourceHash": "4139719ffeff07c4bb4743b1d512792aa81dce2bd3be6b03c1fc1026dd3d7862",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/akullpp/awesome-java#readme"
+    },
+    "algorithm-visualizer/algorithm-visualizer": {
+      "id": "algorithm-visualizer/algorithm-visualizer",
+      "sourceHash": "2436388552edafd83e0bfe92ca7333a7f7ebfa5d830b72c3c2cb6ed6c3a7ecf3",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/algorithm-visualizer/algorithm-visualizer#readme"
+    },
+    "bigskysoftware/htmx": {
+      "id": "bigskysoftware/htmx",
+      "sourceHash": "df1c5f218929fac10af3327c5d9658d52071c3af97b5e37703c17d5eae3ff356",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/bigskysoftware/htmx#readme"
+    },
+    "deusdata/codebase-memory-mcp": {
+      "id": "deusdata/codebase-memory-mcp",
+      "sourceHash": "4c9cccced638e01a26dfa8e78e252ced8736428df707ce54a7a1836a7c6996dd",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/DeusData/codebase-memory-mcp#readme"
+    },
+    "julialang/julia": {
+      "id": "julialang/julia",
+      "sourceHash": "9eac6ea700b34e97511b5911ca1ef7f380f259a323a48ae632b1abf2dcbb6fa0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/JuliaLang/julia#readme"
+    },
+    "hiroi-sora/umi-ocr": {
+      "id": "hiroi-sora/umi-ocr",
+      "sourceHash": "93b1b4066c006080b111f999c2ed5187dafc5a0acd8828466c52079b880634db",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/hiroi-sora/Umi-OCR#readme"
+    },
+    "anthropics/claude-plugins-official": {
+      "id": "anthropics/claude-plugins-official",
+      "sourceHash": "3ba84e498405801828c9df27b86bfe2d15e160624e629b37af6e86a6c7dd79ed",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/anthropics/claude-plugins-official#readme"
+    },
+    "abhigyanpatwari/gitnexus": {
+      "id": "abhigyanpatwari/gitnexus",
+      "sourceHash": "7d8ff562c17458e6e7ca917f87fe21c94eb62c341b329d5f1a7a03b1a61f181e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/abhigyanpatwari/GitNexus#readme"
+    },
+    "brillout/awesome-react-components": {
+      "id": "brillout/awesome-react-components",
+      "sourceHash": "bb742e2360b97c75080509acd9969a2fccf72897070f17f5e78619c2a6a52ff5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/brillout/awesome-react-components#readme"
+    },
+    "pixijs/pixijs": {
+      "id": "pixijs/pixijs",
+      "sourceHash": "2fe108d19cab5f003248430ee4579f569cd7978378113f88a9fb35c299a2a176",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/pixijs/pixijs#readme"
+    },
+    "nilbuild/design-patterns-for-humans": {
+      "id": "nilbuild/design-patterns-for-humans",
+      "sourceHash": "39e1fa349a90b562ea00e832eac8e3804eb54710252cda490bd499b37e8b0790",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/nilbuild/design-patterns-for-humans#readme"
+    },
+    "paperless-ngx/paperless-ngx": {
+      "id": "paperless-ngx/paperless-ngx",
+      "sourceHash": "f7cf2fde25c84abb3b12503f9a8f8c9b1ae2ca6235acdd605cbf647d3d4d2d7b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/paperless-ngx/paperless-ngx#readme"
+    },
+    "jeecgboot/jeecgboot": {
+      "id": "jeecgboot/jeecgboot",
+      "sourceHash": "7ba84ac2af4f9806b511785ad381018c12586780d147015f02f174ab3c840791",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/jeecgboot/JeecgBoot#readme"
+    },
+    "usebruno/bruno": {
+      "id": "usebruno/bruno",
+      "sourceHash": "0226f1d378e4761ad87d8fe89ab103ce6efc4f0af81dd8f18bb88edd45ad3173",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/usebruno/bruno#readme"
+    },
+    "exo-explore/exo": {
+      "id": "exo-explore/exo",
+      "sourceHash": "f42372aedc6f680ee5a6bede66aa3194f36a524b280ea9d435dc1558ddf8d15e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/exo-explore/exo#readme"
+    },
+    "iamkun/dayjs": {
+      "id": "iamkun/dayjs",
+      "sourceHash": "2aa6681bf7ab77f61e5173b44e1e7bad494a7c010bcb88a6b050fc0689505de0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/iamkun/dayjs#readme"
+    },
+    "githubdaily/githubdaily": {
+      "id": "githubdaily/githubdaily",
+      "sourceHash": "fb26796bc66445506a17189cba1efc7cda477f1e794b41636121ae7965d68890",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/GitHubDaily/GitHubDaily#readme"
+    },
+    "type-challenges/type-challenges": {
+      "id": "type-challenges/type-challenges",
+      "sourceHash": "cff14e9f189da8209282ee647b2ba3764ff608be7b1aa59c2be74cbb573c83c2",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/type-challenges/type-challenges#readme"
+    },
+    "simplifyjobs/summer2027-internships": {
+      "id": "simplifyjobs/summer2027-internships",
+      "sourceHash": "7914fa71c289e6c068a5e611e96fd2da463fa00ac91e3d510c63b98b3d0c717a",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/SimplifyJobs/Summer2027-Internships#readme"
+    },
+    "shiyu-coder/kronos": {
+      "id": "shiyu-coder/kronos",
+      "sourceHash": "4994d4fde7784ca531fadcf6f9a1803b967472091bf7fe77bbeb326ea47751cb",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/shiyu-coder/Kronos#readme"
+    },
+    "storytold/craft-anything": {
+      "id": "storytold/craft-anything",
+      "sourceHash": "d1d494169f859901aba745c117a59e774161c351c4f0cae02a892aca470b33ef",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/storytold/craft-anything#readme"
+    },
+    "nvm-windows/nvm": {
+      "id": "nvm-windows/nvm",
+      "sourceHash": "777a79d1947307f78dd11f4dda865505837d6dd526ffb84cce5469e8f83e4e83",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/nvm-windows/nvm#readme"
+    },
+    "zhayujie/cowagent": {
+      "id": "zhayujie/cowagent",
+      "sourceHash": "142b7f8e177d9439941ca80c1b3c939f0c1c34ee3904303a954be4fd02d360e7",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/zhayujie/CowAgent#readme"
+    },
+    "discourse/discourse": {
+      "id": "discourse/discourse",
+      "sourceHash": "0a394a10b2f582fe6526a8840adc5a1d82cdf9bb25a8209d955f52e3b6150823",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/discourse/discourse#readme"
+    },
+    "reactivex/rxjava": {
+      "id": "reactivex/rxjava",
+      "sourceHash": "269f19c7a5dc186315bd303db5401817a9839aaba11d169d3fb73fa98c9e49dd",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ReactiveX/RxJava#readme"
+    },
+    "karan/projects": {
+      "id": "karan/projects",
+      "sourceHash": "ab807baecc490b92a2b1564dfcf5bdf36ce0eba574d49cdff6984ee1f3b33fe1",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/karan/Projects#readme"
+    },
+    "omacom/omarchy": {
+      "id": "omacom/omarchy",
+      "sourceHash": "68120f042b1be3103b4af1ec9c92f4551c4dc3a783d92004147d81dbdb0658ca",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/omacom/omarchy#readme"
+    },
+    "gogs/gogs": {
+      "id": "gogs/gogs",
+      "sourceHash": "101345c52e58b74f7773d4986e01e7860cf7e0cbbf747767c210c108e0bb5aea",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/gogs/gogs#readme"
+    },
+    "acmesh-official/acme.sh": {
+      "id": "acmesh-official/acme.sh",
+      "sourceHash": "c38d502c1844d37027db8e6e67270085105ddd64f9223d8e26760f4cc41f2b06",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/acmesh-official/acme.sh#readme"
+    },
+    "dypsilon/frontend-dev-bookmarks": {
+      "id": "dypsilon/frontend-dev-bookmarks",
+      "sourceHash": "0cc9336c89c9f1995c2b1f8b1a9421f717e30b86df9547b207f301e1ec3f06ec",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/dypsilon/frontend-dev-bookmarks#readme"
+    },
+    "astrbotdevs/astrbot": {
+      "id": "astrbotdevs/astrbot",
+      "sourceHash": "e3e83feeff1d24dc771c48ea169ba6cb82ce36cc302de659ef98d8d19b1acb0b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/AstrBotDevs/AstrBot#readme"
+    },
+    "moment/moment": {
+      "id": "moment/moment",
+      "sourceHash": "d94abd49680be2c0ae781a98ff7f8cac001230da21fe1bb9c212ab4883f0973f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/moment/moment#readme"
+    },
+    "apache/airflow": {
+      "id": "apache/airflow",
+      "sourceHash": "da26043c0fe5c2b7780b9e27556423dc7c1893ed72d830fdcb1f035481a233a5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/apache/airflow#readme"
+    },
+    "librechat-ai/librechat": {
+      "id": "librechat-ai/librechat",
+      "sourceHash": "4ed48f4fe214901c39cff51d72a3c7e0c94e24843a76fa031d180d126549b63d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/LibreChat-AI/LibreChat#readme"
+    },
+    "prisma/orm": {
+      "id": "prisma/orm",
+      "sourceHash": "cc36bffd3abdab6fea7c866dc17bd37bb81243912ec7a6392c27bf762d9a3b17",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/prisma/orm#readme"
+    },
+    "luongnv89/claude-howto": {
+      "id": "luongnv89/claude-howto",
+      "sourceHash": "2c7fb782d75a36cf68cee68088ed52f887e6b75beaae757d7e31b1f69351ff12",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/luongnv89/claude-howto#readme"
+    },
+    "oobabooga/textgen": {
+      "id": "oobabooga/textgen",
+      "sourceHash": "891b3ee492b3c09bbc2a9e08c3b6cc8784d92c0dd96a35d2a71bf442e0dd065d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/oobabooga/textgen#readme"
+    },
+    "imputnet/cobalt": {
+      "id": "imputnet/cobalt",
+      "sourceHash": "1f43f1d3c4a854068930f082ef468b32ce295984fce3c5c7c582f4ddec2d08cf",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/imputnet/cobalt#readme"
+    },
+    "minimaxir/big-list-of-naughty-strings": {
+      "id": "minimaxir/big-list-of-naughty-strings",
+      "sourceHash": "8162baab8cc32084ee8f9780ece9350d309592e6cc87b71432f4957a49ce579b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/minimaxir/big-list-of-naughty-strings#readme"
+    },
+    "ifixai-ai/ifixai": {
+      "id": "ifixai-ai/ifixai",
+      "sourceHash": "529138117bc010d23d0acc02a59e53687eea18ab58222e063e13424a299d0cab",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ifixai-ai/iFixAi#readme"
+    },
+    "9001/copyparty": {
+      "id": "9001/copyparty",
+      "sourceHash": "1d652bb08dff2924593d4a3ffc0cce84ffe193287de6c4598b8c5f10242668f4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/9001/copyparty#readme"
+    },
+    "siyuan-note/siyuan": {
+      "id": "siyuan-note/siyuan",
+      "sourceHash": "133d621d212aed6983fc28aaf39ef0cc356b741d850e064a6a973a55e244dae5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/siyuan-note/siyuan#readme"
+    },
+    "diygod/rsshub": {
+      "id": "diygod/rsshub",
+      "sourceHash": "9ec3c4c3bfd5b089d5ed35c654d845a2f04143b341bea8eefb3da3466d7f4868",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/DIYgod/RSSHub#readme"
+    },
+    "cli/cli": {
+      "id": "cli/cli",
+      "sourceHash": "a1a60e5a2048f66a8b73fd80816438e2f9b014903624bf99e044e82156ebdf8d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/cli/cli#readme"
+    },
+    "iina/iina": {
+      "id": "iina/iina",
+      "sourceHash": "4f1e833f37fead2ee2aa6aac5f3f9aec16965487f4ebf0ed94c3af1ec10e34b8",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/iina/iina#readme"
+    },
+    "slab/quill": {
+      "id": "slab/quill",
+      "sourceHash": "831a29bae650608ea6f2af470f26c0d3ebe282cadb7bd945b04e4fe1cbece068",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/slab/quill#readme"
+    },
+    "gedoor/legado": {
+      "id": "gedoor/legado",
+      "sourceHash": "c3fb9ff7b2f0370d51e3ffd7615e42fea899eff76e16be780a6d27daf13271b5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/gedoor/legado#readme"
+    },
+    "mitmproxy/mitmproxy": {
+      "id": "mitmproxy/mitmproxy",
+      "sourceHash": "acf5ecf10c10ce41ed156e7324c832eebf184c84eeb9fa0f16030f8b57c2c432",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/mitmproxy/mitmproxy#readme"
+    },
+    "helix-editor/helix": {
+      "id": "helix-editor/helix",
+      "sourceHash": "d84006c47cfd1811b07364f2b83830e836fb2f195a441c2851d816523ad3e774",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/helix-editor/helix#readme"
+    },
+    "karanpratapsingh/system-design": {
+      "id": "karanpratapsingh/system-design",
+      "sourceHash": "63e76dc1f407cf18af8976c33e70b408376d4c591cdada49fe6cd84d18bcfaa9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/karanpratapsingh/system-design#readme"
+    },
+    "datatalksclub/data-engineering-zoomcamp": {
+      "id": "datatalksclub/data-engineering-zoomcamp",
+      "sourceHash": "d53ae92aa36b56e0e1e8d9510dc748f65d3039562b596dcb21845027b7f97924",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/DataTalksClub/data-engineering-zoomcamp#readme"
+    },
+    "jgm/pandoc": {
+      "id": "jgm/pandoc",
+      "sourceHash": "c0bc335bca41b85a19fbe1804017b90d1825085e9353f13e64e7e8c1552cc3e0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/jgm/pandoc#readme"
+    },
+    "zhongyang219/trafficmonitor": {
+      "id": "zhongyang219/trafficmonitor",
+      "sourceHash": "00d388f5cda23634b98834a293b6012440ef063ed55abe2918b955cbf8ba692d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/zhongyang219/TrafficMonitor#readme"
+    },
+    "chatanywhere/gpt_api_free": {
+      "id": "chatanywhere/gpt_api_free",
+      "sourceHash": "0b6f015c093453be46f2f4046c863caaf5439196db9457e89efc5594e8130d85",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/chatanywhere/GPT_API_free#readme"
+    },
+    "lysine-dev/okhttp": {
+      "id": "lysine-dev/okhttp",
+      "sourceHash": "9705668f5ac878392f197d8e596b6cac3ce35ef8bc0ad1a33551d0bb56474d92",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/lysine-dev/okhttp#readme"
+    },
+    "typescript-cheatsheets/react": {
+      "id": "typescript-cheatsheets/react",
+      "sourceHash": "0928636e552bbe8ee9bfb6a264f40de037cc4af94144d75c9b1684ace510c34c",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/typescript-cheatsheets/react#readme"
+    },
+    "microsoft/monaco-editor": {
+      "id": "microsoft/monaco-editor",
+      "sourceHash": "c046de563f8d50dbebcae56c584a66479937614ce468f0138c76c0471a549a3f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/microsoft/monaco-editor#readme"
+    },
+    "asabeneh/30-days-of-javascript": {
+      "id": "asabeneh/30-days-of-javascript",
+      "sourceHash": "2443e74e62c1714fb68603f0dba08115ba1d67dc31d94b2658e6c966ef0e9c4e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Asabeneh/30-Days-Of-JavaScript#readme"
+    },
+    "wei-shaw/sub2api": {
+      "id": "wei-shaw/sub2api",
+      "sourceHash": "f8041140ad1f14cd946fd08c3bdf613b7271d9a2df5b50ecd8d21c13ee8f71bd",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Wei-Shaw/sub2api#readme"
+    },
+    "files-community/files": {
+      "id": "files-community/files",
+      "sourceHash": "3f64719793fef732863ed8dab6ee63a68cb39d561a3a7a0af577d16e7f9bd811",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/files-community/Files#readme"
+    },
+    "serverless/serverless": {
+      "id": "serverless/serverless",
+      "sourceHash": "d08cf7e96de21519abb4d9f65a889ffb072771fba4bdfc13d212366f371ac137",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/serverless/serverless#readme"
+    },
+    "v2ray/v2ray-core": {
+      "id": "v2ray/v2ray-core",
+      "sourceHash": "1b24e080257dcf2fc3e3fa6ad8de9db28fc2fa9bd4760025925a4042e7cb8d3f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/v2ray/v2ray-core#readme"
+    },
+    "milvus-io/milvus": {
+      "id": "milvus-io/milvus",
+      "sourceHash": "c278b10ac4460dac388330432fd6a6169ff39df77cacda7859ebcebbabf6d138",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/milvus-io/milvus#readme"
+    },
+    "docker/awesome-compose": {
+      "id": "docker/awesome-compose",
+      "sourceHash": "7ee78007dbf9dc06c59d2f2177f190f843414a164a54752b9521633e0b5fb3c7",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/docker/awesome-compose#readme"
+    },
+    "lecoupa/awesome-cheatsheets": {
+      "id": "lecoupa/awesome-cheatsheets",
+      "sourceHash": "a8db6932aa7279a4d042d5da9b919cf328a9e9a97bf9ccbf080220f3847f212b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/LeCoupa/awesome-cheatsheets#readme"
+    },
+    "mifi/lossless-cut": {
+      "id": "mifi/lossless-cut",
+      "sourceHash": "d869f7bbf6f741673254d287570d0c52a1a04fee11df9a6f6ad2620b0e67b4a3",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/mifi/lossless-cut#readme"
+    },
+    "vnpy/vnpy": {
+      "id": "vnpy/vnpy",
+      "sourceHash": "5b801a650026e562ac67fe48af483f159cc680ae6a6afde25ce470c3548c18fc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/vnpy/vnpy#readme"
+    },
+    "streamlit/streamlit": {
+      "id": "streamlit/streamlit",
+      "sourceHash": "4d903186999b691978383369844629bf254625dd21d6b3d50b489ce6181d21cf",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/streamlit/streamlit#readme"
+    },
+    "rocketchat/rocket.chat": {
+      "id": "rocketchat/rocket.chat",
+      "sourceHash": "4941d76fab241ca89d61555db373ad38375465c3bce45bd777d66b575b163611",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/RocketChat/Rocket.Chat#readme"
+    },
+    "juanfont/headscale": {
+      "id": "juanfont/headscale",
+      "sourceHash": "01cb96397b8324e327bc5fd070ec33cb5ca077d2ff090f3853fc56507ede1947",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/juanfont/headscale#readme"
+    },
+    "fastapi/full-stack-fastapi-template": {
+      "id": "fastapi/full-stack-fastapi-template",
+      "sourceHash": "388d1a052bbe47c583c8b840a0576ad48b9d6f97f151455b3fedfb8858ea742b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/fastapi/full-stack-fastapi-template#readme"
+    },
+    "janhq/jan": {
+      "id": "janhq/jan",
+      "sourceHash": "b0eafd41248ee3011a6ae9ec6ecd9757142a05cc3de78831b87474f3539718ef",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/janhq/jan#readme"
+    },
+    "reactive-resume/reactive-resume": {
+      "id": "reactive-resume/reactive-resume",
+      "sourceHash": "cc0125555d8562829225e31678f98baec41dcebc352830e38242dd7320d2ec4e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/reactive-resume/reactive-resume#readme"
+    },
+    "coqui-ai/tts": {
+      "id": "coqui-ai/tts",
+      "sourceHash": "5c885c28a0ef809945a3a8e76720af843893949dfe94acceb3f1cccba9a769f2",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/coqui-ai/TTS#readme"
+    },
+    "zen-browser/desktop": {
+      "id": "zen-browser/desktop",
+      "sourceHash": "d23cd393250862fab518632477451d540ac8debd99a0e5d8e4ac819630b896cc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/zen-browser/desktop#readme"
+    },
+    "payloadcms/payload": {
+      "id": "payloadcms/payload",
+      "sourceHash": "16b4d75092aef749f9a762a5675b79234ee8a4876a9fe0f61503cad06d09c204",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/payloadcms/payload#readme"
+    },
+    "leaflet/leaflet": {
+      "id": "leaflet/leaflet",
+      "sourceHash": "08bccf86be2a708c11fe7886d44678a9ac1ef629201a326a72752f0297ef95e5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Leaflet/Leaflet#readme"
+    },
+    "charmbracelet/bubbletea": {
+      "id": "charmbracelet/bubbletea",
+      "sourceHash": "93263fc7af87518a8cc652d02e08bbf00d305a838836d2afdc869eeb036afa79",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/charmbracelet/bubbletea#readme"
+    },
+    "ziishaned/learn-regex": {
+      "id": "ziishaned/learn-regex",
+      "sourceHash": "4403529be4c7eb815fa6c4b3d5245e161d8d35e6a3b31cfac80662b6ae9ea211",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ziishaned/learn-regex#readme"
+    },
+    "juspay/hyperswitch": {
+      "id": "juspay/hyperswitch",
+      "sourceHash": "6269d33d3f3cecc23f15f9766c8492a2928a74d530ec398e9bb55e72ea47d5e9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/juspay/hyperswitch#readme"
+    },
+    "getsentry/sentry": {
+      "id": "getsentry/sentry",
+      "sourceHash": "4d493ba07e5e1437e63407c0cecbb7fd5fd02b7bc585b79ded6360c26f1a16f6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/getsentry/sentry#readme"
+    },
+    "android/architecture-samples": {
+      "id": "android/architecture-samples",
+      "sourceHash": "df7015a71250507acdc0b0268229afc20b9851f9779eafd18ae19d5ec6fbdc14",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/android/architecture-samples#readme"
+    },
+    "google/zx": {
+      "id": "google/zx",
+      "sourceHash": "0f256575a23e979e12b86c57659a33be781c7b8d28fdcdb4e5df2ae493ae9d77",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/google/zx#readme"
+    },
+    "gkd-kit/gkd": {
+      "id": "gkd-kit/gkd",
+      "sourceHash": "71a3dfd9d161c3abe736a7abfbee0bbb520c3dd554c8026e2376a6e8bfe25174",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/gkd-kit/gkd#readme"
+    },
+    "langchain-ai/langgraph": {
+      "id": "langchain-ai/langgraph",
+      "sourceHash": "935acf05c113b8c458951fc415572ba4b449c8e33216414cfbe220857dc636f7",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/langchain-ai/langgraph#readme"
+    },
+    "logseq/logseq": {
+      "id": "logseq/logseq",
+      "sourceHash": "589bd068455f1d7a0cc5a48aa1858a2a7623b251ff7fa67a6095acfa35d73a26",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/logseq/logseq#readme"
+    },
+    "zhaoxuya520/reverse-skill": {
+      "id": "zhaoxuya520/reverse-skill",
+      "sourceHash": "a77d8c154167e71b0b798962ec16584be0fdc64c2f7ec07ad549b9ad48ba42fc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/zhaoxuya520/reverse-skill#readme"
+    },
+    "thu-maic/openmaic": {
+      "id": "thu-maic/openmaic",
+      "sourceHash": "561bc3fdc33f45a3f994d82e2067b530f03d0882277ae913656e9c7001052574",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/THU-MAIC/OpenMAIC#readme"
+    },
+    "colorlibhq/adminlte": {
+      "id": "colorlibhq/adminlte",
+      "sourceHash": "a83f370afe69476ef5d041d68b10878714d9644226df98f79e6cea3363b561d1",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ColorlibHQ/AdminLTE#readme"
+    },
+    "yetone/magpie": {
+      "id": "yetone/magpie",
+      "sourceHash": "318a657d956573489b96051b52e9caa4e93c0586d137a4f7c8298e6b4d133d51",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/yetone/magpie#readme"
+    },
+    "isocpp/cppcoreguidelines": {
+      "id": "isocpp/cppcoreguidelines",
+      "sourceHash": "c14b47108e090dadcc533f4df0cf2a838a4bb71bfba345308d8fef503720674f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/isocpp/CppCoreGuidelines#readme"
+    },
+    "jestjs/jest": {
+      "id": "jestjs/jest",
+      "sourceHash": "5e7b958ec9ec451766dee6d22a491d56f30f83695a3bf784133fb872887574ad",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/jestjs/jest#readme"
+    },
+    "grpc/grpc": {
+      "id": "grpc/grpc",
+      "sourceHash": "b272f985cf8a83733e8f0478eed29b78e327c759b0a42b963b935d3a67ffba92",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/grpc/grpc#readme"
+    },
+    "sharkdp/fd": {
+      "id": "sharkdp/fd",
+      "sourceHash": "d70ed65d35ea16b9a39fd083942a9a4b338b1f4cf6d606924fafb6da28e064ba",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/sharkdp/fd#readme"
+    },
+    "dataexpert-io/data-engineer-handbook": {
+      "id": "dataexpert-io/data-engineer-handbook",
+      "sourceHash": "ff14654e75fdb6472b8cbab7c5b1696cd69f4f1b91d8e82325e64f1710721602",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/DataExpert-io/data-engineer-handbook#readme"
+    },
+    "pyenv/pyenv": {
+      "id": "pyenv/pyenv",
+      "sourceHash": "ff91022a57e5b019ee56ecd1c5428fe69490c33804af79ecaf3bbb457b0490a4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/pyenv/pyenv#readme"
+    },
+    "predidit/kazumi": {
+      "id": "predidit/kazumi",
+      "sourceHash": "d977a39a350ea1f24fe21c51e25da1860921145613d6d7e419b580b9f4a26a29",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Predidit/Kazumi#readme"
+    },
+    "ccxt/ccxt": {
+      "id": "ccxt/ccxt",
+      "sourceHash": "1ce12d5b177cfcf7c963c1a85cbefd78dcf1553b9095ea78b908e7a3331f91fc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ccxt/ccxt#readme"
+    },
+    "spf13/cobra": {
+      "id": "spf13/cobra",
+      "sourceHash": "fdc3536e2984038d5ca0736040f119a3469528a1743beaabffbb92a16c8dd0d2",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/spf13/cobra#readme"
+    },
+    "react-hook-form/react-hook-form": {
+      "id": "react-hook-form/react-hook-form",
+      "sourceHash": "58cd20c973cbe3eac08ca386bfa0e043ba709159dac80c7906872c6f31349275",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/react-hook-form/react-hook-form#readme"
+    },
+    "sudheerj/reactjs-interview-questions": {
+      "id": "sudheerj/reactjs-interview-questions",
+      "sourceHash": "641f539fe106761e32d029747dc056d3f57d2db244b8809952d1743eb62a2051",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/sudheerj/reactjs-interview-questions#readme"
+    },
+    "crosstalk-solutions/project-nomad": {
+      "id": "crosstalk-solutions/project-nomad",
+      "sourceHash": "7a16e66fe03766132e3121139d9e1be0bbf74aaf963c0bf7e8a1b701db0b49ed",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Crosstalk-Solutions/project-nomad#readme"
+    },
+    "danielmiessler/fabric": {
+      "id": "danielmiessler/fabric",
+      "sourceHash": "0eb0b067f746d2470d083ed946f88b88ba34003963d189b2ef05c3a35b2b62ed",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/danielmiessler/Fabric#readme"
+    },
+    "naibowang/easyspider": {
+      "id": "naibowang/easyspider",
+      "sourceHash": "8e88eb80e11b3e2910d1b4e6e27674fd7f6d5c541085e1a1d7ec01aa4aae7828",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/NaiboWang/EasySpider#readme"
+    },
+    "meteor/meteor": {
+      "id": "meteor/meteor",
+      "sourceHash": "9ed86542ed380927c8b5ed14deab2c03f40c9e0a7d8e547dbfa0144b36872fa5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/meteor/meteor#readme"
+    },
+    "zbezj/heu_kms_activator": {
+      "id": "zbezj/heu_kms_activator",
+      "sourceHash": "0650ef553ce34867e743fb4f9d47ece03b6b862f03ea490f6260005658fb6c98",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/zbezj/HEU_KMS_Activator#readme"
+    },
+    "apache/spark": {
+      "id": "apache/spark",
+      "sourceHash": "3740ef33fb9ff3cb06d4be7d6b8f8b09225d4c10ef5547da3ae8bcdbbf5af1c2",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/apache/spark#readme"
+    },
+    "aykutsarac/jsoncrack.com": {
+      "id": "aykutsarac/jsoncrack.com",
+      "sourceHash": "d5435bfabc15ab877bb0958bdf8b5a9865731733fbcde5e39b20a41b4def654c",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/AykutSarac/jsoncrack.com#readme"
+    },
+    "colinhacks/zod": {
+      "id": "colinhacks/zod",
+      "sourceHash": "0a4d5beedf3b77de13af5d6efdafe50e7f1cb8846b5d81f589182e2b88216a4e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/colinhacks/zod#readme"
+    },
+    "ray-project/ray": {
+      "id": "ray-project/ray",
+      "sourceHash": "721519023364bfa2ea7116155c8e99a356e606b96484c8b9355e05da470ad3f9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ray-project/ray#readme"
+    },
+    "kong/kong": {
+      "id": "kong/kong",
+      "sourceHash": "dc4c201b736701a2126b3acfd5a96bedae8fa46792790d5d0716c9b941b49a86",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Kong/kong#readme"
+    },
+    "sunshinestream/sunshine": {
+      "id": "sunshinestream/sunshine",
+      "sourceHash": "a37f5eaf8844da5d533cee2664a8c083d0e809d4c77cd93a4f2b2f0da842bc4e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/SunshineStream/Sunshine#readme"
+    },
+    "heyputer/puter": {
+      "id": "heyputer/puter",
+      "sourceHash": "bcde10eba4f0c9a1f1005ea428c82251818d79a014882213701259868126c556",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/HeyPuter/puter#readme"
+    },
+    "gradio-app/gradio": {
+      "id": "gradio-app/gradio",
+      "sourceHash": "766d18e5845b975691d8c6fa27a1236b3b1402dee21a9aed00d846dcd58dd26c",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/gradio-app/gradio#readme"
+    },
+    "babel/babel": {
+      "id": "babel/babel",
+      "sourceHash": "a8d3d6b956f730aec8784cb4b475af2dc444cd6d270a4c7bb16c49edb6671e3d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/babel/babel#readme"
+    },
+    "parcel-bundler/parcel": {
+      "id": "parcel-bundler/parcel",
+      "sourceHash": "2deda75c585c774f0c50ff101ba02d83d62f55ba3589af05d7fc4ec87f713bde",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/parcel-bundler/parcel#readme"
+    },
+    "yangshun/front-end-interview-handbook": {
+      "id": "yangshun/front-end-interview-handbook",
+      "sourceHash": "9f8ec22add4e93ae09ac50f35f4b4fc119a8ac593e7119b438e1e875fcbb59d8",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/yangshun/front-end-interview-handbook#readme"
+    },
+    "streamich/react-use": {
+      "id": "streamich/react-use",
+      "sourceHash": "cec3095a09888f30b701b633ad7935df1e71895a15a32eb46d8b3b3ac97a0fec",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/streamich/react-use#readme"
+    },
+    "lysine-dev/retrofit": {
+      "id": "lysine-dev/retrofit",
+      "sourceHash": "174c772d34c534d11b953ace9cd4cdf3d299175e90562e4db248b69edabef5db",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/lysine-dev/retrofit#readme"
+    },
+    "lyogavin/airllm": {
+      "id": "lyogavin/airllm",
+      "sourceHash": "61488ffda55a4580913ffe60ecb29b35777b75314d0c45903f7d962c67b7880d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/lyogavin/airllm#readme"
+    },
+    "sxyazi/yazi": {
+      "id": "sxyazi/yazi",
+      "sourceHash": "06586f2a2bef2ac5d8548c0c45f8c3f76533469975088fef5add27a0581aedd9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/sxyazi/yazi#readme"
+    },
+    "astaxie/build-web-application-with-golang": {
+      "id": "astaxie/build-web-application-with-golang",
+      "sourceHash": "4a50897eab488ab1f4aaf3f55c14cb8cf9106549f68917858afff9c5b407db3f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/astaxie/build-web-application-with-golang#readme"
+    },
+    "exelban/stats": {
+      "id": "exelban/stats",
+      "sourceHash": "39d10523d5fa30d906742b5eaba7c920509c918d61e123dc3d154d1199ac054c",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/exelban/stats#readme"
+    },
+    "curl/curl": {
+      "id": "curl/curl",
+      "sourceHash": "19c55c398560cabb0416da56bddeee5276997c8032b503f1501b733d1feb7269",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/curl/curl#readme"
+    },
+    "ashishps1/awesome-system-design-resources": {
+      "id": "ashishps1/awesome-system-design-resources",
+      "sourceHash": "5844e7f408c92d97559443718f97231d418ff199d0c0532c5499a414ebed647f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ashishps1/awesome-system-design-resources#readme"
+    },
+    "duckdb/duckdb": {
+      "id": "duckdb/duckdb",
+      "sourceHash": "9038f18c4e589e1c4205ccad17686545658e75b7995749226a4f2b0cbe94e782",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/duckdb/duckdb#readme"
+    },
+    "aymericdamien/tensorflow-examples": {
+      "id": "aymericdamien/tensorflow-examples",
+      "sourceHash": "aad2b704231e0147f264f916f73b6de9bf568dc4cd0af8f947a454c03e19fc89",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/aymericdamien/TensorFlow-Examples#readme"
+    },
+    "aria2/aria2": {
+      "id": "aria2/aria2",
+      "sourceHash": "730f674726084918c17e3ea88fa23110b0545ba403d93251999452d8f47de481",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/aria2/aria2#readme"
+    },
+    "freefq/free": {
+      "id": "freefq/free",
+      "sourceHash": "47ad1fcb301cf3ef79527a5e1f7dba3e9bc41c01eac034ff352349215d442421",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/freefq/free#readme"
+    },
+    "light-city/cplusplusthings": {
+      "id": "light-city/cplusplusthings",
+      "sourceHash": "5b4aabc2ef7127a0f542e45ddd671b6348910fa3fef6ff0dde9ae9af444b2090",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Light-City/CPlusPlusThings#readme"
+    },
+    "openbmb/voxcpm": {
+      "id": "openbmb/voxcpm",
+      "sourceHash": "76674093b62a62e284d955c911991c370c434253889d2cd59eae3c3e3d499d64",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/OpenBMB/VoxCPM#readme"
+    },
+    "ziglang/zig": {
+      "id": "ziglang/zig",
+      "sourceHash": "566520047e5655ad866a09385c84c870f9e714597959162839bec9d6369cc0c4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ziglang/zig#readme"
+    },
+    "alex/what-happens-when": {
+      "id": "alex/what-happens-when",
+      "sourceHash": "25f76860e1f8d95f51a6607f2110ca403b29a8d79f6983f0c214227834cac617",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/alex/what-happens-when#readme"
+    },
+    "gyulyvgc/sniffnet": {
+      "id": "gyulyvgc/sniffnet",
+      "sourceHash": "28b27459f4a8d2411f0cee5efb318f85d2de3473cf96842d2b4ad1b355bdb248",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/GyulyVGC/sniffnet#readme"
+    },
+    "manimcommunity/manim": {
+      "id": "manimcommunity/manim",
+      "sourceHash": "318117590523a6dd797694491bcf63e19e0d07f27f56b404e383b1e17003c39f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ManimCommunity/manim#readme"
+    },
+    "agno-agi/agno": {
+      "id": "agno-agi/agno",
+      "sourceHash": "ac0f7f3c72fe20d1392826697fcfdd5bf4bbb4603ac6cebfe59123fe7242cf9e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/agno-agi/agno#readme"
+    },
+    "deepspeedai/deepspeed": {
+      "id": "deepspeedai/deepspeed",
+      "sourceHash": "294ad0b41ea5f8dcba016d564ec560039231ce8e86b4307e702ba7738e9b7441",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/deepspeedai/DeepSpeed#readme"
+    },
+    "unitech/pm2": {
+      "id": "unitech/pm2",
+      "sourceHash": "35f7c3811dd6b43e83ee6748d496c8a4472b6665a84edde6c7d751eb2a9b07c0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Unitech/pm2#readme"
+    },
+    "xtls/xray-core": {
+      "id": "xtls/xray-core",
+      "sourceHash": "ef69ad0ec99e363992f8f2236dc15f859122b6f15523a5ea0b2ecda4d4c1b8f2",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/XTLS/Xray-core#readme"
+    },
+    "wshobson/agents": {
+      "id": "wshobson/agents",
+      "sourceHash": "7874fb4667687adea9fd3c9c88296f8d21a4c3e3ec8da35b5cd91247b3a566ee",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/wshobson/agents#readme"
+    },
+    "volcengine/openviking": {
+      "id": "volcengine/openviking",
+      "sourceHash": "39f49e74449420bede94daf7ee3099873967354a6a71e5a763ee1e5aceac484c",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/volcengine/OpenViking#readme"
+    },
+    "linshenkx/prompt-optimizer": {
+      "id": "linshenkx/prompt-optimizer",
+      "sourceHash": "497c7ae5b37ba9353287285af1908af0c0629aa2f885a09d2f424dadf9012b2b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/linshenkx/prompt-optimizer#readme"
+    },
+    "faif/python-patterns": {
+      "id": "faif/python-patterns",
+      "sourceHash": "39f976fbfa9b6c70abf1adab4db1df8bffa42a19e2c4a22587b2dbabef9e1abf",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/faif/python-patterns#readme"
+    },
+    "saadeghi/daisyui": {
+      "id": "saadeghi/daisyui",
+      "sourceHash": "bb62d29794f70b4aa639fcbeb64d0562dd826fd8b80a5898c2033def06b7c08b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/saadeghi/daisyui#readme"
+    },
+    "gitroomhq/postiz-app": {
+      "id": "gitroomhq/postiz-app",
+      "sourceHash": "933380a12082fd808161f8bf4b6eacc472e2bd061c9549927eeaede3a3c00165",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/gitroomhq/postiz-app#readme"
+    },
+    "tinyhumansai/openhuman": {
+      "id": "tinyhumansai/openhuman",
+      "sourceHash": "e4fd702ed7f4d628b25950253412d8caa8209518880ccef0b2054e525c9ad11e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/tinyhumansai/openhuman#readme"
+    },
+    "storytold/artcraft": {
+      "id": "storytold/artcraft",
+      "sourceHash": "1d6e03dbd194e5e458ed0b4b47c25379578ee4a442523392b7665dceea9a938c",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/storytold/artcraft#readme"
+    },
+    "fuellabs/fuels-rs": {
+      "id": "fuellabs/fuels-rs",
+      "sourceHash": "e452b90e4edfb50279f1312d1505f10f5bcc4d6b2becab9bea1d1a39540b6a64",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/FuelLabs/fuels-rs#readme"
+    },
+    "lightpanda-io/browser": {
+      "id": "lightpanda-io/browser",
+      "sourceHash": "00753d4f4c04663d0802c0e36bb1bbf5df8ad0ea612bbb5d30138c6933c778f5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/lightpanda-io/browser#readme"
+    },
+    "fuellabs/fuels-ts": {
+      "id": "fuellabs/fuels-ts",
+      "sourceHash": "6b3e25170ee384b3880eb91a6e82e5d7955da730c3c5bc967c13d67cdc2cb575",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/FuelLabs/fuels-ts#readme"
+    },
+    "mingrammer/diagrams": {
+      "id": "mingrammer/diagrams",
+      "sourceHash": "37ae1a0a79c5fc7a7c084a4dfdf2003627b3e3404b9009ecf086d439a73661f3",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/mingrammer/diagrams#readme"
+    },
+    "666ghj/bettafish": {
+      "id": "666ghj/bettafish",
+      "sourceHash": "f1d6b78bccf7022db48bb705e6fef1aaa8f53939d85fe30a1ba2825766a1f046",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/666ghj/BettaFish#readme"
+    },
+    "microsoft/bitnet": {
+      "id": "microsoft/bitnet",
+      "sourceHash": "3678824417f3264b6022b7e0ae2f9a10e6c31bd37b2d5c18c385b74fd7ccb093",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/microsoft/BitNet#readme"
+    },
+    "apachecn/ailearning": {
+      "id": "apachecn/ailearning",
+      "sourceHash": "82eb2d89fd471d3d5d719e655ea074aeac262a03acef7210e7488ee5c8983777",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/apachecn/ailearning#readme"
+    },
+    "chatboxai/chatbox": {
+      "id": "chatboxai/chatbox",
+      "sourceHash": "034ad9826d33562882e464e25b3c66f3b6e5623f84b9fb63d834180959398632",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/chatboxai/chatbox#readme"
+    },
+    "fastlane/fastlane": {
+      "id": "fastlane/fastlane",
+      "sourceHash": "c877efe4ecb7021f2aa2bf3df7fe5dbf211d1b76beeca8ea99671cf12eec7338",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/fastlane/fastlane#readme"
+    },
+    "k88hudson/git-flight-rules": {
+      "id": "k88hudson/git-flight-rules",
+      "sourceHash": "dba88811873dece2c45a132e87e6d12ab89d51bc75094cd91d31d69967352ab1",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/k88hudson/git-flight-rules#readme"
+    },
+    "lfnovo/open-notebook": {
+      "id": "lfnovo/open-notebook",
+      "sourceHash": "c7b89b1b6987b230670524b70dc77b91f1f9118d29546e760df23e439189c094",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/lfnovo/open-notebook#readme"
+    },
+    "alamofire/alamofire": {
+      "id": "alamofire/alamofire",
+      "sourceHash": "2364bd8532e5298c3b7aad4235c8d47fc991f02ce3b8af191974e4f8f58188b1",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Alamofire/Alamofire#readme"
+    },
+    "hmjz100/linkswift": {
+      "id": "hmjz100/linkswift",
+      "sourceHash": "db41803f7396f2150e9f957f2b3d5b2fa7ddc7942196ecf43c2ba278f43d5b5e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/hmjz100/LinkSwift#readme"
+    },
+    "lc044/wechatmsg": {
+      "id": "lc044/wechatmsg",
+      "sourceHash": "e1f125b297d788030817c88e0edc2bb2fe39fcde282015dd6e167d0d492b8ee6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/LC044/WeChatMsg#readme"
+    },
+    "vercel-labs/skills": {
+      "id": "vercel-labs/skills",
+      "sourceHash": "c1f1c6f573a45e6b263bcc3066544612b4d89829b0724028f73cd71d1632e6b2",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/vercel-labs/skills#readme"
+    },
+    "patchy631/ai-engineering-hub": {
+      "id": "patchy631/ai-engineering-hub",
+      "sourceHash": "29c49f2f298c868faa097f0a3346622b1d92228124d27836b15765b21bceda7f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/patchy631/ai-engineering-hub#readme"
+    },
+    "psf/black": {
+      "id": "psf/black",
+      "sourceHash": "a406636f4e7db1ed722732b405bba2e17fce46feb394e958375eff3ceaa96f8a",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/psf/black#readme"
+    },
+    "qbittorrent/qbittorrent": {
+      "id": "qbittorrent/qbittorrent",
+      "sourceHash": "101fd61195cf323d4cadf02ef97beb3e6fd5f2c9be05d0ab0d13710be264a22f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/qbittorrent/qBittorrent#readme"
+    },
+    "tabler/tabler": {
+      "id": "tabler/tabler",
+      "sourceHash": "ce43562d61a950a9a173eb0a12e42824a10af513d7b9dd9362f781dfdf3c2c8f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/tabler/tabler#readme"
+    },
+    "goabstract/awesome-design-tools": {
+      "id": "goabstract/awesome-design-tools",
+      "sourceHash": "4a3c6cdc17f7cecf11861126adbb0b990440a699be147917e2f232c0dee52eff",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/goabstract/Awesome-Design-Tools#readme"
+    },
+    "facebookresearch/faiss": {
+      "id": "facebookresearch/faiss",
+      "sourceHash": "263becdcd85c08b88b5b2fcb58ea8d651d1f55ab63ad9731cb7ada55adf93fdd",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/facebookresearch/faiss#readme"
+    },
+    "donchitos/claude-code-game-studios": {
+      "id": "donchitos/claude-code-game-studios",
+      "sourceHash": "8b1cfad7222ee6c66a4cc0bc96b9c5b4e435d995bfa8375073a0f532e7fee344",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Donchitos/Claude-Code-Game-Studios#readme"
+    },
+    "nolimits4web/swiper": {
+      "id": "nolimits4web/swiper",
+      "sourceHash": "fe274784021f630383e7b76e6abdb87635d01abb5722c930ab96fd519099183d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/nolimits4web/swiper#readme"
+    },
+    "chubin/cheat.sh": {
+      "id": "chubin/cheat.sh",
+      "sourceHash": "8505324ea76311ae6740ef2e420f386633a89e30565240fe62877e01188161f0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/chubin/cheat.sh#readme"
+    },
+    "php/php-src": {
+      "id": "php/php-src",
+      "sourceHash": "fbf8e6714f531308563b2ba30b467e5835d93b459529ab1bbc3030acf554ebcc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/php/php-src#readme"
+    },
+    "frappe/erpnext": {
+      "id": "frappe/erpnext",
+      "sourceHash": "9c2a25bced784cb35c56e7390f06a1f3f6304478f04fa7eee974fec7c0775553",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/frappe/erpnext#readme"
+    },
+    "github/awesome-copilot": {
+      "id": "github/awesome-copilot",
+      "sourceHash": "6d630fed18a9b3f5381d59cc9d2711c7f635b7700bdd81ac2f76149ef17180c8",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/github/awesome-copilot#readme"
+    },
+    "hexojs/hexo": {
+      "id": "hexojs/hexo",
+      "sourceHash": "c532773132d4f1817331f743001715800cf1a9010e1fa34f02d694a6fe38c54f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/hexojs/hexo#readme"
+    },
+    "llvm/llvm-project": {
+      "id": "llvm/llvm-project",
+      "sourceHash": "1444353e28b76a4cb9a84f1d6aaac031529f5d97bb49fb1dd3b78dea9f0a6405",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/llvm/llvm-project#readme"
+    },
+    "dcloudio/uni-app": {
+      "id": "dcloudio/uni-app",
+      "sourceHash": "f9e6da42f9ffdbf0d08bca7b013af8b9d5536784427ca550f21c0c2a178597b6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/dcloudio/uni-app#readme"
+    },
+    "sharex/sharex": {
+      "id": "sharex/sharex",
+      "sourceHash": "2c351abb5327958e7418ea0a6ffbe502b2cae50a798adc45d8f3ac3dfe9e1d7a",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ShareX/ShareX#readme"
+    },
+    "anthropics/financial-services": {
+      "id": "anthropics/financial-services",
+      "sourceHash": "252d5b6531cdb6260b41724ff0e746da29df874b3b2f954aa3aef67c4cc48cda",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/anthropics/financial-services#readme"
+    },
+    "soxoj/maigret": {
+      "id": "soxoj/maigret",
+      "sourceHash": "82dfce55cebb74ff4291a13357b588c2b1d9883fa0db2884a20ff94b4d8e1cc2",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/soxoj/maigret#readme"
+    },
+    "apache/dubbo": {
+      "id": "apache/dubbo",
+      "sourceHash": "ec9deb3454fc66f66e27de1dcdb08df3ebde276778be60422f12dbe7c5719123",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/apache/dubbo#readme"
+    },
+    "outline/outline": {
+      "id": "outline/outline",
+      "sourceHash": "5a995ffe614c39b808add71af38f1c697429cf0ce3a86238206b45c15ee57231",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/outline/outline#readme"
+    },
+    "qsctech/zju-icicles": {
+      "id": "qsctech/zju-icicles",
+      "sourceHash": "d2d5d2d13937b192afe6180b9415bcbd76ecea8786f0fc8e675ab81d7405afd4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/QSCTech/zju-icicles#readme"
+    },
+    "yarnpkg/yarn": {
+      "id": "yarnpkg/yarn",
+      "sourceHash": "ebf3eddf734a0d95e4849441ccdb4e10ecb207f21225398759261aaab2e8ecb0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/yarnpkg/yarn#readme"
+    },
+    "hpcaitech/colossalai": {
+      "id": "hpcaitech/colossalai",
+      "sourceHash": "d52fe47c811eedc6e4f93a1063efaeded051982e1f24979d130dd602c05929e5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/hpcaitech/ColossalAI#readme"
+    },
+    "corentinth/it-tools": {
+      "id": "corentinth/it-tools",
+      "sourceHash": "8a196a22d56c2f5b6015eb6dbbc1b53e1ac07d123ac1e2079ae7e48347d6a766",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/CorentinTh/it-tools#readme"
+    },
+    "vim/vim": {
+      "id": "vim/vim",
+      "sourceHash": "f45fe3241c50dcea252b8a473ae405d536b5d4f92b961d0b06295c59855cf1e8",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/vim/vim#readme"
+    },
+    "cjpais/handy": {
+      "id": "cjpais/handy",
+      "sourceHash": "93840248da9598fdb6149bd8d254818e0cd7eed4cd9b588a3cacc8fefa4c9176",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/cjpais/Handy#readme"
+    },
+    "posthog/posthog": {
+      "id": "posthog/posthog",
+      "sourceHash": "26677101e613a553be0f1c4d5f18469dbcaaa2d0ce119be9289ef37a66c82e43",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/PostHog/posthog#readme"
+    },
+    "remoteintech/remote-jobs": {
+      "id": "remoteintech/remote-jobs",
+      "sourceHash": "8e24b22a28158b92f6845de861a3ef94548f71e979390f76613642826f1f64a2",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/remoteintech/remote-jobs#readme"
+    },
+    "tooljet/tooljet": {
+      "id": "tooljet/tooljet",
+      "sourceHash": "98dba165ab4a461b5eecaad1667242958b4d1367b6c645248c29e65eb6c5df14",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ToolJet/ToolJet#readme"
+    },
+    "appsmithorg/appsmith": {
+      "id": "appsmithorg/appsmith",
+      "sourceHash": "57b29addc77f1aa11c3de968d5e9c65332950dcd97335ab5bbc783d7582bce3d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/appsmithorg/appsmith#readme"
+    },
+    "aseprite/aseprite": {
+      "id": "aseprite/aseprite",
+      "sourceHash": "903a3f8eb52dbaf81060f7089007b6ad4aad4b857d6e3332586b72d4130d171e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/aseprite/aseprite#readme"
+    },
+    "nushell/nushell": {
+      "id": "nushell/nushell",
+      "sourceHash": "894aaa8e2cc1c9181600498ef4e5cc451bbf49d44bd2ab82ea9ba049536c47ef",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/nushell/nushell#readme"
+    },
+    "codewhale-hq/codewhale": {
+      "id": "codewhale-hq/codewhale",
+      "sourceHash": "913d1fbbb4679748e4c032bef3206d7943adac8ce7b36829b74c988cfd17e87e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/codewhale-hq/Codewhale#readme"
+    },
+    "patrickjs/awesome-cursorrules": {
+      "id": "patrickjs/awesome-cursorrules",
+      "sourceHash": "9933a5b382079250b8d323e4fb093d315e2da9ff5522fed05a168818394380b8",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/PatrickJS/awesome-cursorrules#readme"
+    },
+    "yeachan-heo/oh-my-claudecode": {
+      "id": "yeachan-heo/oh-my-claudecode",
+      "sourceHash": "1a2f5e1e93c119c06f1abc528426e584038e98ebe5cfaa2bb2ef395e3cecf27d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Yeachan-Heo/oh-my-claudecode#readme"
+    },
+    "datalab-to/marker": {
+      "id": "datalab-to/marker",
+      "sourceHash": "6ee9a80aef919335e48a0e53bd1edf8958a1de9a28664198ad526b206ac06266",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/datalab-to/marker#readme"
+    },
+    "nwjs/nw.js": {
+      "id": "nwjs/nw.js",
+      "sourceHash": "c401745d8ed6fa3dab3d94dd0a321fdd8e97bbecd6b480f6d80a38df9bf6e470",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/nwjs/nw.js#readme"
+    },
+    "teamnewpipe/newpipe": {
+      "id": "teamnewpipe/newpipe",
+      "sourceHash": "b84a7af2f995f55bb9f8d6b8ec8df8cdc6fc3f1911bd8714f8390b5f469f95f3",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/TeamNewPipe/NewPipe#readme"
+    },
+    "schollz/croc": {
+      "id": "schollz/croc",
+      "sourceHash": "9dac99a2cdcc783d9782dc9bb6c0fcdd3dbc319fb23186f28204119ba7f165b6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/schollz/croc#readme"
+    },
+    "vuetifyjs/vuetify": {
+      "id": "vuetifyjs/vuetify",
+      "sourceHash": "b3f3034a1f34624032b626782c82ae075f57d4a99ad2688ba47c3e650d51d087",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/vuetifyjs/vuetify#readme"
+    },
+    "styled-components/styled-components": {
+      "id": "styled-components/styled-components",
+      "sourceHash": "6f19073a34ea198d040255fc7367ff7a387a49b0b8d6a4c3d03c6b0ed65f3d88",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/styled-components/styled-components#readme"
+    },
+    "hkuds/lightrag": {
+      "id": "hkuds/lightrag",
+      "sourceHash": "effeb7d44f565b634693e8719a51d7442c9600520e1e1c157d63fec52effff87",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/HKUDS/LightRAG#readme"
+    },
+    "trpc/trpc": {
+      "id": "trpc/trpc",
+      "sourceHash": "a82182bd91dc9f57dfde3c73e09dc83282c7326ea9e0a640f0d615196e0c7cd5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/trpc/trpc#readme"
+    },
+    "ajeetdsouza/zoxide": {
+      "id": "ajeetdsouza/zoxide",
+      "sourceHash": "2cf011245e9d13ba48b08049f4d48c6afc1d18eb0280d2702af7bb480af6ba83",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ajeetdsouza/zoxide#readme"
+    },
+    "chatwoot/chatwoot": {
+      "id": "chatwoot/chatwoot",
+      "sourceHash": "a8125c3d7548c458f2efa59770f9ab22b6c38aeac0604d7baae0ffb9020a76ba",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/chatwoot/chatwoot#readme"
+    },
+    "ashishpatel26/500-ai-agents-projects": {
+      "id": "ashishpatel26/500-ai-agents-projects",
+      "sourceHash": "c4da27a2dca890a22c1cc74731261f384f4629f546c8f7fff3b467cd0a5230f2",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ashishpatel26/500-AI-Agents-Projects#readme"
+    },
+    "phaserjs/phaser": {
+      "id": "phaserjs/phaser",
+      "sourceHash": "cb682024222153d2a355d83da8b23abe046e06cab8262e9e4adb7dbfe1aa1669",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/phaserjs/phaser#readme"
+    },
+    "bailicangdu/vue2-elm": {
+      "id": "bailicangdu/vue2-elm",
+      "sourceHash": "0d945b876239cfabfecdaa24a0a4c5116af4b7b1a0cede158a82d70e8a6d715d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/bailicangdu/vue2-elm#readme"
+    },
+    "hyprwm/hyprland": {
+      "id": "hyprwm/hyprland",
+      "sourceHash": "2ad3f415c8ea35548c9eab460631edc22f573e2f532001d33123a13be1196a66",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/hyprwm/Hyprland#readme"
+    },
+    "vectifyai/pageindex": {
+      "id": "vectifyai/pageindex",
+      "sourceHash": "baab8f1e09d303cf1d1568066be71c88122d6b4b6363d7a0c61c0ed470e3acc8",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/VectifyAI/PageIndex#readme"
+    },
+    "zai-org/chatglm-6b": {
+      "id": "zai-org/chatglm-6b",
+      "sourceHash": "ff95e6fbf77212fe753d88b1b7a90bd02a816803462ae07d9a6dc707335828f1",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/zai-org/ChatGLM-6B#readme"
+    },
+    "pingcap/tidb": {
+      "id": "pingcap/tidb",
+      "sourceHash": "3d25b6c154b615f0a4f0f87089930d799f0b4bf6225f80b12ce37856daf5835a",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/pingcap/tidb#readme"
+    },
+    "yunaiv/ruoyi-vue-pro": {
+      "id": "yunaiv/ruoyi-vue-pro",
+      "sourceHash": "9c58aa334a448b06b974b167442fbb692e65c5869bc0505aa0735bbc0dbe4cf9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/YunaiV/ruoyi-vue-pro#readme"
+    },
+    "chakra-ui/chakra-ui": {
+      "id": "chakra-ui/chakra-ui",
+      "sourceHash": "ba7c9b56c368ebebdf08e3797dc8e110b9585dce8a8d4c234d96f479df43298e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/chakra-ui/chakra-ui#readme"
+    },
+    "pola-rs/polars": {
+      "id": "pola-rs/polars",
+      "sourceHash": "0c02f1297a54c0c23aaed7fe28ced6ddff9b51b7f6edf2cb4251c7766a9b852d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/pola-rs/polars#readme"
+    },
+    "bradtraversy/50projects50days": {
+      "id": "bradtraversy/50projects50days",
+      "sourceHash": "f4ce4f43fe58122b4fa8c6ce2ec3549cd60336bcb798277f08c1cbdbc0ee8302",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/bradtraversy/50projects50days#readme"
+    },
+    "umami-software/umami": {
+      "id": "umami-software/umami",
+      "sourceHash": "efac15216bafc4da2d06de5e46c68edc2b68a8edd64cfa375d9b13172814dff5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/umami-software/umami#readme"
+    },
+    "jcodesmore/ai-website-cloner-template": {
+      "id": "jcodesmore/ai-website-cloner-template",
+      "sourceHash": "d2e344e247da77135b92b55f2e65e65f1767018b67a46fa33ac9d92680a3c8a7",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/JCodesMore/ai-website-cloner-template#readme"
+    },
+    "sagernet/sing-box": {
+      "id": "sagernet/sing-box",
+      "sourceHash": "d55092b8097f4bea2f04d44353b3306e40bcc561a0e111e1e8c8669cb47eddcd",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/SagerNet/sing-box#readme"
+    },
+    "microsoft/playwright-mcp": {
+      "id": "microsoft/playwright-mcp",
+      "sourceHash": "1845f337232fda464ee96640aee08aa038ce46b05d2e8baa06ff15fd86ffeb11",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/microsoft/playwright-mcp#readme"
+    },
+    "photoprism/photoprism": {
+      "id": "photoprism/photoprism",
+      "sourceHash": "3512c420fe7a8ff9acce03cc01f9038606bcdca9a200224c10a4a3d6c2b3fb73",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/photoprism/photoprism#readme"
+    },
+    "can1357/oh-my-pi": {
+      "id": "can1357/oh-my-pi",
+      "sourceHash": "bdf2ff486507efad06a2a1f982404d677b479bf5aa55712d3d0cc244896432e1",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/can1357/oh-my-pi#readme"
+    },
+    "halo-dev/halo": {
+      "id": "halo-dev/halo",
+      "sourceHash": "4c9e1518972953a557cf672132e0dec58961147e0f7ffb64a00aa9402176a3c7",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/halo-dev/halo#readme"
+    },
+    "drawdb-io/drawdb": {
+      "id": "drawdb-io/drawdb",
+      "sourceHash": "1f4f39efa25ad61dd6bb07ed5040a650c0186aa74ae1f00bca738406f2cf7626",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/drawdb-io/drawdb#readme"
+    },
+    "novuhq/novu": {
+      "id": "novuhq/novu",
+      "sourceHash": "86284211732bb7cfd34fba414559d6ccbf31d4dd63761fb97eae6a6313dbfc9d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/novuhq/novu#readme"
+    },
+    "wg/wrk": {
+      "id": "wg/wrk",
+      "sourceHash": "f9a919bf49a5f41853e134fa6d44508ae42909594e844037d017db0dc91b9816",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/wg/wrk#readme"
+    },
+    "koalaman/shellcheck": {
+      "id": "koalaman/shellcheck",
+      "sourceHash": "d1fb541c1e4edcd88332ec06ca23cadbb0b82a0ca2fbfa74835a03f8235a8493",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/koalaman/shellcheck#readme"
+    },
+    "gofiber/fiber": {
+      "id": "gofiber/fiber",
+      "sourceHash": "97dd93ee923d86fa8fb062be52422362661792c5ecdbf0f2da4679cf032d5ca0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/gofiber/fiber#readme"
+    },
+    "vadimdemedes/ink": {
+      "id": "vadimdemedes/ink",
+      "sourceHash": "0571e001910ccf7fc547a43fa7854d235620235174ca982ff9e7b8ad1cbe0fcc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/vadimdemedes/ink#readme"
+    },
+    "videojs/video.js": {
+      "id": "videojs/video.js",
+      "sourceHash": "ec9b158c33148130d5178a023ba92a416c516a5e00cc00bcfb3578c320d05ab5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/videojs/video.js#readme"
+    },
+    "evanw/esbuild": {
+      "id": "evanw/esbuild",
+      "sourceHash": "0d94610b6cec405c338791a9851e78c97f3dd88796a20acfda1c0857f8df98f8",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/evanw/esbuild#readme"
+    },
+    "tailscale/tailscale": {
+      "id": "tailscale/tailscale",
+      "sourceHash": "afe4cd3778eab67f07da4e7b56ac55356a0e3e96720286c28d90e09b9bfc2323",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/tailscale/tailscale#readme"
+    },
+    "anthropics/prompt-eng-interactive-tutorial": {
+      "id": "anthropics/prompt-eng-interactive-tutorial",
+      "sourceHash": "0d7ea0a93b8e9ec5270e90292195a635e5baf793d87ce6e001a4bb44e50c1b55",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/anthropics/prompt-eng-interactive-tutorial#readme"
+    },
+    "kong/insomnia": {
+      "id": "kong/insomnia",
+      "sourceHash": "34e2c650a403ffb2189580251b09c6511cfa8e396ba99708ace9883575857282",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Kong/insomnia#readme"
+    },
+    "searxng/searxng": {
+      "id": "searxng/searxng",
+      "sourceHash": "72e521d9fed0ff2773e67c17fb9f353a5e9b2ba61a0c1098e71f9bba4bf7a5f3",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/searxng/searxng#readme"
+    },
+    "hehonghui/awesome-english-ebooks": {
+      "id": "hehonghui/awesome-english-ebooks",
+      "sourceHash": "3f12cab1a083ada6211a4005334e4fe21fef1423a085eb5d89e94ce6dd15ada0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/hehonghui/awesome-english-ebooks#readme"
+    },
+    "deepseek-ai/awesome-deepseek-integration": {
+      "id": "deepseek-ai/awesome-deepseek-integration",
+      "sourceHash": "cf582babcc34929ed05561045c23d3302e7493a344ebb362fb850015de4db122",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/deepseek-ai/awesome-deepseek-integration#readme"
+    },
+    "2noise/chattts": {
+      "id": "2noise/chattts",
+      "sourceHash": "7ccb11a8d0b8b6d377ce6bb4efaab333d7097881f54891995c6046b628a942f0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/2noise/ChatTTS#readme"
+    },
+    "aquasecurity/trivy": {
+      "id": "aquasecurity/trivy",
+      "sourceHash": "2f45de020406d60f7b21c7ffa25741646f2f603cecfe54b5708236536f4945c9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/aquasecurity/trivy#readme"
+    },
+    "dioxuslabs/dioxus": {
+      "id": "dioxuslabs/dioxus",
+      "sourceHash": "ddb7b42ab9a4055bebf77b0571e71e520dba1ce1d755f9269482d5c370a63b3d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/DioxusLabs/dioxus#readme"
+    },
+    "go-gorm/gorm": {
+      "id": "go-gorm/gorm",
+      "sourceHash": "31e6e07228346d1b49375fb9e3aaa363ac872c2b50607a820ffcc8cff1d44390",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/go-gorm/gorm#readme"
+    },
+    "zuodaotech/everyone-can-use-english": {
+      "id": "zuodaotech/everyone-can-use-english",
+      "sourceHash": "c1870dc8bc23b5c27211ca51d2245c5cbb4534e464f38c48079d8661cd336327",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ZuodaoTech/everyone-can-use-english#readme"
+    },
+    "maboloshi/github-chinese": {
+      "id": "maboloshi/github-chinese",
+      "sourceHash": "d63bfaf358ca98ebb40cc1de8e0fb063e6c03ba79ec5f241e5fe99381ba6083e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/maboloshi/github-chinese#readme"
+    },
+    "mindsdb/mindshub": {
+      "id": "mindsdb/mindshub",
+      "sourceHash": "ce28a2dd2c42250e16670d87ae8b72d33a3755eefd1fba32f12da9ff5a32a9f6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/mindsdb/mindshub#readme"
+    },
+    "google/styleguide": {
+      "id": "google/styleguide",
+      "sourceHash": "e7b4c7059e1420d5acd934ea68b977f533179a10b0f85b9030b7063a7302740a",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/google/styleguide#readme"
+    },
+    "google/googletest": {
+      "id": "google/googletest",
+      "sourceHash": "528352c74087438bc133c2e85f2f25d35ce13ae326cfee0ccc4d5509d685fa15",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/google/googletest#readme"
+    },
+    "mattermost/mattermost": {
+      "id": "mattermost/mattermost",
+      "sourceHash": "f25a86d061df0d02ea56633f338260428d4309bde399a4a350b9e0f1e29a7221",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/mattermost/mattermost#readme"
+    },
+    "rapid7/metasploit-framework": {
+      "id": "rapid7/metasploit-framework",
+      "sourceHash": "67a82c64be9726ab8801ec3e55391632edbd231a80b6756a53e3735221f5afba",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/rapid7/metasploit-framework#readme"
+    },
+    "alchaincyf/nuwa-skill": {
+      "id": "alchaincyf/nuwa-skill",
+      "sourceHash": "8c10372eeb9eebef035c1806807d497f1b7138497c930fe5f6e01a55eddecaac",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/alchaincyf/nuwa-skill#readme"
+    },
+    "freecodecamp/devdocs": {
+      "id": "freecodecamp/devdocs",
+      "sourceHash": "7f2ceaef7c14a272cc88ac9791a9022b365121ab069535ac1114f85fb2c89253",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/freeCodeCamp/devdocs#readme"
+    },
+    "spacedriveapp/spacedrive": {
+      "id": "spacedriveapp/spacedrive",
+      "sourceHash": "1b799cdc93d0e9ac6a4ec9bf346bb73a067cff9d173c2cd436e5473a4207c873",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/spacedriveapp/spacedrive#readme"
+    },
+    "virgiliojr94/book-to-skill": {
+      "id": "virgiliojr94/book-to-skill",
+      "sourceHash": "0f5052d72ae41792a6278b1c31be10af1793fb3dd5d4a97304167a80040f3999",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/virgiliojr94/book-to-skill#readme"
+    },
+    "the-vibe-company/quivr": {
+      "id": "the-vibe-company/quivr",
+      "sourceHash": "d34c8faa9769cf9d6125e83695fac8b3fe500d8b654855401a20591f7511fccd",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/The-Vibe-Company/quivr#readme"
+    },
+    "google-research/google-research": {
+      "id": "google-research/google-research",
+      "sourceHash": "a72d6dd5f45f798c83128cc38bffb50a22feb18c42d1e3335f7b159ca1759577",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/google-research/google-research#readme"
+    },
+    "hkuds/vibe-trading": {
+      "id": "hkuds/vibe-trading",
+      "sourceHash": "d844e2a8c6f390b81a2d3f9c7d10fd8c16d3184be37b11fcf7767ac0653f0b89",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/HKUDS/Vibe-Trading#readme"
+    },
+    "floodsung/deep-learning-papers-reading-roadmap": {
+      "id": "floodsung/deep-learning-papers-reading-roadmap",
+      "sourceHash": "15f13d7c9ebc759dff888375c7a23d04eb61c355d93ead0433ec50b05f280335",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/floodsung/Deep-Learning-Papers-Reading-Roadmap#readme"
+    },
+    "alexsjones/llmfit": {
+      "id": "alexsjones/llmfit",
+      "sourceHash": "5502b2b21fb11c8c7c8d2d9cb799056b6017ae9d61e9a3ae061c4bdfd0e3b47a",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/AlexsJones/llmfit#readme"
+    },
+    "google/leveldb": {
+      "id": "google/leveldb",
+      "sourceHash": "a81a3cc00913e4fc6b7078bfbe864733511802941f05f2dc9c3b55c439c1149e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/google/leveldb#readme"
+    },
+    "lm-sys/fastchat": {
+      "id": "lm-sys/fastchat",
+      "sourceHash": "09d10357e3602931bfee722062524dcbd35b015a61b40dae3a57a210d65108fc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/lm-sys/FastChat#readme"
+    },
+    "huiyadanli/revokemsgpatcher": {
+      "id": "huiyadanli/revokemsgpatcher",
+      "sourceHash": "158d321f0b93ed7476120e62049189866823ac3492cd1b58a92afa933bf19051",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/huiyadanli/RevokeMsgPatcher#readme"
+    },
+    "rvc-project/retrieval-based-voice-conversion-webui": {
+      "id": "rvc-project/retrieval-based-voice-conversion-webui",
+      "sourceHash": "cdf6745bde02afb706b1d2ce85bc8be1234d90dca97049e201bc0ca0e1629a7e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI#readme"
+    },
+    "google/langextract": {
+      "id": "google/langextract",
+      "sourceHash": "53d03476d1041816bfbf89a1f4ea99c6e1369d1d84eee292d0f93695c76222b0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/google/langextract#readme"
+    },
+    "rssnext/folo": {
+      "id": "rssnext/folo",
+      "sourceHash": "ba76b50bec2e8dc28b3df6a33959b5455bda7555d9dac6ce31d3328c807f7102",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/RSSNext/Folo#readme"
+    },
+    "suno-ai/bark": {
+      "id": "suno-ai/bark",
+      "sourceHash": "5081d60f16632654be60766e7115887f1259a7a435e5d49f1dade8425b587b00",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/suno-ai/bark#readme"
+    },
+    "sgl-project/sglang": {
+      "id": "sgl-project/sglang",
+      "sourceHash": "9ce51f2fe25c617a69cec5bb3afbb643dcce539cc4a159b7feead8203d3e4949",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/sgl-project/sglang#readme"
+    },
+    "stanfordnlp/dspy": {
+      "id": "stanfordnlp/dspy",
+      "sourceHash": "554c5a6079c086fec3b047f8ab18a1fe31d4a6ffb7950380cce4ef20a7f3e885",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/stanfordnlp/dspy#readme"
+    },
+    "xyflow/xyflow": {
+      "id": "xyflow/xyflow",
+      "sourceHash": "c66cde28b0a693c93ec5158dc7657274072ecac2a6d0b2b292aef0d3aa91ceaf",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/xyflow/xyflow#readme"
+    },
+    "triliumnext/trilium": {
+      "id": "triliumnext/trilium",
+      "sourceHash": "c881d4fe003bce1f84c361d8f4721aac6a52f4b4a346e6738d9800e44bdb012f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/TriliumNext/Trilium#readme"
+    },
+    "docker/compose": {
+      "id": "docker/compose",
+      "sourceHash": "a41a6ff2e0f448f811883967e0266adec93c30e7b061b88882cf3f005ad731bc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/docker/compose#readme"
+    },
+    "ueberdosis/tiptap": {
+      "id": "ueberdosis/tiptap",
+      "sourceHash": "f7d1528fc5ff97ce83831e914d5d3e9c86d3201a6b8310d47aa01a69b748a8f5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ueberdosis/tiptap#readme"
+    },
+    "lapce/lapce": {
+      "id": "lapce/lapce",
+      "sourceHash": "98592eba1c9f9149f394e81444a8331a1eec023b8518221289b63d51d24dc083",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/lapce/lapce#readme"
+    },
+    "copilotkit/copilotkit": {
+      "id": "copilotkit/copilotkit",
+      "sourceHash": "4638b3948b2c5a59240332af8bf33230345325391640d5be314372272977c921",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/CopilotKit/CopilotKit#readme"
+    },
+    "sqlmapproject/sqlmap": {
+      "id": "sqlmapproject/sqlmap",
+      "sourceHash": "e63cc393274506a11e9d304becdf2641d0f87cda64fee355997dfd64f2bdd584",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/sqlmapproject/sqlmap#readme"
+    },
+    "kilimchoi/engineering-blogs": {
+      "id": "kilimchoi/engineering-blogs",
+      "sourceHash": "16345b4b128e21aceb1efa929adc89350a855e6d7e071a13f22f8955f7738289",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/kilimchoi/engineering-blogs#readme"
+    },
+    "adguardteam/adguardhome": {
+      "id": "adguardteam/adguardhome",
+      "sourceHash": "e6fe57335dbdcba4b4da82e79460afbbb9f3de19859eee0e2bb65a9b93f47578",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/AdguardTeam/AdGuardHome#readme"
+    },
+    "gto76/python-cheatsheet": {
+      "id": "gto76/python-cheatsheet",
+      "sourceHash": "c15479a327e9ac71a22120b4f6e88db5a16abf2af3d36b372b6d5c03100eff00",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/gto76/python-cheatsheet#readme"
+    },
+    "preactjs/preact": {
+      "id": "preactjs/preact",
+      "sourceHash": "fab6bbcdb6491d649e26fb3aea1425296f5a3bc44a98708b00a42742268c5d20",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/preactjs/preact#readme"
+    },
+    "harness/harness": {
+      "id": "harness/harness",
+      "sourceHash": "c80557240192f759aef503968730b0e2fe6e9eb95d2e5c00ff188a7c85ff30ee",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/harness/harness#readme"
+    },
+    "ant-design/ant-design-pro": {
+      "id": "ant-design/ant-design-pro",
+      "sourceHash": "d740c071207658e3f40263e4b5f9b354c01ea40be36e449ec334544d4adffd43",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ant-design/ant-design-pro#readme"
+    },
+    "portainer/portainer": {
+      "id": "portainer/portainer",
+      "sourceHash": "4c3ab0459a87be23330544fe2b4ce894eca5567c1f40bc18e2b40dc1eab8df40",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/portainer/portainer#readme"
+    },
+    "dokploy/dokploy": {
+      "id": "dokploy/dokploy",
+      "sourceHash": "3c3e4c7d13736d84e68090999e6d0a49b1a396d3bd06c635b99d30fabc6c45fc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Dokploy/dokploy#readme"
+    },
+    "naptha/tesseract.js": {
+      "id": "naptha/tesseract.js",
+      "sourceHash": "b5e6c4e0eb5a8c620cee53310c56fc966ab0e3493efe3ea62a811810296ba934",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/naptha/tesseract.js#readme"
+    },
+    "directus/directus": {
+      "id": "directus/directus",
+      "sourceHash": "948e3ceeddd9847364550a4418b8dd5fb9190f39263dbd12e22f2bd765199808",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/directus/directus#readme"
+    },
+    "pdfmathtranslate/pdfmathtranslate": {
+      "id": "pdfmathtranslate/pdfmathtranslate",
+      "sourceHash": "9c7d62067c594c54f7362c049d821b2024dbb05d0dc4bf3aff1fed38a468433f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/PDFMathTranslate/PDFMathTranslate#readme"
+    },
+    "tencent/weknora": {
+      "id": "tencent/weknora",
+      "sourceHash": "6560c547fb1d488754fddf177d7c210712fb11e023493ce8b4db8c5681297c66",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Tencent/WeKnora#readme"
+    },
+    "h4ckf0r0day/obscura": {
+      "id": "h4ckf0r0day/obscura",
+      "sourceHash": "febdc71e42c13fe40f260e31b2c3607a80256fc0ee5978cb43b0a40384df494a",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/h4ckf0r0day/obscura#readme"
+    },
+    "httpie/cli": {
+      "id": "httpie/cli",
+      "sourceHash": "595ed8bb2fac999ea6e2c91d4864c50a36c3c977a89dfb26993198ac90797e73",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/httpie/cli#readme"
+    },
+    "dogfalo/materialize": {
+      "id": "dogfalo/materialize",
+      "sourceHash": "7b9a5eafcbd9d9d667afbd45372fcb02abd0e649403f557aa568cc837dae3255",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Dogfalo/materialize#readme"
+    },
+    "servo/servo": {
+      "id": "servo/servo",
+      "sourceHash": "32f8fbf8179593bd9060aa31b5b9b0ef9bc748e48c377f4e8803aeeeabe48dfd",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/servo/servo#readme"
+    },
+    "chatchat-space/langchain-chatchat": {
+      "id": "chatchat-space/langchain-chatchat",
+      "sourceHash": "a573f6ffeebe4487290f8588ec9a7d575bb19822753ece8f22499ff804530316",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/chatchat-space/Langchain-Chatchat#readme"
+    },
+    "pbatard/rufus": {
+      "id": "pbatard/rufus",
+      "sourceHash": "37757640730e2e6e9494448c4901c87a31d367e92c505adcdb6698d687d0782d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/pbatard/rufus#readme"
+    },
+    "dotnet/aspnetcore": {
+      "id": "dotnet/aspnetcore",
+      "sourceHash": "590cee1749c38df44a079763501a603d56017cfda72aceadd224ebf68d3dc3ce",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/dotnet/aspnetcore#readme"
+    },
+    "istio/istio": {
+      "id": "istio/istio",
+      "sourceHash": "9803daa5cbe5cbbc85a5d54e75b831d5e261676ed13ed653e83087d880ab4a11",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/istio/istio#readme"
+    },
+    "agentscope-ai/qwenpaw": {
+      "id": "agentscope-ai/qwenpaw",
+      "sourceHash": "6c8e2abe34872768ebf0c49eda59962a2e7b8764bd785a6c2e826c70719132cc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/agentscope-ai/QwenPaw#readme"
+    },
+    "glanceapp/glance": {
+      "id": "glanceapp/glance",
+      "sourceHash": "0f2a067217575d31e022fa384e6e5a41528bbfc20f9a33a8b7ff741048bb868f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/glanceapp/glance#readme"
+    },
+    "musistudio/claude-code-router": {
+      "id": "musistudio/claude-code-router",
+      "sourceHash": "0af854c59dd02efb43e75accb768437ed79f457042b1d1786d74d3b4aca6bcdd",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/musistudio/claude-code-router#readme"
+    },
+    "mpv-player/mpv": {
+      "id": "mpv-player/mpv",
+      "sourceHash": "a909290b37259232733593793620e580061fc71bf7332bcc15ab297e0db0d38b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/mpv-player/mpv#readme"
+    },
+    "itzcrazykns/vane": {
+      "id": "itzcrazykns/vane",
+      "sourceHash": "5727990efead08bc5932907371361b17b699c3176d57ebbd4ee4901543568e89",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ItzCrazyKns/Vane#readme"
+    },
+    "myshell-ai/openvoice": {
+      "id": "myshell-ai/openvoice",
+      "sourceHash": "5eb5858eaa99f7a54d9f76cefce2cf42958585a91eed8786cf4b7c4f7c079759",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/myshell-ai/OpenVoice#readme"
+    },
+    "firecracker-microvm/firecracker": {
+      "id": "firecracker-microvm/firecracker",
+      "sourceHash": "dc6521c29fabf99a544d8c5c4205f34854a5c466e3f7fd43682d9dceb8ce12ef",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/firecracker-microvm/firecracker#readme"
+    },
+    "huihut/interview": {
+      "id": "huihut/interview",
+      "sourceHash": "aff4f1fb6762ce01f5ef1363e2c439cab3d1fff16f79f7cae6f3e370700bb6b3",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/huihut/interview#readme"
+    },
+    "khoj-ai/khoj": {
+      "id": "khoj-ai/khoj",
+      "sourceHash": "931935921a940fb948ef72d4c0beef633786cdaeb134e0b7fcebbf00afae3c60",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/khoj-ai/khoj#readme"
+    },
+    "microsoft/data-science-for-beginners": {
+      "id": "microsoft/data-science-for-beginners",
+      "sourceHash": "13d9bea419dc40a739bbaa567d529c02d1c8eb39f372d0d1bc5c99ceab6eed63",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/microsoft/Data-Science-For-Beginners#readme"
+    },
+    "keycloak/keycloak": {
+      "id": "keycloak/keycloak",
+      "sourceHash": "013fbfd46ff36c535396113de8c29b41e0f81af1e9f7363c0af7374fde061353",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/keycloak/keycloak#readme"
+    },
+    "blakeblackshear/frigate": {
+      "id": "blakeblackshear/frigate",
+      "sourceHash": "a8dce3c271ddd8377fe71f3671b61b6448fb2706912b9744d41b9ed811ea1540",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/blakeblackshear/frigate#readme"
+    },
+    "langfuse/langfuse": {
+      "id": "langfuse/langfuse",
+      "sourceHash": "d53b1d564e502f953b268ef5b3ab8218837772c44eeefbc7eb9fc405b98544df",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/langfuse/langfuse#readme"
+    },
+    "mouredev/hello-python": {
+      "id": "mouredev/hello-python",
+      "sourceHash": "6107c69444ed0e0c28bf8626b9b9a819a8e17ba2c7d62171aae138f05b092358",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/mouredev/Hello-Python#readme"
+    },
+    "philjay/mpandroidchart": {
+      "id": "philjay/mpandroidchart",
+      "sourceHash": "57ed302779a234bef6359bdc8710ea7c100829fac1d1bc45d9153d0921b8479e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/PhilJay/MPAndroidChart#readme"
+    },
+    "vlang/v": {
+      "id": "vlang/v",
+      "sourceHash": "eb5e64ae2205b55758e0f8616c6ebd8ca8e64bbe46125dc5765b5729480865a4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/vlang/v#readme"
+    },
+    "fengdu78/coursera-ml-andrewng-notes": {
+      "id": "fengdu78/coursera-ml-andrewng-notes",
+      "sourceHash": "190a27063d09c05c13112d9b875915b5e59fb19ea372c91cf3f393cf87bd5a20",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/fengdu78/Coursera-ML-AndrewNg-Notes#readme"
+    },
+    "impress/impress.js": {
+      "id": "impress/impress.js",
+      "sourceHash": "4ac06f8fe11b403c21a641075cb8c4dd22dacaf8c3d8e35c862ba97742ed8b57",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/impress/impress.js#readme"
+    },
+    "pkuanonym/rekcarc-tsc-uht": {
+      "id": "pkuanonym/rekcarc-tsc-uht",
+      "sourceHash": "d125c2c73f4e11827e4858933607d3b0eb70454f00e979026d72cf03eb5f6fe0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/PKUanonym/REKCARC-TSC-UHT#readme"
+    },
+    "exacity/deeplearningbook-chinese": {
+      "id": "exacity/deeplearningbook-chinese",
+      "sourceHash": "2ea5f1d07145d0e02860f7b75b9bceb04c298a9e227043fcf55ae7ce04b1cebd",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/exacity/deeplearningbook-chinese#readme"
+    },
+    "alebcay/awesome-shell": {
+      "id": "alebcay/awesome-shell",
+      "sourceHash": "e33b9701b44a2a914512d15e9e31236e603d1e2fb3223b6bfb1de364af8e5290",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/alebcay/awesome-shell#readme"
+    },
+    "ccch1mneyyy/dsh-go": {
+      "id": "ccch1mneyyy/dsh-go",
+      "sourceHash": "ec38502c568877cae157957b429625b498fbcad5a62339df110ff55a5b30d091",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ccch1mneyyy/dsh-Go#readme"
+    },
+    "google-ai-edge/mediapipe": {
+      "id": "google-ai-edge/mediapipe",
+      "sourceHash": "fdd16ffb7866dc79106a495adbf18860f426d8099faa4854078783c7c4786376",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/google-ai-edge/mediapipe#readme"
+    },
+    "ashishpatel26/500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code": {
+      "id": "ashishpatel26/500-ai-machine-learning-deep-learning-computer-vision-nlp-projects-with-code",
+      "sourceHash": "aeb3fbee57ebe4dbcd89a69238df660d35423e6f1ef7d1de9a41928a3985bc81",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ashishpatel26/500-AI-Machine-learning-Deep-learning-Computer-vision-NLP-Projects-with-code#readme"
+    },
+    "block/buzz": {
+      "id": "block/buzz",
+      "sourceHash": "dc82bf91efcedff7766c2035cf5e41f7855f2e4dc0b119d755222f5674de64de",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/block/buzz#readme"
+    },
+    "webadderallorg/recordly": {
+      "id": "webadderallorg/recordly",
+      "sourceHash": "273b1b1bb244c36334342946b53879a7de2760fcf430e2950fdc48945c4da742",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/webadderallorg/Recordly#readme"
+    },
+    "xinntao/real-esrgan": {
+      "id": "xinntao/real-esrgan",
+      "sourceHash": "b4d8d86fdbc6e2b7ae9ae4fc5239a4d57af34af8137d0caceebd0db658500946",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/xinntao/Real-ESRGAN#readme"
+    },
+    "textualize/textual": {
+      "id": "textualize/textual",
+      "sourceHash": "0744ca311fbf18fd99fd07b6711aed1a8c0e63e052b2c8bce51a747d2999d246",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Textualize/textual#readme"
+    },
+    "icewhaletech/casaos": {
+      "id": "icewhaletech/casaos",
+      "sourceHash": "7b8cb17c586e7b344eebc69c83b2461acf68d5d7b6c7481c0cbc95743f04de47",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/IceWhaleTech/CasaOS#readme"
+    },
+    "freecodecampchina/freecodecamp.cn": {
+      "id": "freecodecampchina/freecodecamp.cn",
+      "sourceHash": "afbb4472ef80152c7cfa76a1d488cf8f310903fc596698a31661b8f4e8fd1258",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/FreeCodeCampChina/freecodecamp.cn#readme"
+    },
+    "voltagent/awesome-agent-skills": {
+      "id": "voltagent/awesome-agent-skills",
+      "sourceHash": "8ead6911c2a478f022f891e98282907c372150551ef4f7f5a9397430f75d4c97",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/VoltAgent/awesome-agent-skills#readme"
+    },
+    "nervjs/taro": {
+      "id": "nervjs/taro",
+      "sourceHash": "3c913799d993683e8de09ec6ab235bddc5e8c3a620bceda7e84a484943f312de",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/NervJS/taro#readme"
+    },
+    "tencentarc/gfpgan": {
+      "id": "tencentarc/gfpgan",
+      "sourceHash": "ee3ed65a0ee49145947699d759c3ac0c315ecdb53dc60529a3769e3a4666ce69",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/TencentARC/GFPGAN#readme"
+    },
+    "nextcloud/server": {
+      "id": "nextcloud/server",
+      "sourceHash": "7828459d2e0162a39f76d1f5beb73084e0ac5c590daea6ad1ae0a1c24df395c9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/nextcloud/server#readme"
+    },
+    "denysdovhan/wtfjs": {
+      "id": "denysdovhan/wtfjs",
+      "sourceHash": "d8a00ac8f8cd62802f58285a7146db9e99cdbfa84b18162f8af0efc1d2c9558f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/denysdovhan/wtfjs#readme"
+    },
+    "restic/restic": {
+      "id": "restic/restic",
+      "sourceHash": "cb217711e3c2bbc5ae3393477a31fda54f615b9c5b07725064d146a914da68cc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/restic/restic#readme"
+    },
+    "alibaba/arthas": {
+      "id": "alibaba/arthas",
+      "sourceHash": "4d9d2c34c34896882441ec93afcba46fa9dde7b5f0aedfdeb25d8746bd465a21",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/alibaba/arthas#readme"
+    },
+    "medusajs/medusa": {
+      "id": "medusajs/medusa",
+      "sourceHash": "114625cb73cd9a00a698b4ee724c5ae5f45070353db35ddc6a276cc19d5c13d8",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/medusajs/medusa#readme"
+    },
+    "anil-matcha/open-generative-ai": {
+      "id": "anil-matcha/open-generative-ai",
+      "sourceHash": "7972301d2ff795b71dbba14ce54a01ca4dc840d97dc800a4dedebc9088222d4f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Anil-matcha/Open-Generative-AI#readme"
+    },
+    "anthropics/knowledge-work-plugins": {
+      "id": "anthropics/knowledge-work-plugins",
+      "sourceHash": "8bcbf1baf7f825db40eacbb8eaeac4cd2427bc4d41ce041e268edba86bdca396",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/anthropics/knowledge-work-plugins#readme"
+    },
+    "1panel-dev/1panel": {
+      "id": "1panel-dev/1panel",
+      "sourceHash": "83fe89b8161c53ef840d02c4ae2a7cb333baf68845e7375b04f68d7d348086aa",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/1Panel-dev/1Panel#readme"
+    },
+    "songquanpeng/one-api": {
+      "id": "songquanpeng/one-api",
+      "sourceHash": "fd120f77a255b8e19c20fba6193ca12acb2eeeb88aaa846a0f5841725056da65",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/songquanpeng/one-api#readme"
+    },
+    "fastify/fastify": {
+      "id": "fastify/fastify",
+      "sourceHash": "21b9d6ad518d9f0cacdd2014856628e2bb99c9dadf0d1de554e37f53e5d045a6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/fastify/fastify#readme"
+    },
+    "vorssaint/vorssaint-utils": {
+      "id": "vorssaint/vorssaint-utils",
+      "sourceHash": "d11b529a242eb2ed327ca0e35c10284c8fc9009fdfa541d642f109f41ac26f73",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/vorssaint/vorssaint-utils#readme"
+    },
+    "jaywcjlove/linux-command": {
+      "id": "jaywcjlove/linux-command",
+      "sourceHash": "9b12b61ca6064607b0a75633117731e478042bb6a595481fdaecabfd9448a858",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/jaywcjlove/linux-command#readme"
+    },
+    "dayuanjiang/next-ai-draw-io": {
+      "id": "dayuanjiang/next-ai-draw-io",
+      "sourceHash": "1b165161cda6f0275bb2c041790ed7813696d6b351c42d7088fa1a77ca0991e8",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/DayuanJiang/next-ai-draw-io#readme"
+    },
+    "gorvgoyl/clone-wars": {
+      "id": "gorvgoyl/clone-wars",
+      "sourceHash": "6f66b2e74c6d02d2c2d09bade5fcb2bd7753497917f83e516f63b6f23c965cac",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/GorvGoyl/Clone-Wars#readme"
+    },
+    "laion-ai/open-assistant": {
+      "id": "laion-ai/open-assistant",
+      "sourceHash": "76678da1a69f3751510f6503455fb2964b59c1fbdd531a63ee4fe9e2681bd077",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/LAION-AI/Open-Assistant#readme"
+    },
+    "markedjs/marked": {
+      "id": "markedjs/marked",
+      "sourceHash": "44294a1c8964c29b878bd1ed06f1cf7eb02592beebac3b5aa334aeb5f49e75e9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/markedjs/marked#readme"
+    },
+    "veggiemonk/awesome-docker": {
+      "id": "veggiemonk/awesome-docker",
+      "sourceHash": "754205f78149630ad90dfb5b4e00a0064c0dc0343d94c139e2dc2698e59ee7d4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/veggiemonk/awesome-docker#readme"
+    },
+    "huggingface/pytorch-image-models": {
+      "id": "huggingface/pytorch-image-models",
+      "sourceHash": "bf4f682d783eefd093bed2bdbea3745753b43ceffdc0d51ddf1205ba62976a3e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/huggingface/pytorch-image-models#readme"
+    },
+    "eugenp/tutorials": {
+      "id": "eugenp/tutorials",
+      "sourceHash": "f537a12c062d3ee63d2553ea077d218a266d156eec064d947dd4c03d5475aba5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/eugenp/tutorials#readme"
+    },
+    "anywhere-labs/dsh-desktop": {
+      "id": "anywhere-labs/dsh-desktop",
+      "sourceHash": "ffd84f905d29aa275625a8061bc747f5699bf837abe0b5195387411635350d57",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/anywhere-labs/dsh-desktop#readme"
+    },
+    "wailsapp/wails": {
+      "id": "wailsapp/wails",
+      "sourceHash": "3b49a6226298f12037c44f4d498d67340523f4318379b97df6519ce1bc332734",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/wailsapp/wails#readme"
+    },
+    "permissionlesstech/bitchat": {
+      "id": "permissionlesstech/bitchat",
+      "sourceHash": "48781f36ac41c53666bb6f2b527bd6c144b8dd91098c81f76fc94631ec98c1b0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/permissionlesstech/bitchat#readme"
+    },
+    "0voice/interview_internal_reference": {
+      "id": "0voice/interview_internal_reference",
+      "sourceHash": "54cf9d5dad6fac9f2c3575ba83ec49d95ffc37f4e388ce7d451695180ca90a19",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/0voice/interview_internal_reference#readme"
+    },
+    "flowseal/zapret-discord-youtube": {
+      "id": "flowseal/zapret-discord-youtube",
+      "sourceHash": "07e84773d57e838c1546ef7a136bb47f85dffa2d919bc65b19763275f4831df9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Flowseal/zapret-discord-youtube#readme"
+    },
+    "pnpm/pnpm": {
+      "id": "pnpm/pnpm",
+      "sourceHash": "c9de2f1e5629e2deb07f607488a6e4473053ec5b721448fd1c8f418424c30b4e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/pnpm/pnpm#readme"
+    },
+    "agentscope-ai/agentscope": {
+      "id": "agentscope-ai/agentscope",
+      "sourceHash": "bf0dcbeb2c31eac05bab89343921e93d63d14b32a17469e26a54208cbd1fa290",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/agentscope-ai/agentscope#readme"
+    },
+    "ahujasid/mcp-for-blender": {
+      "id": "ahujasid/mcp-for-blender",
+      "sourceHash": "f6bdd893e67706ec2d41871c4d5cb3a6d30a50b2c4b56c339b3032e48990695d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ahujasid/mcp-for-blender#readme"
+    },
+    "utmapp/utm": {
+      "id": "utmapp/utm",
+      "sourceHash": "88ca5b5744f0dbac3d52693e46ef71715fb479dc757acb253d4a3f42a1585954",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/utmapp/UTM#readme"
+    },
+    "satwikkansal/wtfpython": {
+      "id": "satwikkansal/wtfpython",
+      "sourceHash": "d4d0c2aa631a9a6e9588e5a684e6e954cf6613a9dbcac319268ad1b2a3aff02b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/satwikkansal/wtfpython#readme"
+    },
+    "mukul975/anthropic-cybersecurity-skills": {
+      "id": "mukul975/anthropic-cybersecurity-skills",
+      "sourceHash": "db0aabed13a0ff113670fa9284ef9776d5a2a8d116b51723afdc27342ecf542e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/mukul975/Anthropic-Cybersecurity-Skills#readme"
+    },
+    "solidjs/solid": {
+      "id": "solidjs/solid",
+      "sourceHash": "b6a57e8d630432791da1cb2b30abddd280324cad1f88c966d9f0e9d1e03a9251",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/solidjs/solid#readme"
+    },
+    "casey/just": {
+      "id": "casey/just",
+      "sourceHash": "47396aa633633886142b28b2323ce30761b8d0bcb6b9bf118a72c1db26c9a1b7",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/casey/just#readme"
+    },
+    "aobingjava/javafamily": {
+      "id": "aobingjava/javafamily",
+      "sourceHash": "4dba1081d5f0898e502bc5c04b5f53f90b64efe434381da790f3c529a42facd8",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/AobingJava/JavaFamily#readme"
+    },
+    "rustfs/rustfs": {
+      "id": "rustfs/rustfs",
+      "sourceHash": "87781ec4cc25ef0359225a96d54425480efbe8fed95f8137f1dc3d14878b2a24",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/rustfs/rustfs#readme"
+    },
+    "yuliskov/smarttube": {
+      "id": "yuliskov/smarttube",
+      "sourceHash": "746914e0a1660a89683a09f38995f7dac0a0dfdde6ec6beb3d985bc20a2b2944",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/yuliskov/SmartTube#readme"
+    },
+    "shadowsocks/shadowsocks-android": {
+      "id": "shadowsocks/shadowsocks-android",
+      "sourceHash": "3ec5d012ef7891fff60345fa5bdb4afdd753ba6c37a3e14f0c82b42d5c67ffb6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/shadowsocks/shadowsocks-android#readme"
+    },
+    "babysor/mockingbird": {
+      "id": "babysor/mockingbird",
+      "sourceHash": "f77e86328d4f62fa5f4acd61940f0b3f5d233d1633bad41663ba758a33ba41f3",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/babysor/MockingBird#readme"
+    },
+    "microsoft/graphrag": {
+      "id": "microsoft/graphrag",
+      "sourceHash": "bec9d5df92d1a2d6f6ae40ab23b74d6504a2491c34eea4c26ab88dcbd94d509e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/microsoft/graphrag#readme"
+    },
+    "doocs/leetcode": {
+      "id": "doocs/leetcode",
+      "sourceHash": "a893b4d7e3afc1dc84dc66313d5096728a93559c879f3d23098e794086e26dbf",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/doocs/leetcode#readme"
+    },
+    "jdx/mise": {
+      "id": "jdx/mise",
+      "sourceHash": "2df2e9f0b8e560e0e734e69c2d6741672929df22b6693ff036f82b350031c330",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/jdx/mise#readme"
+    },
+    "jax-ml/jax": {
+      "id": "jax-ml/jax",
+      "sourceHash": "6fd1f42a6346df2510e5496c6e09aba2cdee1a3c4eb055d8514d04824a03b6e4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/jax-ml/jax#readme"
+    },
+    "typeorm/typeorm": {
+      "id": "typeorm/typeorm",
+      "sourceHash": "a912b1f844177ebd28a5669b02cc71e4de3c8001a8445b13eae533a4f1303195",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/typeorm/typeorm#readme"
+    },
+    "gchq/cyberchef": {
+      "id": "gchq/cyberchef",
+      "sourceHash": "7d4003e43a902ccd2d1aa69e907186692968c6de3c3e8878817b9e54543b2f13",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/gchq/CyberChef#readme"
+    },
+    "date-fns/date-fns": {
+      "id": "date-fns/date-fns",
+      "sourceHash": "4768c013bc32ea5eaad9d9a1ab5ac27a742d5438843f642dae69976536472503",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/date-fns/date-fns#readme"
+    },
+    "continuedev/continue": {
+      "id": "continuedev/continue",
+      "sourceHash": "00cd1e74a27c5536718703ec99ea3de91e4397e94ce2d3166afc4c00031ad853",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/continuedev/continue#readme"
+    },
+    "jqlang/jq": {
+      "id": "jqlang/jq",
+      "sourceHash": "e2651f4567b645601fd8f97e2ece4c0ba9d4b6c0f156a2a7d0c6e0e03696a321",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/jqlang/jq#readme"
+    },
+    "hashicorp/vault": {
+      "id": "hashicorp/vault",
+      "sourceHash": "d173d5834047615aebb05ae566a70a71e9765035fe58c0a8109c0716214a68b0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/hashicorp/vault#readme"
+    },
+    "drizzle-team/drizzle-orm": {
+      "id": "drizzle-team/drizzle-orm",
+      "sourceHash": "d3cd0fef5c60a7fa05be95a93fac800224632048aa806b2674290f0c50be74b5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/drizzle-team/drizzle-orm#readme"
+    },
+    "hankcs/hanlp": {
+      "id": "hankcs/hanlp",
+      "sourceHash": "50d5df1ddee28018197ce751ddd9efe87ad529d055090e1e4fb75127252280c9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/hankcs/HanLP#readme"
+    },
+    "leey21/awesome-ai-research-writing": {
+      "id": "leey21/awesome-ai-research-writing",
+      "sourceHash": "e5f91a381ea7c5d73569c4f42848303779d3712587eaa26ca1b075567d410b8e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Leey21/awesome-ai-research-writing#readme"
+    },
+    "zellij-org/zellij": {
+      "id": "zellij-org/zellij",
+      "sourceHash": "e24b991ca55e4599c375fc6c5b08363b23bd11b867625254d5e513fc3cd4eb61",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/zellij-org/zellij#readme"
+    },
+    "formulahendry/955.wlb": {
+      "id": "formulahendry/955.wlb",
+      "sourceHash": "370b6892120c3039bee16a3e0178fb64c72c5905d08d2028f0e1dbd72339583d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/formulahendry/955.WLB#readme"
+    },
+    "open-guides/og-aws": {
+      "id": "open-guides/og-aws",
+      "sourceHash": "1023ebe729635aaeb759818691e886ed07f32bc8607ec604737a41985aa30569",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/open-guides/og-aws#readme"
+    },
+    "freestylefly/awesome-gpt-image-2": {
+      "id": "freestylefly/awesome-gpt-image-2",
+      "sourceHash": "d9ec7366f57e5a3d20dd9b5c4df46f89be4f2d1212a146f4ab84151d66491d61",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/freestylefly/awesome-gpt-image-2#readme"
+    },
+    "seaweedfs/seaweedfs": {
+      "id": "seaweedfs/seaweedfs",
+      "sourceHash": "f3b6806d5711799ea11022d8e8274de9a20e45cbcd08eec73c44a0b9bc290fa9",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/seaweedfs/seaweedfs#readme"
+    },
+    "inkonchain/docs": {
+      "id": "inkonchain/docs",
+      "sourceHash": "ade6c63ef712eb749d1f4c281e5607423070dfe8850b32b960a2df2412809c0c",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/inkonchain/docs#readme"
+    },
+    "sillytavern/sillytavern": {
+      "id": "sillytavern/sillytavern",
+      "sourceHash": "3429807f7e2ddd33bf25a253c229e211e2e33df745b235d9b20bb63043f35cef",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/SillyTavern/SillyTavern#readme"
+    },
+    "geekan/howtolivelonger": {
+      "id": "geekan/howtolivelonger",
+      "sourceHash": "ce9f22aeb8fce040a1623202b7ee5b829eaf3ecee4c70a7d6038f2f213e29de4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/geekan/HowToLiveLonger#readme"
+    },
+    "metacubex/mihomo": {
+      "id": "metacubex/mihomo",
+      "sourceHash": "c23f8a97147d51299bc9ac8bf24a4280e62092794227b8305e42ca5dc27263da",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/MetaCubeX/mihomo#readme"
+    },
+    "inkonchain/node": {
+      "id": "inkonchain/node",
+      "sourceHash": "20efbdfae61a87f5ca120e46b50b5e156194cc56f76c16f92f85ac5e29cbeebf",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/inkonchain/node#readme"
+    },
+    "liquidslr/leetcode-company-wise-problems": {
+      "id": "liquidslr/leetcode-company-wise-problems",
+      "sourceHash": "430c18c1cfe1d1638f4da382754e1fbaa7cfee910fff381657df0f4b1fa73e16",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/liquidslr/leetcode-company-wise-problems#readme"
+    },
+    "sheetjs/sheetjs": {
+      "id": "sheetjs/sheetjs",
+      "sourceHash": "288bf0bcc76dedb9f64280f6cd878f013798a29f6ddcee12f1ea4865382f4d77",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/SheetJS/sheetjs#readme"
+    },
+    "zsh-users/zsh-autosuggestions": {
+      "id": "zsh-users/zsh-autosuggestions",
+      "sourceHash": "9781edc77d5c380b2984caf5a6d649c3ff983d45cf4a80c0b0e1ceff5a081d74",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/zsh-users/zsh-autosuggestions#readme"
+    },
+    "dgtlmoon/changedetection.io": {
+      "id": "dgtlmoon/changedetection.io",
+      "sourceHash": "7657daabe476f206b35092a9459862a4a66223934d08fcb7e59214ac6984636d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/dgtlmoon/changedetection.io#readme"
+    },
+    "nandhakishorm/laya": {
+      "id": "nandhakishorm/laya",
+      "sourceHash": "3184b00a9a7b688231c3c462d43091dfc886e9c0467e006775526c0eba8da5e7",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/NandhaKishorM/laya#readme"
+    },
+    "ryanhanwu/how-to-ask-questions-the-smart-way": {
+      "id": "ryanhanwu/how-to-ask-questions-the-smart-way",
+      "sourceHash": "8e6a518f9e31ebf09561e14f2d5caaaea585b04792b0011a200c36ca7acc02da",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ryanhanwu/How-To-Ask-Questions-The-Smart-Way#readme"
+    },
+    "carbon-app/carbon": {
+      "id": "carbon-app/carbon",
+      "sourceHash": "c81c2615c325039d9eeaf9129e05ed92be7c85fc16cb3f3867e0d040f7deac4f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/carbon-app/carbon#readme"
+    },
+    "geekxh/hello-algorithm": {
+      "id": "geekxh/hello-algorithm",
+      "sourceHash": "a7e6b2291e19679ad2ac5fb948a2762887f60f771688c36ea0bbd7d1ce4c7c77",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/geekxh/hello-algorithm#readme"
+    },
+    "refinedev/refine": {
+      "id": "refinedev/refine",
+      "sourceHash": "62418188878743bb662572cb86e3ab6ff9282d01e943ec5020f8a676526e177e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/refinedev/refine#readme"
+    },
+    "alan2207/bulletproof-react": {
+      "id": "alan2207/bulletproof-react",
+      "sourceHash": "1b7ec284e36faf862620c10fd57f5cc9f25d1074a1f75f6d57e2746df2296f1e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/alan2207/bulletproof-react#readme"
+    },
+    "motiondivision/motion": {
+      "id": "motiondivision/motion",
+      "sourceHash": "764271a79f28bd64806e2a13c13ea0173c97ed0bbd663c4ed56efb49848c8988",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/motiondivision/motion#readme"
+    },
+    "freecad/freecad": {
+      "id": "freecad/freecad",
+      "sourceHash": "fd2e242ded242d7e1d0f1df1053809ede88559ce3f0c51501a11c3985bdd4149",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/FreeCAD/FreeCAD#readme"
+    },
+    "lerna/lerna": {
+      "id": "lerna/lerna",
+      "sourceHash": "60fdcbb1026d14e75dbcc18a25f0f2bf0f32729716b84a1ed546a63c58c2a253",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/lerna/lerna#readme"
+    },
+    "kovidgoyal/kitty": {
+      "id": "kovidgoyal/kitty",
+      "sourceHash": "21590f59f94810dca4523382a3e53a0d72ed509fbb0a06c2fb9fe648aa2fd746",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/kovidgoyal/kitty#readme"
+    },
+    "google-research/timesfm": {
+      "id": "google-research/timesfm",
+      "sourceHash": "41cb4f92bca9451385f6d3ab21629efd2f60c6052e1d4365e1a21a1cd8cc24d6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/google-research/timesfm#readme"
+    },
+    "binwiederhier/ntfy": {
+      "id": "binwiederhier/ntfy",
+      "sourceHash": "0d415b96447492f4f2440e94a9126689fe7078268b6fb28cfc51989fcd5073d7",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/binwiederhier/ntfy#readme"
+    },
+    "raysan5/raylib": {
+      "id": "raysan5/raylib",
+      "sourceHash": "50147ea45d926396a3b4a27b617aa3ea64c7101ccebaa8d9c311818773dadc10",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/raysan5/raylib#readme"
+    },
+    "qdrant/qdrant": {
+      "id": "qdrant/qdrant",
+      "sourceHash": "179578a82d830f0325b476539deea876f847969dd28b2ef8e091d0a457f46427",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/qdrant/qdrant#readme"
+    },
+    "awesome-foss/awesome-sysadmin": {
+      "id": "awesome-foss/awesome-sysadmin",
+      "sourceHash": "4eb4d05ca6acb0ba234571be45fc8d4630ff06bffceaa322c40995931e37a812",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/awesome-foss/awesome-sysadmin#readme"
+    },
+    "huggingface/agents-course": {
+      "id": "huggingface/agents-course",
+      "sourceHash": "46bc8858ec03e4c164433b76dfb5ea27791c37619e9def7786e75526c5619640",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/huggingface/agents-course#readme"
+    },
+    "xingangpan/draggan": {
+      "id": "xingangpan/draggan",
+      "sourceHash": "a11f7fd9cbe57db59e2d01aacce5546c2c2db5c33556ed16cd0b55f3bb7071b0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/XingangPan/DragGAN#readme"
+    },
+    "kuchin/awesome-cto": {
+      "id": "kuchin/awesome-cto",
+      "sourceHash": "56c8f302e9ef47b591fa24f43fd365fc3a0a15a7c0c6a68d2e7846300436e307",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/kuchin/awesome-cto#readme"
+    },
+    "airbnb/lottie-android": {
+      "id": "airbnb/lottie-android",
+      "sourceHash": "c433d103780019cfef4f6dc4cc213b8ead27d1eb3cf2330099e692d5ac775884",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/airbnb/lottie-android#readme"
+    },
+    "junegunn/vim-plug": {
+      "id": "junegunn/vim-plug",
+      "sourceHash": "0e8b21959209aacc4f5c9f0b7eafe936655fbf6aa776aed1eafc0257e5324c94",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/junegunn/vim-plug#readme"
+    },
+    "qarmin/czkawka": {
+      "id": "qarmin/czkawka",
+      "sourceHash": "5d6b77984290f0faf4e495863e5febd35d3f16c2ca8acbded20848bcd388cff4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/qarmin/czkawka#readme"
+    },
+    "lissy93/web-check": {
+      "id": "lissy93/web-check",
+      "sourceHash": "dbc2352528fb16e8792c89355de397f24aa9b9a8e0bb2364d21da0a999b95336",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/lissy93/web-check#readme"
+    },
+    "jondot/awesome-react-native": {
+      "id": "jondot/awesome-react-native",
+      "sourceHash": "92e260ded23ae2079af4578212a8d2f2312dca59cdf725b727d2c0a0aa69b6b5",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/jondot/awesome-react-native#readme"
+    },
+    "openai/codex-plugin-cc": {
+      "id": "openai/codex-plugin-cc",
+      "sourceHash": "396410eb732b8775f0feab0a9dcfa1ad5a16c46d352dd69182ed6e1fbc8eb8bf",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/openai/codex-plugin-cc#readme"
+    },
+    "vxcontrol/pentagi": {
+      "id": "vxcontrol/pentagi",
+      "sourceHash": "f1144d4679179cc7608e11d401309e72f1bc2aab43d7f844d8efefe553c17ab1",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/vxcontrol/pentagi#readme"
+    },
+    "koajs/koa": {
+      "id": "koajs/koa",
+      "sourceHash": "0229fcb4d596ffc3f922c75cfcba0964942b779fb3f97452ddff22daaf3f8a2f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/koajs/koa#readme"
+    },
+    "aristocratos/btop": {
+      "id": "aristocratos/btop",
+      "sourceHash": "5d2ee76ecb527ed1532b463ab77dbe227590279df5ce59046b59c293a135da96",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/aristocratos/btop#readme"
+    },
+    "geekcomputers/python": {
+      "id": "geekcomputers/python",
+      "sourceHash": "b07b5266462c74f5368b6fa4fab97ccf71c7a51a9ccdefda25e921ca9ae48b9b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/geekcomputers/Python#readme"
+    },
+    "rikkaapps/shizuku": {
+      "id": "rikkaapps/shizuku",
+      "sourceHash": "db183cc0cbc8a6e4101812dd1c31808c8b9b34c13951ddd16134dea8f5b7f33e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/RikkaApps/Shizuku#readme"
+    },
+    "ocrmypdf/ocrmypdf": {
+      "id": "ocrmypdf/ocrmypdf",
+      "sourceHash": "fdf5737f5b6bca558a4773524bca738765eca97c7163888525566dc6d03ab1ad",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/ocrmypdf/OCRmyPDF#readme"
+    },
+    "vercel-labs/agent-skills": {
+      "id": "vercel-labs/agent-skills",
+      "sourceHash": "0c81cfe25c0d18d8d0fe85e5222b70f53345518a664bb4d40a1caffeeb7890c7",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/vercel-labs/agent-skills#readme"
+    },
+    "cloakhq/cloakbrowser": {
+      "id": "cloakhq/cloakbrowser",
+      "sourceHash": "6b70ba284f98fa2a4c4cceabd90eae443349cf35733901505ad1d2e56fbb223d",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/CloakHQ/CloakBrowser#readme"
+    },
+    "typicode/husky": {
+      "id": "typicode/husky",
+      "sourceHash": "1cd0ad304c70727236ee325459aefdf55deb4cb0483a0d14cac7792f64d1d4f2",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/typicode/husky#readme"
+    },
+    "laravel/framework": {
+      "id": "laravel/framework",
+      "sourceHash": "f9b3708788c1614f6d304dc2e8bc4854bac413318df077587416a01a30b63646",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/laravel/framework#readme"
+    },
+    "alvarotrigo/fullpage.js": {
+      "id": "alvarotrigo/fullpage.js",
+      "sourceHash": "14e358a8b4138bcd8526dfd3bdb4207a75ef4b6a11fed043d67c6c0652d5380b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/alvarotrigo/fullPage.js#readme"
+    },
+    "fxsjy/jieba": {
+      "id": "fxsjy/jieba",
+      "sourceHash": "bfd42810cff98a02b69da4e0de8158432f30b9a7b4c6c8462556026e6e5dae33",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/fxsjy/jieba#readme"
+    },
+    "sahat/hackathon-starter": {
+      "id": "sahat/hackathon-starter",
+      "sourceHash": "423f921c1628aa1cec6dd60be5687e38457d4f6b79a6cfc2c2716637fa38cdd6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/sahat/hackathon-starter#readme"
+    },
+    "datawhalechina/happy-llm": {
+      "id": "datawhalechina/happy-llm",
+      "sourceHash": "0fdac9c8c8bcc497518fcab9869a19c7739a67d50c2d0d54100a4df07cdf1247",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/datawhalechina/happy-llm#readme"
+    },
+    "derailed/k9s": {
+      "id": "derailed/k9s",
+      "sourceHash": "738c60c493fe2daacbe629ee09e589b6dc12c437c0dfa25e582589492cfda375",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/derailed/k9s#readme"
+    },
+    "nothings/stb": {
+      "id": "nothings/stb",
+      "sourceHash": "961e78f7dc78b07b9538bae3a895bb27314c8b075382f5386f796e82758e1b62",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/nothings/stb#readme"
+    },
+    "elementalsouls/claude-bughunter": {
+      "id": "elementalsouls/claude-bughunter",
+      "sourceHash": "21133fcd0e152507483497501286dc19f4860a27385dd7dca44341aab8f44b5f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/elementalsouls/Claude-BugHunter#readme"
+    },
+    "netty/netty": {
+      "id": "netty/netty",
+      "sourceHash": "d61fd2be830e636abcc89f70d0b9097599e02c577130a90828b33987f82dd293",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/netty/netty#readme"
+    },
+    "sorrycc/awesome-javascript": {
+      "id": "sorrycc/awesome-javascript",
+      "sourceHash": "a1254d6f199d5e58ea924e7335a09eb3edd6310a1a4c82c309824a2b19172cca",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/sorrycc/awesome-javascript#readme"
+    },
+    "facebookresearch/detectron2": {
+      "id": "facebookresearch/detectron2",
+      "sourceHash": "88ea725b819dcd4499a3560ef28ed14b5f757a00ec68a46bedb225ee0e6b99ba",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/facebookresearch/detectron2#readme"
+    },
+    "huggingface/diffusers": {
+      "id": "huggingface/diffusers",
+      "sourceHash": "63323ac56c2143d6453748d62b2b2ffc483c714dac145a55b2eabda547f0097a",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/huggingface/diffusers#readme"
+    },
+    "bumptech/glide": {
+      "id": "bumptech/glide",
+      "sourceHash": "fbbd313758038a57a946905034903d5a04d7ee6889b66eee2ac1dafc337c3aef",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/bumptech/glide#readme"
+    },
+    "backstage/backstage": {
+      "id": "backstage/backstage",
+      "sourceHash": "659cd744b380cdbb9e5d12e7adcd953f2f0c633a86322cf4316cc9d008fb5e7f",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/backstage/backstage#readme"
+    },
+    "unknwon/the-way-to-go_zh_cn": {
+      "id": "unknwon/the-way-to-go_zh_cn",
+      "sourceHash": "e14b326de4f0412cea1e7a12ee8eee0568cfd5c2a10aa892b6350c3e9ac62ee4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/unknwon/the-way-to-go_ZH_CN#readme"
+    },
+    "github/github-mcp-server": {
+      "id": "github/github-mcp-server",
+      "sourceHash": "65de9392c3a11da01fe7fbf4f147f793962dce75acc51417b4bde13c593d4f95",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/github/github-mcp-server#readme"
+    },
+    "nginxproxymanager/nginx-proxy-manager": {
+      "id": "nginxproxymanager/nginx-proxy-manager",
+      "sourceHash": "8fc85953b56c47d32d4d482950ea4fa43ab0519e1d5bc842ebfd1091a7712cc3",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/NginxProxyManager/nginx-proxy-manager#readme"
+    },
+    "thealgorithms/c-plus-plus": {
+      "id": "thealgorithms/c-plus-plus",
+      "sourceHash": "991b59b080c431fc4824a27ee5fb856cfd64a3c627dd87d78de7a9a305c5d163",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/TheAlgorithms/C-Plus-Plus#readme"
+    },
+    "monitorcontrol/monitorcontrol": {
+      "id": "monitorcontrol/monitorcontrol",
+      "sourceHash": "c153638698313fd254989530bc4a63fac50df61cd0d099a4cd1245556bd680d0",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/MonitorControl/MonitorControl#readme"
+    },
+    "openbmb/chatdev": {
+      "id": "openbmb/chatdev",
+      "sourceHash": "07eccfd4c341a833383da8a4c51bfca54aaef854ee022ffccf18efa855636d5b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/OpenBMB/ChatDev#readme"
+    },
+    "lbjlaq/antigravity-manager": {
+      "id": "lbjlaq/antigravity-manager",
+      "sourceHash": "749b1bbc65e8c74d3c22c05ca71384706ea732f57885afcbe96117ad270796b6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/lbjlaq/Antigravity-Manager#readme"
+    },
+    "meta/astryx": {
+      "id": "meta/astryx",
+      "sourceHash": "fdcdec5bec11335f799505d4f61f786e746dcac93a5e2e822f06b6b87465a3b1",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/meta/astryx#readme"
+    },
+    "qishibo/anotherredisdesktopmanager": {
+      "id": "qishibo/anotherredisdesktopmanager",
+      "sourceHash": "eab9a6cba28666170d492489097983cc3e5c33f233f118e7b809bfe0e3a288dc",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/qishibo/AnotherRedisDesktopManager#readme"
+    },
+    "v2fly/v2ray-core": {
+      "id": "v2fly/v2ray-core",
+      "sourceHash": "cfdc8c88cc38a0d2a28204efd837cc2da846bed70dd6eef3fe25e902a17d217c",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/v2fly/v2ray-core#readme"
+    },
+    "waydabber/betterdisplay": {
+      "id": "waydabber/betterdisplay",
+      "sourceHash": "d2098300d4dfb10f83e64de3f904993f72e3732510999bcd7e47473abde465c6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/waydabber/BetterDisplay#readme"
+    },
+    "balena-io/etcher": {
+      "id": "balena-io/etcher",
+      "sourceHash": "e02811f71ab174a4cbfa1a5607b65e00e46d4a4286d87e923e90e9985a0eceb4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/balena-io/etcher#readme"
+    },
+    "mksglu/context-mode": {
+      "id": "mksglu/context-mode",
+      "sourceHash": "fce5746a098e03963f3a1efbe8b60fd74fb239f96545c2fd18fe53402d6ac728",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/mksglu/context-mode#readme"
+    },
+    "davila7/claude-code-templates": {
+      "id": "davila7/claude-code-templates",
+      "sourceHash": "390b8785cfa04ce37cc7f405b5481dc0b33dc7172e4cf1cd5ec016d3d953893e",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/davila7/claude-code-templates#readme"
+    },
+    "hiddify/hiddify-app": {
+      "id": "hiddify/hiddify-app",
+      "sourceHash": "6f87be516941a271f19c61f45080cfba53b3cc88a9c2b55ef10a0ab99fbaada6",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/hiddify/hiddify-app#readme"
+    },
+    "openai/clip": {
+      "id": "openai/clip",
+      "sourceHash": "c9013f084a8471383bfa89a79daa019d46eb2c21690d61ae55712f8bb7a6b2ab",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/openai/CLIP#readme"
+    },
+    "iofficeai/aionui": {
+      "id": "iofficeai/aionui",
+      "sourceHash": "080ef7a452988b69b55470d447bc63921085da91c8fe6f1e544a0b9f3c74530b",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/iOfficeAI/AionUi#readme"
+    },
+    "twigpine/openclaude": {
+      "id": "twigpine/openclaude",
+      "sourceHash": "cd2bca1f04de498f0d467451e2ace365d356b674d47a67d7a1050cd96831ed96",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/Twigpine/openclaude#readme"
+    },
+    "k3s-io/k3s": {
+      "id": "k3s-io/k3s",
+      "sourceHash": "8753101cd54731dbf81afcb24ff20c248bb55e345d41d879e187adb0a5f64e91",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/k3s-io/k3s#readme"
+    },
+    "agricidaniel/claude-seo": {
+      "id": "agricidaniel/claude-seo",
+      "sourceHash": "5fd0c640b528416f201e46cfc6163489f937515b3c9b446d6786f74f1519119c",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/AgriciDaniel/claude-seo#readme"
+    },
+    "fish-shell/fish-shell": {
+      "id": "fish-shell/fish-shell",
+      "sourceHash": "eae2863a0a6307a1d0fd574c431d5e2d7da6ba4844d746bc9c8bfbc36d3491ba",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/fish-shell/fish-shell#readme"
+    },
+    "cmu-perceptual-computing-lab/openpose": {
+      "id": "cmu-perceptual-computing-lab/openpose",
+      "sourceHash": "81670dc925af3d8665b2fe4f2620a828d04c2c2372f772434734aa5806454d39",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/CMU-Perceptual-Computing-Lab/openpose#readme"
+    },
+    "seleniumhq/selenium": {
+      "id": "seleniumhq/selenium",
+      "sourceHash": "c111547736fd67ab6a523c25e44f4f60929b55b0833a866d8eb7b9fc7826c7a4",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/SeleniumHQ/selenium#readme"
+    },
+    "xai-org/x-algorithm": {
+      "id": "xai-org/x-algorithm",
+      "sourceHash": "13d84c8e25c1423cdde76f58c7687b88bb7f8cfc458a44a7caf53636c10cb4dd",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/xai-org/x-algorithm#readme"
+    },
+    "bvlc/caffe": {
+      "id": "bvlc/caffe",
+      "sourceHash": "c03ed6928c13c1848a9aef552e15290451af60d8e11f4a85805cbed4097feeec",
+      "firstSeenAt": "2026-12-04T14:52:56.552Z",
+      "attempts": 0,
+      "reason": "awaiting-chinese-guide",
+      "lastSeenAt": "2026-12-04T14:52:56.552Z",
+      "readmeUrl": "https://github.com/BVLC/caffe#readme"
     }
   },
   "budget": {
