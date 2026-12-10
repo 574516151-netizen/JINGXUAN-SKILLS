@@ -3,22 +3,22 @@
   "guidePolicyVersion": 3,
   "weeklyPolicyVersion": 2,
   "updateStatus": {
-    "lastCollectedAt": "2026-12-09T12:43:45.635Z",
-    "pendingCount": 536,
+    "lastCollectedAt": "2026-12-10T15:21:27.729Z",
+    "pendingCount": 537,
     "readyCount": 234,
     "reasons": [
       {
         "code": "awaiting-chinese-guide",
         "label": "排队中，尚未开始整理",
         "action": "项目已可浏览和收藏，后台按批次补齐中文介绍",
-        "count": 511,
+        "count": 514,
         "nextAttemptAt": null
       },
       {
         "code": "guide-validation-failed",
         "label": "中文完整性检查未通过",
         "action": "重新整理缺失字段",
-        "count": 15,
+        "count": 13,
         "nextAttemptAt": "2026-11-20T09:30:18.519Z"
       },
       {
@@ -39,7 +39,7 @@
   },
   "thresholdExclusive": 50000,
   "maxItems": 500,
-  "generatedAt": "2026-12-09T12:43:45.635Z",
+  "generatedAt": "2026-12-10T15:21:27.729Z",
   "editions": [
     {
       "id": "2026-12-07",
