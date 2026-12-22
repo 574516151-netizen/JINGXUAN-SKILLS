@@ -3,7 +3,7 @@
   "guidePolicyVersion": 3,
   "weeklyPolicyVersion": 2,
   "updateStatus": {
-    "lastCollectedAt": "2026-12-21T07:13:44.756Z",
+    "lastCollectedAt": "2026-12-22T07:30:20.244Z",
     "pendingCount": 569,
     "readyCount": 234,
     "reasons": [
@@ -11,14 +11,14 @@
         "code": "awaiting-chinese-guide",
         "label": "排队中，尚未开始整理",
         "action": "项目已可浏览和收藏，后台按批次补齐中文介绍",
-        "count": 538,
+        "count": 534,
         "nextAttemptAt": null
       },
       {
         "code": "guide-validation-failed",
         "label": "中文完整性检查未通过",
         "action": "重新整理缺失字段",
-        "count": 18,
+        "count": 22,
         "nextAttemptAt": "2026-11-30T10:50:02.113Z"
       },
       {
@@ -39,7 +39,7 @@
   },
   "thresholdExclusive": 50000,
   "maxItems": 500,
-  "generatedAt": "2026-12-21T07:13:44.756Z",
+  "generatedAt": "2026-12-22T07:30:20.244Z",
   "editions": [
     {
       "id": "2026-12-21",
@@ -48,8 +48,8 @@
       "windowStart": "2026-12-14T07:13:44.756Z",
       "windowEnd": "2026-12-21T07:13:44.756Z",
       "candidateCount": 1293,
-      "guideReadyCount": 442,
-      "guidePendingCount": 564,
+      "guideReadyCount": 443,
+      "guidePendingCount": 557,
       "coverage": "高星榜收录 Star > 30000 的公开仓库，周榜仍要求 Star > 50000。两榜均排除 Fork 和归档仓库。高星榜最多 1000 项，周榜最多 500 项，不足显示实际数量。原文更新后，已核对的中文导读保留供参考。周热榜只包含可验证七天增长的项目，不代表 GitHub 官方全球 Top500。",
       "weeklyNote": "周增长优先使用最接近七天的真实 Star 快照，允许采集时刻偏差 ±12 小时，并逐项展示实际起止时间；净增下降按 0 展示。缺少合格快照时采用 GitHub 周榜页面的 stars this week。 部分 README 暂不可用，保留原文入口。",
       "items": [
@@ -8525,7 +8525,7 @@
           "archived": false,
           "fork": false,
           "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
-          "summary": "中文介绍未补齐 · 请查看官方原文",
+          "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择。",
           "categories": [
             "AI 与智能体",
             "效率与办公"
@@ -8562,79 +8562,58 @@
             "trae",
             "windows-desktop"
           ],
-          "scenarios": [],
-          "usage": "",
-          "requirements": "中文说明待补齐，使用前请核对官方 README。",
-          "quickStart": "",
-          "editorialStatus": "中文介绍未补齐 · 仅提供官方原文",
-          "publication": {
-            "status": "pending",
-            "reason": "awaiting-chinese-guide",
-            "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
-            "queuedAt": "2026-11-19T08:45:20.131Z",
-            "attemptedAt": null,
-            "nextAttemptAt": null
-          },
-          "previousGuide": {
-            "id": "ebony-vinyl/dsh-our-free-model",
-            "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-            "readmeExcerpt": "\n  \n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n\n> 你只需在 dsh 里装上这个插件，无需登录、注册、填 API Key 或任何其它操作，\n> 就能用上包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。\n>\n> *All you do is install this plugin in dsh: no login, no sign-up, no API key, nothing\n> else. The frontier models are just there — DeepSeek V4.1 Flash, Kimi K3 and the rest.\n> Free, with no usage cap.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：1132072680（AI技术交流群16）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https://kilo.ai)，均直连、不经任何第三方中转。请求由谁处理、数据发往何处，见「上游是哪些源」与「免责声明」。\n- **清单跟随上游**——模型集合、上下文长度与能力在每次刷新时向上游重新拉取，插件内不保存静态快照。\n- **选择器只广播可用的模型**——上游清单已声明但网关明确拒绝路由的模型（返回 `Model is unavailable`、或 404 找不到该 id）从下拉框移除，仅在设置页保留记录并注明拒因；网关自身故障（5xx）、配额限制（429）、超时与断网不属于对模型的判定，一律保持可达；被地区策略拦截的模型归入 region-limited 分组。整轮探测全部被拒时同样保留，选择器不会为空。\n- **公告中心 + 实时推送**——仓库维护者在仓库中编辑 JSON 并推送后，所有已安装实例最迟在一个轮询周期内收到；正文为白名单约束下的 HTML，支持图文排版；`urgent` 级别触发全屏弹窗；可选系统级通知。\n- **应用内升级**——设置页一键升级：下载 → SHA-256 校验 → 备份 → 原子替换 → 校验回读 → 热重载，任一步失败自动回滚至上一版本。\n- **热重载**——升级与代码变更即时生效，无需重启应用；也可在设置页手动触发，或启用文件监视自动重载。\n- **按响应体形状判定流式响应**——网关在高负载下会以 `application/json` 的 content-type 返回完整的 SSE 帧序列。插件按响应体形状判定，并将已嗅探的字节重新注入流，既不会导致整轮失败，也不会因 header 与实际内容不符而将可用模型判为不可用。\n- **思考强度实际生效**——两类模型两种控制：声明了思考档位的模型（如 DeepSeek V4.1 Flash、GLM 5.3 Flash）给出它自己的档位菜单（Off / Low / High / Max 等），选中值按原值下发到上游 `reasoning_effort`，上游会校验该字段、集合外的取值直接 400；没有档位菜单的模型（MiMo V2.6 等）走预算阶梯——Light / Balanced / Deep 对应输出 token 预算 2 048 / 8 192 / 模型上限，思考不可关闭的模型三档整体翻倍为 4 096 / 16 384 / 模型上限，因为思考与正文共享同一输出额度。两者都逐次调用留痕，设置页每张模型卡均标注档位或该档实际下发的上限（详见「思考强度：档位菜单与预算阶梯」）。\n- **不依赖浏览器界面**——插件仅将 llm 作为硬依赖，在没有 web server 的 composition（如 dsh-tui）中同样完成启动并输出模型；看板模块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得不到本项目审核过的构建，也拿不到本仓库的签名\n> 清单校验与应用内升级。\n>\n> 本仓库自己发布的是带 scope 的 **`@ebony-vinyl/dsh-our-free-model`**，与 Release 的\n> `dsh-our-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.3\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。\n\n**DSHEAC AIO / 桌面端：请先阅读本节**\n\n部分 DSHEAC AIO / 旧版桌面整合包在启动 web 服务之前会执行 profile 闸门，\n限制 profile 中的符号链接或目录 junction。若当前宿主包含该检查，可能报错：\n\n```\nPROFILE_UPGRADE_REQUIRED: offline dependency migration is not yet available\n```\n\n遇到该闸门时，不要使用 `link:` 依赖或 junction；使用应用内插件管理器，\n或下方的本地 tarball 安装。不同宿主的限制以自身日志和安装机制为准。\n\n以真实目录手工安\n\n## 桌面安装包（macOS，社区构建）\n\nDSH 插件本体无需构建、解压即用；**桌面安装包**（Our Free Model 桌面壳）官方目前只发布 Windows 版。macOS 版为社区构建：源码改动见 [PR #421](https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/421)，可逐行审计；预打好的 Apple Silicon（arm64）包以社区 Release 的版本和校验值为准，也可以自己从源码构建（macOS 上执行 `npm --prefix packages/desktop run build`，完整流水线见 `.github/workflows/build-macos.yml`）。\n\n下载后建议先核对校验和（SHA256 见 PR / Release）：\n\n```bash\nshasum -a 256 ~/Downloads/Our.Free.Model__aarch64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Model 的模型卡上标注了每档的\n实际数值，声明档位的模型则标注档位名）。若回答被截断，可切换至更高档，或调高设置中的\n单次输出上限。\n\n**供本机其它工具调用**：设置 → Our Free Model → 本地转发，启用后复制 base URL 并生成 Key。支持：\n\n- GET /v1/models\n- POST /v1/chat/completions（流式与非流式）\n- POST /v1/responses\n- POST /v1/messages（流式与非流式，Anthropic Messages）\n- POST /v1/messages/count_tokens（本地估算，插件不含 tokenizer）\n\n端口被占用时插件不会静默失效：先在同一端口重试数轮（刚关闭的监听、刚删除的\nportproxy 规则通常在数百毫秒内释放），仍被占用则顺延至下一个可用端口，并在设置页标注\n\"请求的 18899 不可用，实际监听 18900\"，落盘的也是该实际端口。Windows 上最常见的占用\n来源是一条 netsh interface portproxy 规则（由 IP Helper 服务承载）：其对 0.0.0.0 的\n监听会导致回环绑定直接返回 EACCES（区别于 EADDRINUSE）。netsh interface portproxy show all 可列出规则，netsh interface portproxy reset 可清除规则。\n\n转发端点为全流式：除 `data:` 帧外，思考期间的静默由周期性写出的 SSE 注释帧\n（以 `:` 开头）填充，客户端的 idle 超时因此不会将\"上游仍在推理\"误判为\"连",
-            "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-            "checkedAt": "2026-11-02T07:38:53.715Z",
-            "readmeFetchedAt": "2026-11-12T08:17:45.578Z",
-            "summary": "为 dsh 宿主接入上游公共模型网关的插件，提供模型选择、思考强度、用量看板及本机兼容接口转发。模型清单和可用性取决于上游服务与本机网络。",
-            "scenarios": [
-              "在 dsh 的 Our Free Model 分组中选择可用模型，根据任务调整思考强度并检查实际输出。",
-              "需要让本机其他工具共用模型入口时，在插件设置中启用本地转发并配置访问参数。"
+          "scenarios": [
+            "想直接打开应用管理模型，使用自带运行环境的 Windows x64 安装包或 macOS 社区构建",
+            "想在浏览器管理模型或给其他工具提供 API，从源码启动独立本地服务并通过终端打印的一次性链接打开控制台",
+            "已在使用 DSH 的用户，通过安装插件直接在 DSH 的模型选择器里切换模型",
+            "需要统一管理多账号、签到、余额和请求报表的用户，利用多账号路由和智能决策模型选择功能"
+          ],
+          "usage": "通过本地网关接入免费模型或使用自己的账号/API Key，管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置，实现模型的统一管理、路由和计费报表。",
+          "requirements": "下载对应操作系统的安装包，macOS 社区构建首次启动需放行 Gatekeeper，具备基本的系统权限以完成安装",
+          "quickStart": "1. 在 Releases 页面下载 Windows x64 的 Our.Free.Model__x64-setup.exe 安装包或 macOS 的 .dmg 文件\n2. 安装完成后首次启动需放行 Gatekeeper（macOS 社区构建），见安装说明放行方法",
+          "editorialStatus": "中文导读 · 原文依据已检查",
+          "guide": {
+            "version": 2,
+            "language": "zh-CN",
+            "kind": "应用软件",
+            "purpose": "通过本地网关接入免费模型或使用自己的账号/API Key，管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置，实现模型的统一管理、路由和计费报表。",
+            "audience": "AI 爱好者、开发者、本地部署用户",
+            "example": "想直接打开应用管理模型，使用自带运行环境的 Windows x64 安装包或 macOS 社区构建",
+            "steps": [
+              "在 Releases 页面下载 Windows x64 的 Our.Free.Model__x64-setup.exe 安装包或 macOS 的 .dmg 文件",
+              "安装完成后首次启动需放行 Gatekeeper（macOS 社区构建），见安装说明放行方法"
             ],
-            "usage": "在 dsh 中选择上游提供的模型并查看用量，也可按需开启本机转发供其他工具调用。",
-            "requirements": "需要兼容的 dsh 宿主和能够访问上游网关的网络。安装渠道、模型限制、数据去向及实际可用性应按仓库和上游说明核对。",
-            "quickStart": "1. 先确认使用的 dsh 宿主及 profile，按 README 安装一节选择官方带 scope 的 @ebony-vinyl/dsh-our-free-model 包。\n2. 使用 README 中的 profile 安装命令挂载插件，安装后重启应用一次，再检查模型选择器中的 Our Free Model 分组。\n3. 选择一个当前可用模型完成短文本任务，查看设置中的模型卡和用量记录；需要转发时再在设置中开启本地转发。",
-            "guide": {
-              "version": 2,
-              "language": "zh-CN",
-              "kind": "AI 助手 / 智能体",
-              "purpose": "在 dsh 中选择上游提供的模型并查看用量，也可按需开启本机转发供其他工具调用。",
-              "audience": "已经使用 dsh 并希望配置模型渠道的用户",
-              "example": "在 dsh 的 Our Free Model 分组中选择可用模型，根据任务调整思考强度并检查实际输出。",
-              "steps": [
-                "先确认使用的 dsh 宿主及 profile，按 README 安装一节选择官方带 scope 的 @ebony-vinyl/dsh-our-free-model 包。",
-                "使用 README 中的 profile 安装命令挂载插件，安装后重启应用一次，再检查模型选择器中的 Our Free Model 分组。",
-                "选择一个当前可用模型完成短文本任务，查看设置中的模型卡和用量记录；需要转发时再在设置中开启本地转发。"
-              ],
-              "verification": "确认插件成功加载、模型能返回一次完整回答，并检查用量记录；启用转发后再从目标工具核对访问结果。",
-              "evidence": [
-                {
-                  "field": "summary",
-                  "quote": "随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：1132072680（AI技术交流群16）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https:/"
-                },
-                {
-                  "field": "purpose",
-                  "quote": "设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得"
-                },
-                {
-                  "field": "scenarios",
-                  "quote": "64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Mo"
-                },
-                {
-                  "field": "steps",
-                  "quote": "r-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.3\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。"
-                },
-                {
-                  "field": "verification",
-                  "quote": "块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n>"
-                }
-              ],
-              "sourceHash": "0199c94a62448e7c8f1c4cc3f1a35f4a13c1e2cd2b5811e9a1fe106febaeb03d",
-              "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-              "basis": "依据官方简介及 README 逐项整理并核对原文对应关系，附可检查的入门步骤；未实际运行项目，不代表效果已测试。",
-              "curated": true,
-              "review": {
-                "approved": true,
-                "sourceHash": "0199c94a62448e7c8f1c4cc3f1a35f4a13c1e2cd2b5811e9a1fe106febaeb03d",
-                "checkedAt": "2026-11-18T14:32:30.347Z",
-                "method": "source-reading-and-structure-check"
+            "verification": "安装启动后检查是否能正常访问并使用免费模型（如 kimi k3.1pro, deepseek v4.1 flash），确认模型列表和账号管理功能是否生效",
+            "evidence": [
+              {
+                "field": "summary",
+                "quote": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择\n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n"
+              },
+              {
+                "field": "purpose",
+                "quote": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择\n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n"
+              },
+              {
+                "field": "scenarios",
+                "quote": "| 使用场景 | 从哪里开始 |\n| :--- | :--- |\n| 想直接打开应用管理模型 | [桌面版](#桌面安装包)自带运行环境，提供 Windows x64 安装包和 macOS 社区构建 |\n| 想在浏览器管理模型，或给其他工具提供 API | 从源码[启动独立服务](#独立本地服务)，用终端打印的一次性链接打开控制台 |\n| 已在使用 DSH | [安装插件](#装进-dsh)，直接在 DSH 的模型选择器里切换模型 |\n\n匿名免费渠道无需注册或填写 API Key。模型是否可用、用量限制和登录要求取决于所选渠道及本机网络。\n\n## 核心能力\n\n| 你想做的事 | OFM 怎么做 |\n| :--- | :--- |\n\n\n### 通过 DSH 插件市场安装\n\n在 DSH 的 **Discover（发现）→ 设置 → 插件索引** 中添加以下任一地址。\n\n"
+              },
+              {
+                "field": "steps",
+                "quote": "### 桌面安装包\n\n在 [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) 下载 Windows x64 的 `-setup.exe` 或 Apple Silicon 的 `.dmg`。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n"
+              },
+              {
+                "field": "verification",
+                "quote": "`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。"
               }
+            ],
+            "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
+            "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
+            "basis": "依据官方简介和 README 自动整理，并检查中文完整性及原文依据；场景示例不代表实际运行测试。",
+            "curated": true,
+            "review": {
+              "approved": true,
+              "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
+              "checkedAt": "2026-12-22T07:30:20.244Z"
             }
           }
         },
@@ -73513,8 +73492,8 @@
       "windowStart": "2026-12-07T15:36:25.234Z",
       "windowEnd": "2026-12-14T15:36:25.234Z",
       "candidateCount": 1280,
-      "guideReadyCount": 454,
-      "guidePendingCount": 546,
+      "guideReadyCount": 455,
+      "guidePendingCount": 545,
       "coverage": "高星榜收录 Star > 30000 的公开仓库，周榜仍要求 Star > 50000。两榜均排除 Fork 和归档仓库。高星榜最多 1000 项，周榜最多 500 项，不足显示实际数量。原文更新后，已核对的中文导读保留供参考。周热榜只包含可验证七天增长的项目，不代表 GitHub 官方全球 Top500。",
       "weeklyNote": "周增长优先使用最接近七天的真实 Star 快照，允许采集时刻偏差 ±12 小时，并逐项展示实际起止时间；净增下降按 0 展示。缺少合格快照时采用 GitHub 周榜页面的 stars this week。 部分 README 暂不可用，保留原文入口。",
       "items": [
@@ -82388,8 +82367,8 @@
           "forks": 2842,
           "archived": false,
           "fork": false,
-          "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-          "summary": "中文介绍未补齐 · 请查看官方原文",
+          "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+          "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择。",
           "categories": [
             "AI 与智能体"
           ],
@@ -82397,8 +82376,8 @@
             "按官方说明"
           ],
           "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-          "readmeExcerpt": "\n  \n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n  \n  \n  QQ 群：1073656316（OFM技术交流[3群]）\n  \n  扫码加入群聊，交流插件使用心得、反馈问题与分享玩法。\n\n\n\n\n> 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 🙏 赞助商\n\n\n\n\n  \n    \n    \n    北辰 API\n  \n\n\n\n感谢 [**北辰 API**](https://beichenapi.com/register?aff=DL49WAC2DQNG) 赞助本项目！北辰 API 是 OFM 官方合作中转站，面向开发者与团队提供稳定、开放、高性价比的多模型 API 聚合服务，支持 Claude、ChatGPT、Grok、Gemini、智谱 GLM、Kimi、DeepSeek 等主流模型，适合在 Codex、Gemini CLI、Claude Code 及其他开发工具中统一配置使用。\n\n🎁 **通过[专属邀请链接](https://beichenapi.com/register?aff=DL49WAC2DQNG)注册，邀请好友可享 10% 返现，同时支持 OFM 免费服务的持续运维。**\n\n\n\n\n\n---\n\n## 目录\n\n| 开始使用 | 功能 | 开发与社区 |\n| :--- | :--- | :--- |\n| [赞助商](#-赞助商)[下载](#下载)[这是什么](#这是什么)[核心能力](#核心能力)[快速开始](#快速开始)[模型从哪里来](#模型从哪里来) | [界面](#界面)[功能详解](docs/features.md)[已知边界](#已知边界)[网络与隐私](#网络与隐私) | [开发与贡献](#开发与贡献)[贡献者](#贡献者)[文档索引](docs/README.md)[许可证](#许可证)[致谢](docs/acknowledgements.md)[Star 趋势](#star-趋势) |\n\n## 下载\n\n\n\n### ⬇️ [**Windows 桌面版 + 插件安装包**](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest)\n\n**插件版与桌面版的最新发行版，含校验和文件**\n\n  \n\n| 产物 | 说明 | 下载 |\n| :--- | :--- | :--- |\n| **Windows 桌面版** | `Our.Free.Model__x64-setup.exe`，自带运行时，装完即用 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **插件安装包** | `dsh-our-free-model-.tgz`，装进已有的 dsh | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **macOS 社区构建** | `Our.Free.Model__aarch64.dmg`，Apple Silicon，未签名 | [查看](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases?q=-macos-unofficial) |\n\n\n\n> 版本号由 shields.io 实时读取最新 Release，**发版后本节无需修改**。macOS 包单独发在 `-macos-unofficial` Release 里，首次启动需放行 Gatekeeper，见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n## 这是什么\n\ndsh-our-free-model 是 DeepSeek Harness（dsh）的一个模型 provider 插件。装上之后，输入框的模型选择器里会多出几组模型，其中免费车道不需要账号、Key 或后台配额。\n\n插件以纯挂载方式运行：不改内核，没有构建步骤，零运行时依赖。模型清单在每次刷新时向上游重新拉取，可用性由本机网络出口实测，插件内不保存静态快照。\n\n除免费车道之外，同一个选择器里还能出现你自己账号的模型、你自\n\n### 桌面安装包\n\nWindows 版随 Release 发布。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n宿主限制 `link:` 依赖或 junction 时，用可信源码打出的 tarball 装进 profile：把包放进 `/profiles//vendor/`，在 profile 的 `package.json` dependencies 里指向它，再把 `dsh-our-free-model` 追加到 `dsh.profile.bundles`。\n\n```json\n\"dsh-our-free-model\": \"file:./vendor/dsh-our-free-model-3.0.5.tgz\"\n```\n\n文件名版本跟随仓库 `package.json`，不要换成同名 npm 注册表版本。完整步骤与注意事项见[安装说明](docs/install.md#手工安装本地-tarball)。\n\n\n\n### 安装遇到问题\n\n`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。\n\n",
-          "readmeFetchedAt": "2026-12-11T16:21:18.734Z",
+          "readmeExcerpt": "\n  \n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n  \n  \n  QQ 群：1128964440（OFM技术交流[5群]）\n  \n  扫码加入群聊，交流 OFM 使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 🙏 赞助商\n\n\n\n\n  \n    \n    \n    北辰 API\n  \n\n\n\n感谢 [**北辰 API**](https://beichenapi.com/register?aff=DL49WAC2DQNG) 赞助本项目！北辰 API 是 OFM 官方合作中转站，面向开发者与团队提供稳定、开放、高性价比的多模型 API 聚合服务，支持 Claude、ChatGPT、Grok、Gemini、智谱 GLM、Kimi、DeepSeek 等主流模型，适合在 Codex、Gemini CLI、Claude Code 及其他开发工具中统一配置使用。\n\n🎁 **通过[专属邀请链接](https://beichenapi.com/register?aff=DL49WAC2DQNG)注册，邀请好友可享 10% 返现，同时支持 OFM 免费服务的持续运维。**\n\n\n\n\n\n---\n\n## 目录\n\n| 开始使用 | 功能 | 开发与社区 |\n| :--- | :--- | :--- |\n| [赞助商](#-赞助商)[下载](#下载)[这是什么](#这是什么)[核心能力](#核心能力)[快速开始](#快速开始)[模型从哪里来](#模型从哪里来) | [界面](#界面)[功能详解](docs/features.md)[已知边界](#已知边界)[网络与隐私](#网络与隐私) | [开发与贡献](#开发与贡献)[贡献者](#贡献者)[文档索引](docs/README.md)[许可证](#许可证)[致谢](docs/acknowledgements.md)[Star 趋势](#star-趋势) |\n\n## 下载\n\n\n\n### ⬇️ [**Windows 桌面版 + 插件安装包**](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest)\n\n**插件版与桌面版的最新发行版，含校验和文件**\n\n  \n\n| 产物 | 说明 | 下载 |\n| :--- | :--- | :--- |\n| **Windows 桌面版** | `Our.Free.Model__x64-setup.exe`，自带运行时，装完即用 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **插件安装包** | `dsh-our-free-model-.tgz`，装进已有的 dsh | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **macOS 社区构建** | `Our.Free.Model__aarch64.dmg`，Apple Silicon，未签名 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n\n\n\n> 版本号由 shields.io 实时读取最新 Release，**发版后本节无需修改**。macOS 包与 Windows 安装包、插件包放在同一个 Release 里，首次启动需放行 Gatekeeper，见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n## 这是什么\n\nOFM 可以在本机管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置。桌面版和独立服务都能脱离 DeepSeek Harness（DSH）运行。\n\n| 使用场景 | 从哪里开始 |\n| :--- | :--- |\n| 想直接打开应用管理模型 | [桌面版](#桌面安装包)自带运行环境，提供 Windows x64 安装包和 macOS 社区构建 |\n| 想在浏览器管理模型，或给其他工具提供 API | 从源码[启动独立服务](#独立本地服务)，用终端打印的一次性链接打开控制台 |\n| 已在使用 DSH | [安装插件](#装进-dsh)，直接在 DSH 的模型选择器里切换模型 |\n\n匿名免费渠道无需注册或填写 API Key。模型是否可用、用量限制和登录要求取决于所选渠道及本机网络。\n\n## 核心能力\n\n| 你想做的事 | OFM 怎么做 |\n| :--- | :--- |\n\n\n### 通过 DSH 插件市场安装\n\n在 DSH 的 **Discover（发现）→ 设置 → 插件索引** 中添加以下任一地址。\n\n- Git 源 `git+https://github.com/Ebony-Vinyl/dsh-our-free-model.git?path=market%2Findex.json`\n- JSON 源 `https://cdn.jsdelivr.net/gh/Ebony-Vinyl/dsh-our-free-model@main/market/index.json`\n\n保存后刷新 Discover，搜索 **Our Free Model**，确认包名为 `@ebony-vinyl/dsh-our-free-model`，再点击安装。DSH 默认选择与当前宿主兼容的最高正式版。\n\nnpm 渠道目前可用的版本为 3.1.0，也可以用以下命令安装。\n\n```sh\ndsh plugin add @ebony-vinyl/dsh-our-free-model@3.1.0\n```\n\n\n\n### 桌面安装包\n\n在 [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) 下载 Windows x64 的 `-setup.exe` 或 Apple Silicon 的 `.dmg`。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n宿主限制 `link:` 依赖或 junction 时，用可信源码打出的 tarball 装进 profile：把包放进 `/profiles//vendor/`，在 profile 的 `package.json` dependencies 里指向它，再把 `dsh-our-free-model` 追加到 `dsh.profile.bundles`。\n\n```json\n\"dsh-our-free-model\": \"file:./vendor/dsh-our-free-model-3.1.3.tgz\"\n```\n\n文件名版本跟随仓库 `package.json`，不要换成同名 npm 注册表版本。完整步骤与注意事项见[安装说明](docs/install.md#手工安装本地-tarball)。\n\n\n\n### 安装遇到问题\n\n`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。\n\n",
+          "readmeFetchedAt": "2026-12-19T06:09:12.131Z",
           "language": "JavaScript",
           "license": "NOASSERTION",
           "pushedAt": "2026-12-14T02:54:10Z",
@@ -82415,79 +82394,58 @@
             "model-provider",
             "openai-compatible"
           ],
-          "scenarios": [],
-          "usage": "",
-          "requirements": "中文说明待补齐，使用前请核对官方 README。",
-          "quickStart": "",
-          "editorialStatus": "中文介绍未补齐 · 仅提供官方原文",
-          "publication": {
-            "status": "pending",
-            "reason": "source-review-rejected",
-            "sourceHash": "4be998ada40e5e6d68486c7f0f6b1f87b59a620046984e0c68f67a6af292626d",
-            "queuedAt": "2026-11-19T08:45:20.131Z",
-            "attemptedAt": "2026-12-14T15:36:25.234Z",
-            "nextAttemptAt": "2026-12-14T16:36:25.234Z"
-          },
-          "previousGuide": {
-            "id": "ebony-vinyl/dsh-our-free-model",
-            "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-            "readmeExcerpt": "\n  \n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n\n> 你只需在 dsh 里装上这个插件，无需登录、注册、填 API Key 或任何其它操作，\n> 就能用上包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。\n>\n> *All you do is install this plugin in dsh: no login, no sign-up, no API key, nothing\n> else. The frontier models are just there — DeepSeek V4.1 Flash, Kimi K3 and the rest.\n> Free, with no usage cap.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：1132072680（AI技术交流群16）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https://kilo.ai)，均直连、不经任何第三方中转。请求由谁处理、数据发往何处，见「上游是哪些源」与「免责声明」。\n- **清单跟随上游**——模型集合、上下文长度与能力在每次刷新时向上游重新拉取，插件内不保存静态快照。\n- **选择器只广播可用的模型**——上游清单已声明但网关明确拒绝路由的模型（返回 `Model is unavailable`、或 404 找不到该 id）从下拉框移除，仅在设置页保留记录并注明拒因；网关自身故障（5xx）、配额限制（429）、超时与断网不属于对模型的判定，一律保持可达；被地区策略拦截的模型归入 region-limited 分组。整轮探测全部被拒时同样保留，选择器不会为空。\n- **公告中心 + 实时推送**——仓库维护者在仓库中编辑 JSON 并推送后，所有已安装实例最迟在一个轮询周期内收到；正文为白名单约束下的 HTML，支持图文排版；`urgent` 级别触发全屏弹窗；可选系统级通知。\n- **应用内升级**——设置页一键升级：下载 → SHA-256 校验 → 备份 → 原子替换 → 校验回读 → 热重载，任一步失败自动回滚至上一版本。\n- **热重载**——升级与代码变更即时生效，无需重启应用；也可在设置页手动触发，或启用文件监视自动重载。\n- **按响应体形状判定流式响应**——网关在高负载下会以 `application/json` 的 content-type 返回完整的 SSE 帧序列。插件按响应体形状判定，并将已嗅探的字节重新注入流，既不会导致整轮失败，也不会因 header 与实际内容不符而将可用模型判为不可用。\n- **思考强度实际生效**——两类模型两种控制：声明了思考档位的模型（如 DeepSeek V4.1 Flash、GLM 5.3 Flash）给出它自己的档位菜单（Off / Low / High / Max 等），选中值按原值下发到上游 `reasoning_effort`，上游会校验该字段、集合外的取值直接 400；没有档位菜单的模型（MiMo V2.6 等）走预算阶梯——Light / Balanced / Deep 对应输出 token 预算 2 048 / 8 192 / 模型上限，思考不可关闭的模型三档整体翻倍为 4 096 / 16 384 / 模型上限，因为思考与正文共享同一输出额度。两者都逐次调用留痕，设置页每张模型卡均标注档位或该档实际下发的上限（详见「思考强度：档位菜单与预算阶梯」）。\n- **不依赖浏览器界面**——插件仅将 llm 作为硬依赖，在没有 web server 的 composition（如 dsh-tui）中同样完成启动并输出模型；看板模块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得不到本项目审核过的构建，也拿不到本仓库的签名\n> 清单校验与应用内升级。\n>\n> 本仓库自己发布的是带 scope 的 **`@ebony-vinyl/dsh-our-free-model`**，与 Release 的\n> `dsh-our-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.3\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。\n\n**DSHEAC AIO / 桌面端：请先阅读本节**\n\n部分 DSHEAC AIO / 旧版桌面整合包在启动 web 服务之前会执行 profile 闸门，\n限制 profile 中的符号链接或目录 junction。若当前宿主包含该检查，可能报错：\n\n```\nPROFILE_UPGRADE_REQUIRED: offline dependency migration is not yet available\n```\n\n遇到该闸门时，不要使用 `link:` 依赖或 junction；使用应用内插件管理器，\n或下方的本地 tarball 安装。不同宿主的限制以自身日志和安装机制为准。\n\n以真实目录手工安\n\n## 桌面安装包（macOS，社区构建）\n\nDSH 插件本体无需构建、解压即用；**桌面安装包**（Our Free Model 桌面壳）官方目前只发布 Windows 版。macOS 版为社区构建：源码改动见 [PR #421](https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/421)，可逐行审计；预打好的 Apple Silicon（arm64）包以社区 Release 的版本和校验值为准，也可以自己从源码构建（macOS 上执行 `npm --prefix packages/desktop run build`，完整流水线见 `.github/workflows/build-macos.yml`）。\n\n下载后建议先核对校验和（SHA256 见 PR / Release）：\n\n```bash\nshasum -a 256 ~/Downloads/Our.Free.Model__aarch64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Model 的模型卡上标注了每档的\n实际数值，声明档位的模型则标注档位名）。若回答被截断，可切换至更高档，或调高设置中的\n单次输出上限。\n\n**供本机其它工具调用**：设置 → Our Free Model → 本地转发，启用后复制 base URL 并生成 Key。支持：\n\n- GET /v1/models\n- POST /v1/chat/completions（流式与非流式）\n- POST /v1/responses\n- POST /v1/messages（流式与非流式，Anthropic Messages）\n- POST /v1/messages/count_tokens（本地估算，插件不含 tokenizer）\n\n端口被占用时插件不会静默失效：先在同一端口重试数轮（刚关闭的监听、刚删除的\nportproxy 规则通常在数百毫秒内释放），仍被占用则顺延至下一个可用端口，并在设置页标注\n\"请求的 18899 不可用，实际监听 18900\"，落盘的也是该实际端口。Windows 上最常见的占用\n来源是一条 netsh interface portproxy 规则（由 IP Helper 服务承载）：其对 0.0.0.0 的\n监听会导致回环绑定直接返回 EACCES（区别于 EADDRINUSE）。netsh interface portproxy show all 可列出规则，netsh interface portproxy reset 可清除规则。\n\n转发端点为全流式：除 `data:` 帧外，思考期间的静默由周期性写出的 SSE 注释帧\n（以 `:` 开头）填充，客户端的 idle 超时因此不会将\"上游仍在推理\"误判为\"连",
-            "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-            "checkedAt": "2026-11-02T07:38:53.715Z",
-            "readmeFetchedAt": "2026-11-12T08:17:45.578Z",
-            "summary": "为 dsh 宿主接入上游公共模型网关的插件，提供模型选择、思考强度、用量看板及本机兼容接口转发。模型清单和可用性取决于上游服务与本机网络。",
-            "scenarios": [
-              "在 dsh 的 Our Free Model 分组中选择可用模型，根据任务调整思考强度并检查实际输出。",
-              "需要让本机其他工具共用模型入口时，在插件设置中启用本地转发并配置访问参数。"
+          "scenarios": [
+            "想直接打开应用管理模型，使用自带运行环境的 Windows x64 安装包或 macOS 社区构建",
+            "想在浏览器管理模型或给其他工具提供 API，从源码启动独立本地服务并通过终端打印的一次性链接打开控制台",
+            "已在使用 DSH 的用户，通过安装插件直接在 DSH 的模型选择器里切换模型",
+            "需要统一管理多账号、签到、余额和请求报表的用户，利用多账号路由和智能决策模型选择功能"
+          ],
+          "usage": "通过本地网关接入免费模型或使用自己的账号/API Key，管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置，实现模型的统一管理、路由和计费报表。",
+          "requirements": "下载对应操作系统的安装包，macOS 社区构建首次启动需放行 Gatekeeper，具备基本的系统权限以完成安装",
+          "quickStart": "1. 在 Releases 页面下载 Windows x64 的 Our.Free.Model__x64-setup.exe 安装包或 macOS 的 .dmg 文件\n2. 安装完成后首次启动需放行 Gatekeeper（macOS 社区构建），见安装说明放行方法",
+          "editorialStatus": "中文导读 · 原文依据已检查",
+          "guide": {
+            "version": 2,
+            "language": "zh-CN",
+            "kind": "应用软件",
+            "purpose": "通过本地网关接入免费模型或使用自己的账号/API Key，管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置，实现模型的统一管理、路由和计费报表。",
+            "audience": "AI 爱好者、开发者、本地部署用户",
+            "example": "想直接打开应用管理模型，使用自带运行环境的 Windows x64 安装包或 macOS 社区构建",
+            "steps": [
+              "在 Releases 页面下载 Windows x64 的 Our.Free.Model__x64-setup.exe 安装包或 macOS 的 .dmg 文件",
+              "安装完成后首次启动需放行 Gatekeeper（macOS 社区构建），见安装说明放行方法"
             ],
-            "usage": "在 dsh 中选择上游提供的模型并查看用量，也可按需开启本机转发供其他工具调用。",
-            "requirements": "需要兼容的 dsh 宿主和能够访问上游网关的网络。安装渠道、模型限制、数据去向及实际可用性应按仓库和上游说明核对。",
-            "quickStart": "1. 先确认使用的 dsh 宿主及 profile，按 README 安装一节选择官方带 scope 的 @ebony-vinyl/dsh-our-free-model 包。\n2. 使用 README 中的 profile 安装命令挂载插件，安装后重启应用一次，再检查模型选择器中的 Our Free Model 分组。\n3. 选择一个当前可用模型完成短文本任务，查看设置中的模型卡和用量记录；需要转发时再在设置中开启本地转发。",
-            "guide": {
-              "version": 2,
-              "language": "zh-CN",
-              "kind": "AI 助手 / 智能体",
-              "purpose": "在 dsh 中选择上游提供的模型并查看用量，也可按需开启本机转发供其他工具调用。",
-              "audience": "已经使用 dsh 并希望配置模型渠道的用户",
-              "example": "在 dsh 的 Our Free Model 分组中选择可用模型，根据任务调整思考强度并检查实际输出。",
-              "steps": [
-                "先确认使用的 dsh 宿主及 profile，按 README 安装一节选择官方带 scope 的 @ebony-vinyl/dsh-our-free-model 包。",
-                "使用 README 中的 profile 安装命令挂载插件，安装后重启应用一次，再检查模型选择器中的 Our Free Model 分组。",
-                "选择一个当前可用模型完成短文本任务，查看设置中的模型卡和用量记录；需要转发时再在设置中开启本地转发。"
-              ],
-              "verification": "确认插件成功加载、模型能返回一次完整回答，并检查用量记录；启用转发后再从目标工具核对访问结果。",
-              "evidence": [
-                {
-                  "field": "summary",
-                  "quote": "随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：1132072680（AI技术交流群16）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https:/"
-                },
-                {
-                  "field": "purpose",
-                  "quote": "设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得"
-                },
-                {
-                  "field": "scenarios",
-                  "quote": "64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Mo"
-                },
-                {
-                  "field": "steps",
-                  "quote": "r-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.3\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。"
-                },
-                {
-                  "field": "verification",
-                  "quote": "块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n>"
-                }
-              ],
-              "sourceHash": "0199c94a62448e7c8f1c4cc3f1a35f4a13c1e2cd2b5811e9a1fe106febaeb03d",
-              "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-              "basis": "依据官方简介及 README 逐项整理并核对原文对应关系，附可检查的入门步骤；未实际运行项目，不代表效果已测试。",
-              "curated": true,
-              "review": {
-                "approved": true,
-                "sourceHash": "0199c94a62448e7c8f1c4cc3f1a35f4a13c1e2cd2b5811e9a1fe106febaeb03d",
-                "checkedAt": "2026-11-18T14:32:30.347Z",
-                "method": "source-reading-and-structure-check"
+            "verification": "安装启动后检查是否能正常访问并使用免费模型（如 kimi k3.1pro, deepseek v4.1 flash），确认模型列表和账号管理功能是否生效",
+            "evidence": [
+              {
+                "field": "summary",
+                "quote": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择\n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n"
+              },
+              {
+                "field": "purpose",
+                "quote": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择\n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n"
+              },
+              {
+                "field": "scenarios",
+                "quote": "| 使用场景 | 从哪里开始 |\n| :--- | :--- |\n| 想直接打开应用管理模型 | [桌面版](#桌面安装包)自带运行环境，提供 Windows x64 安装包和 macOS 社区构建 |\n| 想在浏览器管理模型，或给其他工具提供 API | 从源码[启动独立服务](#独立本地服务)，用终端打印的一次性链接打开控制台 |\n| 已在使用 DSH | [安装插件](#装进-dsh)，直接在 DSH 的模型选择器里切换模型 |\n\n匿名免费渠道无需注册或填写 API Key。模型是否可用、用量限制和登录要求取决于所选渠道及本机网络。\n\n## 核心能力\n\n| 你想做的事 | OFM 怎么做 |\n| :--- | :--- |\n\n\n### 通过 DSH 插件市场安装\n\n在 DSH 的 **Discover（发现）→ 设置 → 插件索引** 中添加以下任一地址。\n\n"
+              },
+              {
+                "field": "steps",
+                "quote": "### 桌面安装包\n\n在 [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) 下载 Windows x64 的 `-setup.exe` 或 Apple Silicon 的 `.dmg`。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n"
+              },
+              {
+                "field": "verification",
+                "quote": "`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。"
               }
+            ],
+            "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
+            "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
+            "basis": "依据官方简介和 README 自动整理，并检查中文完整性及原文依据；场景示例不代表实际运行测试。",
+            "curated": true,
+            "review": {
+              "approved": true,
+              "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
+              "checkedAt": "2026-12-22T07:30:20.244Z"
             }
           }
         },
@@ -146716,8 +146674,8 @@
       "windowStart": "2026-11-30T09:47:55.534Z",
       "windowEnd": "2026-12-07T09:47:55.534Z",
       "candidateCount": 1272,
-      "guideReadyCount": 470,
-      "guidePendingCount": 530,
+      "guideReadyCount": 471,
+      "guidePendingCount": 529,
       "coverage": "高星榜收录 Star > 30000 的公开仓库，周榜仍要求 Star > 50000。两榜均排除 Fork 和归档仓库。高星榜最多 1000 项，周榜最多 500 项，不足显示实际数量。原文更新后，已核对的中文导读保留供参考。周热榜只包含可验证七天增长的项目，不代表 GitHub 官方全球 Top500。",
       "weeklyNote": "周增长优先使用最接近七天的真实 Star 快照，允许采集时刻偏差 ±12 小时，并逐项展示实际起止时间；净增下降按 0 展示。缺少合格快照时采用 GitHub 周榜页面的 stars this week。 部分 README 暂不可用，保留原文入口。",
       "items": [
@@ -155896,8 +155854,8 @@
           "forks": 2728,
           "archived": false,
           "fork": false,
-          "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-          "summary": "中文介绍未补齐 · 请查看官方原文",
+          "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+          "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择。",
           "categories": [
             "AI 与智能体"
           ],
@@ -155905,8 +155863,8 @@
             "按官方说明"
           ],
           "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-          "readmeExcerpt": "\n  \n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n  \n  \n  QQ 群：1049452906（OFM技术交流[19]）\n  \n  扫码加入群聊，交流插件使用心得、反馈问题与分享玩法。\n\n\n\n\n> 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 目录\n\n| 开始使用 | 功能 | 开发与社区 |\n| :--- | :--- | :--- |\n| [下载](#下载)[这是什么](#这是什么)[核心能力](#核心能力)[快速开始](#快速开始)[模型从哪里来](#模型从哪里来) | [界面](#界面)[功能详解](docs/features.md)[已知边界](#已知边界)[网络与隐私](#网络与隐私) | [开发与贡献](#开发与贡献)[贡献者](#贡献者)[文档索引](docs/README.md)[许可证](#许可证)[致谢](docs/acknowledgements.md)[Star 趋势](#star-趋势) |\n\n## 下载\n\n\n\n### ⬇️ [**Windows 桌面版 + 插件安装包**](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest)\n\n**插件版与桌面版的最新发行版，含校验和文件**\n\n  \n\n| 产物 | 说明 | 下载 |\n| :--- | :--- | :--- |\n| **Windows 桌面版** | `Our.Free.Model__x64-setup.exe`，自带运行时，装完即用 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **插件安装包** | `dsh-our-free-model-.tgz`，装进已有的 dsh | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **macOS 社区构建** | `Our.Free.Model__aarch64.dmg`，Apple Silicon，未签名 | [查看](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases?q=-macos-unofficial) |\n\n\n\n> 版本号由 shields.io 实时读取最新 Release，**发版后本节无需修改**。macOS 包单独发在 `-macos-unofficial` Release 里，首次启动需放行 Gatekeeper，见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n## 这是什么\n\ndsh-our-free-model 是 DeepSeek Harness（dsh）的一个模型 provider 插件。装上之后，输入框的模型选择器里会多出几组模型，其中免费车道不需要账号、Key 或后台配额。\n\n插件以纯挂载方式运行：不改内核，没有构建步骤，零运行时依赖。模型清单在每次刷新时向上游重新拉取，可用性由本机网络出口实测，插件内不保存静态快照。\n\n除免费车道之外，同一个选择器里还能出现你自己账号的模型、你自己 Key 的模型，以及把它们串起来的降级链。全部十三个设置页、本地网关、用量看板都在插件内，不需要另装服务。\n\n## 核心能力\n\n| 你想做的事 | OFM 怎么做 |\n| :--- | :--- |\n| 不填 Key 直接对话 | 免费车道直连 OpenCode 免密网关，Kilo 免费池走 Kilo 公共网关，两处都不需要账号 |\n| 用已有账号的额度 | 十个账号渠道开箱即用：LobsterAI、Qoder、Qoder 中国版、TRAE、Cline、Loomy、Raccoon、MiniMax Code、ZCode、Gemini |\n| 用自己买的 Key | 聚合渠道内置 77 家提供商，写入 Key 后以 `provider/model` 进入同一份清单 |\n| 控制思考花多少 | 有档位菜单的模型按原值下发 `reasoning_effort`，其余模型走预算阶梯，下发真实 token\n\n### 桌面安装包\n\nWindows 版随 Release 发布。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n宿主限制 `link:` 依赖或 junction 时，用可信源码打出的 tarball 装进 profile：把包放进 `/profiles//vendor/`，在 profile 的 `package.json` dependencies 里指向它，再把 `dsh-our-free-model` 追加到 `dsh.profile.bundles`。\n\n```json\n\"dsh-our-free-model\": \"file:./vendor/dsh-our-free-model-2.9.3.tgz\"\n```\n\n文件名版本跟随仓库 `package.json`，不要换成同名 npm 注册表版本。完整步骤与注意事项见[安装说明](docs/install.md#手工安装本地-tarball)。\n\n\n\n### 安装遇到问题\n\n`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。\n\n",
-          "readmeFetchedAt": "2026-12-04T01:58:25.440Z",
+          "readmeExcerpt": "\n  \n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n  \n  \n  QQ 群：1128964440（OFM技术交流[5群]）\n  \n  扫码加入群聊，交流 OFM 使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 🙏 赞助商\n\n\n\n\n  \n    \n    \n    北辰 API\n  \n\n\n\n感谢 [**北辰 API**](https://beichenapi.com/register?aff=DL49WAC2DQNG) 赞助本项目！北辰 API 是 OFM 官方合作中转站，面向开发者与团队提供稳定、开放、高性价比的多模型 API 聚合服务，支持 Claude、ChatGPT、Grok、Gemini、智谱 GLM、Kimi、DeepSeek 等主流模型，适合在 Codex、Gemini CLI、Claude Code 及其他开发工具中统一配置使用。\n\n🎁 **通过[专属邀请链接](https://beichenapi.com/register?aff=DL49WAC2DQNG)注册，邀请好友可享 10% 返现，同时支持 OFM 免费服务的持续运维。**\n\n\n\n\n\n---\n\n## 目录\n\n| 开始使用 | 功能 | 开发与社区 |\n| :--- | :--- | :--- |\n| [赞助商](#-赞助商)[下载](#下载)[这是什么](#这是什么)[核心能力](#核心能力)[快速开始](#快速开始)[模型从哪里来](#模型从哪里来) | [界面](#界面)[功能详解](docs/features.md)[已知边界](#已知边界)[网络与隐私](#网络与隐私) | [开发与贡献](#开发与贡献)[贡献者](#贡献者)[文档索引](docs/README.md)[许可证](#许可证)[致谢](docs/acknowledgements.md)[Star 趋势](#star-趋势) |\n\n## 下载\n\n\n\n### ⬇️ [**Windows 桌面版 + 插件安装包**](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest)\n\n**插件版与桌面版的最新发行版，含校验和文件**\n\n  \n\n| 产物 | 说明 | 下载 |\n| :--- | :--- | :--- |\n| **Windows 桌面版** | `Our.Free.Model__x64-setup.exe`，自带运行时，装完即用 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **插件安装包** | `dsh-our-free-model-.tgz`，装进已有的 dsh | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **macOS 社区构建** | `Our.Free.Model__aarch64.dmg`，Apple Silicon，未签名 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n\n\n\n> 版本号由 shields.io 实时读取最新 Release，**发版后本节无需修改**。macOS 包与 Windows 安装包、插件包放在同一个 Release 里，首次启动需放行 Gatekeeper，见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n## 这是什么\n\nOFM 可以在本机管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置。桌面版和独立服务都能脱离 DeepSeek Harness（DSH）运行。\n\n| 使用场景 | 从哪里开始 |\n| :--- | :--- |\n| 想直接打开应用管理模型 | [桌面版](#桌面安装包)自带运行环境，提供 Windows x64 安装包和 macOS 社区构建 |\n| 想在浏览器管理模型，或给其他工具提供 API | 从源码[启动独立服务](#独立本地服务)，用终端打印的一次性链接打开控制台 |\n| 已在使用 DSH | [安装插件](#装进-dsh)，直接在 DSH 的模型选择器里切换模型 |\n\n匿名免费渠道无需注册或填写 API Key。模型是否可用、用量限制和登录要求取决于所选渠道及本机网络。\n\n## 核心能力\n\n| 你想做的事 | OFM 怎么做 |\n| :--- | :--- |\n\n\n### 通过 DSH 插件市场安装\n\n在 DSH 的 **Discover（发现）→ 设置 → 插件索引** 中添加以下任一地址。\n\n- Git 源 `git+https://github.com/Ebony-Vinyl/dsh-our-free-model.git?path=market%2Findex.json`\n- JSON 源 `https://cdn.jsdelivr.net/gh/Ebony-Vinyl/dsh-our-free-model@main/market/index.json`\n\n保存后刷新 Discover，搜索 **Our Free Model**，确认包名为 `@ebony-vinyl/dsh-our-free-model`，再点击安装。DSH 默认选择与当前宿主兼容的最高正式版。\n\nnpm 渠道目前可用的版本为 3.1.0，也可以用以下命令安装。\n\n```sh\ndsh plugin add @ebony-vinyl/dsh-our-free-model@3.1.0\n```\n\n\n\n### 桌面安装包\n\n在 [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) 下载 Windows x64 的 `-setup.exe` 或 Apple Silicon 的 `.dmg`。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n宿主限制 `link:` 依赖或 junction 时，用可信源码打出的 tarball 装进 profile：把包放进 `/profiles//vendor/`，在 profile 的 `package.json` dependencies 里指向它，再把 `dsh-our-free-model` 追加到 `dsh.profile.bundles`。\n\n```json\n\"dsh-our-free-model\": \"file:./vendor/dsh-our-free-model-3.1.3.tgz\"\n```\n\n文件名版本跟随仓库 `package.json`，不要换成同名 npm 注册表版本。完整步骤与注意事项见[安装说明](docs/install.md#手工安装本地-tarball)。\n\n\n\n### 安装遇到问题\n\n`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。\n\n",
+          "readmeFetchedAt": "2026-12-19T06:09:12.131Z",
           "language": "JavaScript",
           "license": "NOASSERTION",
           "pushedAt": "2026-12-07T09:09:18Z",
@@ -155923,79 +155881,58 @@
             "model-provider",
             "openai-compatible"
           ],
-          "scenarios": [],
-          "usage": "",
-          "requirements": "中文说明待补齐，使用前请核对官方 README。",
-          "quickStart": "",
-          "editorialStatus": "中文介绍未补齐 · 仅提供官方原文",
-          "publication": {
-            "status": "pending",
-            "reason": "source-review-rejected",
-            "sourceHash": "4cd2958b7f2edd6a0ae95af77d0dfcc0067f1f196d7afac22844449e272696ce",
-            "queuedAt": "2026-11-19T08:45:20.131Z",
-            "attemptedAt": "2026-12-06T08:50:02.763Z",
-            "nextAttemptAt": "2026-12-08T08:50:02.763Z"
-          },
-          "previousGuide": {
-            "id": "ebony-vinyl/dsh-our-free-model",
-            "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-            "readmeExcerpt": "\n  \n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n\n> 你只需在 dsh 里装上这个插件，无需登录、注册、填 API Key 或任何其它操作，\n> 就能用上包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。\n>\n> *All you do is install this plugin in dsh: no login, no sign-up, no API key, nothing\n> else. The frontier models are just there — DeepSeek V4.1 Flash, Kimi K3 and the rest.\n> Free, with no usage cap.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：1132072680（AI技术交流群16）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https://kilo.ai)，均直连、不经任何第三方中转。请求由谁处理、数据发往何处，见「上游是哪些源」与「免责声明」。\n- **清单跟随上游**——模型集合、上下文长度与能力在每次刷新时向上游重新拉取，插件内不保存静态快照。\n- **选择器只广播可用的模型**——上游清单已声明但网关明确拒绝路由的模型（返回 `Model is unavailable`、或 404 找不到该 id）从下拉框移除，仅在设置页保留记录并注明拒因；网关自身故障（5xx）、配额限制（429）、超时与断网不属于对模型的判定，一律保持可达；被地区策略拦截的模型归入 region-limited 分组。整轮探测全部被拒时同样保留，选择器不会为空。\n- **公告中心 + 实时推送**——仓库维护者在仓库中编辑 JSON 并推送后，所有已安装实例最迟在一个轮询周期内收到；正文为白名单约束下的 HTML，支持图文排版；`urgent` 级别触发全屏弹窗；可选系统级通知。\n- **应用内升级**——设置页一键升级：下载 → SHA-256 校验 → 备份 → 原子替换 → 校验回读 → 热重载，任一步失败自动回滚至上一版本。\n- **热重载**——升级与代码变更即时生效，无需重启应用；也可在设置页手动触发，或启用文件监视自动重载。\n- **按响应体形状判定流式响应**——网关在高负载下会以 `application/json` 的 content-type 返回完整的 SSE 帧序列。插件按响应体形状判定，并将已嗅探的字节重新注入流，既不会导致整轮失败，也不会因 header 与实际内容不符而将可用模型判为不可用。\n- **思考强度实际生效**——两类模型两种控制：声明了思考档位的模型（如 DeepSeek V4.1 Flash、GLM 5.3 Flash）给出它自己的档位菜单（Off / Low / High / Max 等），选中值按原值下发到上游 `reasoning_effort`，上游会校验该字段、集合外的取值直接 400；没有档位菜单的模型（MiMo V2.6 等）走预算阶梯——Light / Balanced / Deep 对应输出 token 预算 2 048 / 8 192 / 模型上限，思考不可关闭的模型三档整体翻倍为 4 096 / 16 384 / 模型上限，因为思考与正文共享同一输出额度。两者都逐次调用留痕，设置页每张模型卡均标注档位或该档实际下发的上限（详见「思考强度：档位菜单与预算阶梯」）。\n- **不依赖浏览器界面**——插件仅将 llm 作为硬依赖，在没有 web server 的 composition（如 dsh-tui）中同样完成启动并输出模型；看板模块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得不到本项目审核过的构建，也拿不到本仓库的签名\n> 清单校验与应用内升级。\n>\n> 本仓库自己发布的是带 scope 的 **`@ebony-vinyl/dsh-our-free-model`**，与 Release 的\n> `dsh-our-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.3\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。\n\n**DSHEAC AIO / 桌面端：请先阅读本节**\n\n部分 DSHEAC AIO / 旧版桌面整合包在启动 web 服务之前会执行 profile 闸门，\n限制 profile 中的符号链接或目录 junction。若当前宿主包含该检查，可能报错：\n\n```\nPROFILE_UPGRADE_REQUIRED: offline dependency migration is not yet available\n```\n\n遇到该闸门时，不要使用 `link:` 依赖或 junction；使用应用内插件管理器，\n或下方的本地 tarball 安装。不同宿主的限制以自身日志和安装机制为准。\n\n以真实目录手工安\n\n## 桌面安装包（macOS，社区构建）\n\nDSH 插件本体无需构建、解压即用；**桌面安装包**（Our Free Model 桌面壳）官方目前只发布 Windows 版。macOS 版为社区构建：源码改动见 [PR #421](https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/421)，可逐行审计；预打好的 Apple Silicon（arm64）包以社区 Release 的版本和校验值为准，也可以自己从源码构建（macOS 上执行 `npm --prefix packages/desktop run build`，完整流水线见 `.github/workflows/build-macos.yml`）。\n\n下载后建议先核对校验和（SHA256 见 PR / Release）：\n\n```bash\nshasum -a 256 ~/Downloads/Our.Free.Model__aarch64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Model 的模型卡上标注了每档的\n实际数值，声明档位的模型则标注档位名）。若回答被截断，可切换至更高档，或调高设置中的\n单次输出上限。\n\n**供本机其它工具调用**：设置 → Our Free Model → 本地转发，启用后复制 base URL 并生成 Key。支持：\n\n- GET /v1/models\n- POST /v1/chat/completions（流式与非流式）\n- POST /v1/responses\n- POST /v1/messages（流式与非流式，Anthropic Messages）\n- POST /v1/messages/count_tokens（本地估算，插件不含 tokenizer）\n\n端口被占用时插件不会静默失效：先在同一端口重试数轮（刚关闭的监听、刚删除的\nportproxy 规则通常在数百毫秒内释放），仍被占用则顺延至下一个可用端口，并在设置页标注\n\"请求的 18899 不可用，实际监听 18900\"，落盘的也是该实际端口。Windows 上最常见的占用\n来源是一条 netsh interface portproxy 规则（由 IP Helper 服务承载）：其对 0.0.0.0 的\n监听会导致回环绑定直接返回 EACCES（区别于 EADDRINUSE）。netsh interface portproxy show all 可列出规则，netsh interface portproxy reset 可清除规则。\n\n转发端点为全流式：除 `data:` 帧外，思考期间的静默由周期性写出的 SSE 注释帧\n（以 `:` 开头）填充，客户端的 idle 超时因此不会将\"上游仍在推理\"误判为\"连",
-            "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-            "checkedAt": "2026-11-02T07:38:53.715Z",
-            "readmeFetchedAt": "2026-11-12T08:17:45.578Z",
-            "summary": "为 dsh 宿主接入上游公共模型网关的插件，提供模型选择、思考强度、用量看板及本机兼容接口转发。模型清单和可用性取决于上游服务与本机网络。",
-            "scenarios": [
-              "在 dsh 的 Our Free Model 分组中选择可用模型，根据任务调整思考强度并检查实际输出。",
-              "需要让本机其他工具共用模型入口时，在插件设置中启用本地转发并配置访问参数。"
+          "scenarios": [
+            "想直接打开应用管理模型，使用自带运行环境的 Windows x64 安装包或 macOS 社区构建",
+            "想在浏览器管理模型或给其他工具提供 API，从源码启动独立本地服务并通过终端打印的一次性链接打开控制台",
+            "已在使用 DSH 的用户，通过安装插件直接在 DSH 的模型选择器里切换模型",
+            "需要统一管理多账号、签到、余额和请求报表的用户，利用多账号路由和智能决策模型选择功能"
+          ],
+          "usage": "通过本地网关接入免费模型或使用自己的账号/API Key，管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置，实现模型的统一管理、路由和计费报表。",
+          "requirements": "下载对应操作系统的安装包，macOS 社区构建首次启动需放行 Gatekeeper，具备基本的系统权限以完成安装",
+          "quickStart": "1. 在 Releases 页面下载 Windows x64 的 Our.Free.Model__x64-setup.exe 安装包或 macOS 的 .dmg 文件\n2. 安装完成后首次启动需放行 Gatekeeper（macOS 社区构建），见安装说明放行方法",
+          "editorialStatus": "中文导读 · 原文依据已检查",
+          "guide": {
+            "version": 2,
+            "language": "zh-CN",
+            "kind": "应用软件",
+            "purpose": "通过本地网关接入免费模型或使用自己的账号/API Key，管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置，实现模型的统一管理、路由和计费报表。",
+            "audience": "AI 爱好者、开发者、本地部署用户",
+            "example": "想直接打开应用管理模型，使用自带运行环境的 Windows x64 安装包或 macOS 社区构建",
+            "steps": [
+              "在 Releases 页面下载 Windows x64 的 Our.Free.Model__x64-setup.exe 安装包或 macOS 的 .dmg 文件",
+              "安装完成后首次启动需放行 Gatekeeper（macOS 社区构建），见安装说明放行方法"
             ],
-            "usage": "在 dsh 中选择上游提供的模型并查看用量，也可按需开启本机转发供其他工具调用。",
-            "requirements": "需要兼容的 dsh 宿主和能够访问上游网关的网络。安装渠道、模型限制、数据去向及实际可用性应按仓库和上游说明核对。",
-            "quickStart": "1. 先确认使用的 dsh 宿主及 profile，按 README 安装一节选择官方带 scope 的 @ebony-vinyl/dsh-our-free-model 包。\n2. 使用 README 中的 profile 安装命令挂载插件，安装后重启应用一次，再检查模型选择器中的 Our Free Model 分组。\n3. 选择一个当前可用模型完成短文本任务，查看设置中的模型卡和用量记录；需要转发时再在设置中开启本地转发。",
-            "guide": {
-              "version": 2,
-              "language": "zh-CN",
-              "kind": "AI 助手 / 智能体",
-              "purpose": "在 dsh 中选择上游提供的模型并查看用量，也可按需开启本机转发供其他工具调用。",
-              "audience": "已经使用 dsh 并希望配置模型渠道的用户",
-              "example": "在 dsh 的 Our Free Model 分组中选择可用模型，根据任务调整思考强度并检查实际输出。",
-              "steps": [
-                "先确认使用的 dsh 宿主及 profile，按 README 安装一节选择官方带 scope 的 @ebony-vinyl/dsh-our-free-model 包。",
-                "使用 README 中的 profile 安装命令挂载插件，安装后重启应用一次，再检查模型选择器中的 Our Free Model 分组。",
-                "选择一个当前可用模型完成短文本任务，查看设置中的模型卡和用量记录；需要转发时再在设置中开启本地转发。"
-              ],
-              "verification": "确认插件成功加载、模型能返回一次完整回答，并检查用量记录；启用转发后再从目标工具核对访问结果。",
-              "evidence": [
-                {
-                  "field": "summary",
-                  "quote": "随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：1132072680（AI技术交流群16）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https:/"
-                },
-                {
-                  "field": "purpose",
-                  "quote": "设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得"
-                },
-                {
-                  "field": "scenarios",
-                  "quote": "64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Mo"
-                },
-                {
-                  "field": "steps",
-                  "quote": "r-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.3\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。"
-                },
-                {
-                  "field": "verification",
-                  "quote": "块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n>"
-                }
-              ],
-              "sourceHash": "0199c94a62448e7c8f1c4cc3f1a35f4a13c1e2cd2b5811e9a1fe106febaeb03d",
-              "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-              "basis": "依据官方简介及 README 逐项整理并核对原文对应关系，附可检查的入门步骤；未实际运行项目，不代表效果已测试。",
-              "curated": true,
-              "review": {
-                "approved": true,
-                "sourceHash": "0199c94a62448e7c8f1c4cc3f1a35f4a13c1e2cd2b5811e9a1fe106febaeb03d",
-                "checkedAt": "2026-11-18T14:32:30.347Z",
-                "method": "source-reading-and-structure-check"
+            "verification": "安装启动后检查是否能正常访问并使用免费模型（如 kimi k3.1pro, deepseek v4.1 flash），确认模型列表和账号管理功能是否生效",
+            "evidence": [
+              {
+                "field": "summary",
+                "quote": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择\n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n"
+              },
+              {
+                "field": "purpose",
+                "quote": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择\n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n"
+              },
+              {
+                "field": "scenarios",
+                "quote": "| 使用场景 | 从哪里开始 |\n| :--- | :--- |\n| 想直接打开应用管理模型 | [桌面版](#桌面安装包)自带运行环境，提供 Windows x64 安装包和 macOS 社区构建 |\n| 想在浏览器管理模型，或给其他工具提供 API | 从源码[启动独立服务](#独立本地服务)，用终端打印的一次性链接打开控制台 |\n| 已在使用 DSH | [安装插件](#装进-dsh)，直接在 DSH 的模型选择器里切换模型 |\n\n匿名免费渠道无需注册或填写 API Key。模型是否可用、用量限制和登录要求取决于所选渠道及本机网络。\n\n## 核心能力\n\n| 你想做的事 | OFM 怎么做 |\n| :--- | :--- |\n\n\n### 通过 DSH 插件市场安装\n\n在 DSH 的 **Discover（发现）→ 设置 → 插件索引** 中添加以下任一地址。\n\n"
+              },
+              {
+                "field": "steps",
+                "quote": "### 桌面安装包\n\n在 [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) 下载 Windows x64 的 `-setup.exe` 或 Apple Silicon 的 `.dmg`。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n"
+              },
+              {
+                "field": "verification",
+                "quote": "`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。"
               }
+            ],
+            "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
+            "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
+            "basis": "依据官方简介和 README 自动整理，并检查中文完整性及原文依据；场景示例不代表实际运行测试。",
+            "curated": true,
+            "review": {
+              "approved": true,
+              "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
+              "checkedAt": "2026-12-22T07:30:20.244Z"
             }
           }
         },
@@ -219501,8 +219438,8 @@
       "windowStart": "2026-11-23T09:50:02.113Z",
       "windowEnd": "2026-11-30T09:50:02.113Z",
       "candidateCount": 1034,
-      "guideReadyCount": 495,
-      "guidePendingCount": 506,
+      "guideReadyCount": 496,
+      "guidePendingCount": 505,
       "coverage": "高星榜按 12 月 4 日采集的 GitHub 累计 Star 排序，严格超过 3 万，最多 1000 项。周榜沿用本期七天周增长快照，要求累计 Star 严格超过 5 万，最多 500 项。两个榜单均排除归档仓库和 Fork。",
       "weeklyNote": "周增长优先使用最接近七天的真实 Star 快照，允许采集时刻偏差 ±12 小时，并逐项展示实际起止时间；净增下降按 0 展示。缺少合格快照时采用 GitHub 周榜页面的 stars this week。 部分 README 暂不可用，保留原文入口。",
       "items": [
@@ -219739,8 +219676,8 @@
           "forks": 2587,
           "archived": false,
           "fork": false,
-          "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-          "summary": "中文介绍未补齐 · 请查看官方原文",
+          "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+          "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择。",
           "categories": [
             "AI 与智能体"
           ],
@@ -219748,8 +219685,8 @@
             "按官方说明"
           ],
           "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-          "readmeExcerpt": "\n  \n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n\n> 在 dsh 里装上插件即可使用免费车道，无需登录、注册或填写 API Key。\n>\n> *Install the plugin in dsh to use the free lane without signing in, creating an\n> account, or entering an API key.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：974582805（OFM技术交流[2群]）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https://kilo.ai)，均直连、不经任何第三方中转。请求由谁处理、数据发往何处，见「上游是哪些源」与「免责声明」。\n- **清单跟随上游**——模型集合、上下文长度与能力在每次刷新时向上游重新拉取，插件内不保存静态快照。\n- **选择器只广播可用的模型**——上游清单已声明但网关明确拒绝路由的模型（返回 `Model is unavailable`、或 404 找不到该 id）从下拉框移除，仅在设置页保留记录并注明拒因；网关自身故障（5xx）、配额限制（429）、超时与断网不属于对模型的判定，一律保持可达；被地区策略拦截的模型归入 region-limited 分组。整轮探测全部被拒时同样保留，选择器不会为空。\n- **公告中心 + 实时推送**——仓库维护者在仓库中编辑 JSON 并推送后，所有已安装实例最迟在一个轮询周期内收到；正文为白名单约束下的 HTML，支持图文排版；`urgent` 级别触发全屏弹窗；可选系统级通知。\n- **应用内升级**——设置页一键升级：下载 → SHA-256 校验 → 备份 → 原子替换 → 校验回读 → 热重载，任一步失败自动回滚至上一版本。\n- **热重载**——升级与代码变更即时生效，无需重启应用；也可在设置页手动触发，或启用文件监视自动重载。\n- **按响应体形状判定流式响应**——网关在高负载下会以 `application/json` 的 content-type 返回完整的 SSE 帧序列。插件按响应体形状判定，并将已嗅探的字节重新注入流，既不会导致整轮失败，也不会因 header 与实际内容不符而将可用模型判为不可用。\n- **思考强度实际生效**——两类模型两种控制：声明了思考档位的模型（如 DeepSeek V4.1 Flash、GLM 5.3 Flash）给出它自己的档位菜单（Off / Low / High / Max 等），选中值按原值下发到上游 `reasoning_effort`，上游会校验该字段、集合外的取值直接 400；没有档位菜单的模型（MiMo V2.6 等）走预算阶梯——Light / Balanced / Deep 对应输出 token 预算 2 048 / 8 192 / 模型上限，思考不可关闭的模型三档整体翻倍为 4 096 / 16 384 / 模型上限，因为思考与正文共享同一输出额度。两者都逐次调用留痕，设置页每张模型卡均标注档位或该档实际下发的上限（详见「思考强度：档位菜单与预算阶梯」）。\n- **不依赖浏览器界面**——插件仅将 llm 作为硬依赖，在没有 web server 的 composition（如 dsh-tui）中同样完成启动并输出模型；看板模块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `reasoning_content` 会随工具后续请求保留，包括显式空字符串；缺失字段不会被补造。\n- **EAC 渠道**由项目维护者提供。使用兼容宿主时，登录 GitHub 并给本仓库点 Star 即可解锁，无需付费。模型以 EAC 前缀显示，凭据加密保存。详见「EAC 渠道」。\n-\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得不到本项目审核过的构建，也拿不到本仓库的签名\n> 清单校验与应用内升级。\n>\n> 本仓库自己发布的是带 scope 的 **`@ebony-vinyl/dsh-our-free-model`**，与 Release 的\n> `dsh-our-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.9.1\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。\n\n**DSHEAC AIO / 桌面端：请先阅读本节**\n\n部分 DSHEAC AIO / 旧版桌面整合包在启动 web 服务之前会执行 profile 闸门，\n限制 profile 中的符号链接或目录 junction。若当前宿主包含该检查，可能报错：\n\n```\nPROFILE_UPGRADE_REQUIRED: offline dependency migration is not yet available\n```\n\n遇到该闸门时，不要使用 `link:` 依赖或 junction；使用应用内插件管理器，\n或下方的本地 tarball 安装。不同宿主的限制以自身日志和安装机制为准。\n\n以真实目录手工安\n\n## 桌面安装包（macOS，社区构建）\n\nDSH 插件本体无需构建、解压即用；**桌面安装包**（Our Free Model 桌面壳）官方目前只发布 Windows 版。macOS 版为社区构建：源码改动见 [PR #421](https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/421)，可逐行审计；预打好的 Apple Silicon（arm64）包以社区 Release 的版本和校验值为准，也可以自己从源码构建（macOS 上执行 `npm --prefix packages/desktop run build`，完整流水线见 `.github/workflows/build-macos.yml`）。\n\n下载后建议先核对校验和（SHA256 见 PR / Release）：\n\n```bash\nshasum -a 256 ~/Downloads/Our.Free.Model__aarch64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Model 的模型卡上标注了每档的\n实际数值，声明档位的模型则标注档位名）。若回答被截断，可切换至更高档，或调高设置中的\n单次输出上限。\n\n**供本机其它工具调用**：设置 → Our Free Model → 本地转发，启用后复制 base URL 并生成 Key。支持：\n\n- GET /v1/models\n- POST /v1/chat/completions（流式与非流式）\n- POST /v1/responses\n- POST /v1/messages（流式与非流式，Anthropic Messages）\n- POST /v1/messages/count_tokens（本地估算，插件不含 tokenizer）\n\n端口被占用时插件不会静默失效：先在同一端口重试数轮（刚关闭的监听、刚删除的\nportproxy 规则通常在数百毫秒内释放），仍被占用则顺延至下一个可用端口，并在设置页标注\n\"请求的 18899 不可用，实际监听 18900\"，落盘的也是该实际端口。Windows 上最常见的占用\n来源是一条 netsh interface portproxy 规则（由 IP Helper 服务承载）：其对 0.0.0.0 的\n监听会导致回环绑定直接返回 EACCES（区别于 EADDRINUSE）。netsh interface portproxy show all 可列出规则，netsh interface portproxy reset 可清除规则。\n\n转发端点为全流式：除 `data:` 帧外，思考期间的静默由周期性写出的 SSE 注释帧\n（以 `:` 开头）填充，客户端的 idle 超时因此不会将\"上游仍在推理\"误判为\"连",
-          "readmeFetchedAt": "2026-11-26T09:29:49.993Z",
+          "readmeExcerpt": "\n  \n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n  \n  \n  QQ 群：1128964440（OFM技术交流[5群]）\n  \n  扫码加入群聊，交流 OFM 使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 🙏 赞助商\n\n\n\n\n  \n    \n    \n    北辰 API\n  \n\n\n\n感谢 [**北辰 API**](https://beichenapi.com/register?aff=DL49WAC2DQNG) 赞助本项目！北辰 API 是 OFM 官方合作中转站，面向开发者与团队提供稳定、开放、高性价比的多模型 API 聚合服务，支持 Claude、ChatGPT、Grok、Gemini、智谱 GLM、Kimi、DeepSeek 等主流模型，适合在 Codex、Gemini CLI、Claude Code 及其他开发工具中统一配置使用。\n\n🎁 **通过[专属邀请链接](https://beichenapi.com/register?aff=DL49WAC2DQNG)注册，邀请好友可享 10% 返现，同时支持 OFM 免费服务的持续运维。**\n\n\n\n\n\n---\n\n## 目录\n\n| 开始使用 | 功能 | 开发与社区 |\n| :--- | :--- | :--- |\n| [赞助商](#-赞助商)[下载](#下载)[这是什么](#这是什么)[核心能力](#核心能力)[快速开始](#快速开始)[模型从哪里来](#模型从哪里来) | [界面](#界面)[功能详解](docs/features.md)[已知边界](#已知边界)[网络与隐私](#网络与隐私) | [开发与贡献](#开发与贡献)[贡献者](#贡献者)[文档索引](docs/README.md)[许可证](#许可证)[致谢](docs/acknowledgements.md)[Star 趋势](#star-趋势) |\n\n## 下载\n\n\n\n### ⬇️ [**Windows 桌面版 + 插件安装包**](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest)\n\n**插件版与桌面版的最新发行版，含校验和文件**\n\n  \n\n| 产物 | 说明 | 下载 |\n| :--- | :--- | :--- |\n| **Windows 桌面版** | `Our.Free.Model__x64-setup.exe`，自带运行时，装完即用 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **插件安装包** | `dsh-our-free-model-.tgz`，装进已有的 dsh | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **macOS 社区构建** | `Our.Free.Model__aarch64.dmg`，Apple Silicon，未签名 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n\n\n\n> 版本号由 shields.io 实时读取最新 Release，**发版后本节无需修改**。macOS 包与 Windows 安装包、插件包放在同一个 Release 里，首次启动需放行 Gatekeeper，见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n## 这是什么\n\nOFM 可以在本机管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置。桌面版和独立服务都能脱离 DeepSeek Harness（DSH）运行。\n\n| 使用场景 | 从哪里开始 |\n| :--- | :--- |\n| 想直接打开应用管理模型 | [桌面版](#桌面安装包)自带运行环境，提供 Windows x64 安装包和 macOS 社区构建 |\n| 想在浏览器管理模型，或给其他工具提供 API | 从源码[启动独立服务](#独立本地服务)，用终端打印的一次性链接打开控制台 |\n| 已在使用 DSH | [安装插件](#装进-dsh)，直接在 DSH 的模型选择器里切换模型 |\n\n匿名免费渠道无需注册或填写 API Key。模型是否可用、用量限制和登录要求取决于所选渠道及本机网络。\n\n## 核心能力\n\n| 你想做的事 | OFM 怎么做 |\n| :--- | :--- |\n\n\n### 通过 DSH 插件市场安装\n\n在 DSH 的 **Discover（发现）→ 设置 → 插件索引** 中添加以下任一地址。\n\n- Git 源 `git+https://github.com/Ebony-Vinyl/dsh-our-free-model.git?path=market%2Findex.json`\n- JSON 源 `https://cdn.jsdelivr.net/gh/Ebony-Vinyl/dsh-our-free-model@main/market/index.json`\n\n保存后刷新 Discover，搜索 **Our Free Model**，确认包名为 `@ebony-vinyl/dsh-our-free-model`，再点击安装。DSH 默认选择与当前宿主兼容的最高正式版。\n\nnpm 渠道目前可用的版本为 3.1.0，也可以用以下命令安装。\n\n```sh\ndsh plugin add @ebony-vinyl/dsh-our-free-model@3.1.0\n```\n\n\n\n### 桌面安装包\n\n在 [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) 下载 Windows x64 的 `-setup.exe` 或 Apple Silicon 的 `.dmg`。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n宿主限制 `link:` 依赖或 junction 时，用可信源码打出的 tarball 装进 profile：把包放进 `/profiles//vendor/`，在 profile 的 `package.json` dependencies 里指向它，再把 `dsh-our-free-model` 追加到 `dsh.profile.bundles`。\n\n```json\n\"dsh-our-free-model\": \"file:./vendor/dsh-our-free-model-3.1.3.tgz\"\n```\n\n文件名版本跟随仓库 `package.json`，不要换成同名 npm 注册表版本。完整步骤与注意事项见[安装说明](docs/install.md#手工安装本地-tarball)。\n\n\n\n### 安装遇到问题\n\n`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。\n\n",
+          "readmeFetchedAt": "2026-12-19T06:09:12.131Z",
           "language": "JavaScript",
           "license": "NOASSERTION",
           "pushedAt": "2026-11-30T08:02:53Z",
@@ -219766,79 +219703,58 @@
             "model-provider",
             "openai-compatible"
           ],
-          "scenarios": [],
-          "usage": "",
-          "requirements": "中文说明待补齐，使用前请核对官方 README。",
-          "quickStart": "",
-          "editorialStatus": "中文介绍未补齐 · 仅提供官方原文",
-          "publication": {
-            "status": "pending",
-            "reason": "guide-validation-failed",
-            "sourceHash": "c2a61347d88c0150717f12f511853b072ef7fca5d79b87eec0a18ed40a16d057",
-            "queuedAt": "2026-11-19T08:45:20.131Z",
-            "attemptedAt": "2026-11-30T09:50:02.113Z",
-            "nextAttemptAt": "2026-12-02T09:50:02.113Z"
-          },
-          "previousGuide": {
-            "id": "ebony-vinyl/dsh-our-free-model",
-            "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-            "readmeExcerpt": "\n  \n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n\n> 你只需在 dsh 里装上这个插件，无需登录、注册、填 API Key 或任何其它操作，\n> 就能用上包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。\n>\n> *All you do is install this plugin in dsh: no login, no sign-up, no API key, nothing\n> else. The frontier models are just there — DeepSeek V4.1 Flash, Kimi K3 and the rest.\n> Free, with no usage cap.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：1132072680（AI技术交流群16）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https://kilo.ai)，均直连、不经任何第三方中转。请求由谁处理、数据发往何处，见「上游是哪些源」与「免责声明」。\n- **清单跟随上游**——模型集合、上下文长度与能力在每次刷新时向上游重新拉取，插件内不保存静态快照。\n- **选择器只广播可用的模型**——上游清单已声明但网关明确拒绝路由的模型（返回 `Model is unavailable`、或 404 找不到该 id）从下拉框移除，仅在设置页保留记录并注明拒因；网关自身故障（5xx）、配额限制（429）、超时与断网不属于对模型的判定，一律保持可达；被地区策略拦截的模型归入 region-limited 分组。整轮探测全部被拒时同样保留，选择器不会为空。\n- **公告中心 + 实时推送**——仓库维护者在仓库中编辑 JSON 并推送后，所有已安装实例最迟在一个轮询周期内收到；正文为白名单约束下的 HTML，支持图文排版；`urgent` 级别触发全屏弹窗；可选系统级通知。\n- **应用内升级**——设置页一键升级：下载 → SHA-256 校验 → 备份 → 原子替换 → 校验回读 → 热重载，任一步失败自动回滚至上一版本。\n- **热重载**——升级与代码变更即时生效，无需重启应用；也可在设置页手动触发，或启用文件监视自动重载。\n- **按响应体形状判定流式响应**——网关在高负载下会以 `application/json` 的 content-type 返回完整的 SSE 帧序列。插件按响应体形状判定，并将已嗅探的字节重新注入流，既不会导致整轮失败，也不会因 header 与实际内容不符而将可用模型判为不可用。\n- **思考强度实际生效**——两类模型两种控制：声明了思考档位的模型（如 DeepSeek V4.1 Flash、GLM 5.3 Flash）给出它自己的档位菜单（Off / Low / High / Max 等），选中值按原值下发到上游 `reasoning_effort`，上游会校验该字段、集合外的取值直接 400；没有档位菜单的模型（MiMo V2.6 等）走预算阶梯——Light / Balanced / Deep 对应输出 token 预算 2 048 / 8 192 / 模型上限，思考不可关闭的模型三档整体翻倍为 4 096 / 16 384 / 模型上限，因为思考与正文共享同一输出额度。两者都逐次调用留痕，设置页每张模型卡均标注档位或该档实际下发的上限（详见「思考强度：档位菜单与预算阶梯」）。\n- **不依赖浏览器界面**——插件仅将 llm 作为硬依赖，在没有 web server 的 composition（如 dsh-tui）中同样完成启动并输出模型；看板模块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得不到本项目审核过的构建，也拿不到本仓库的签名\n> 清单校验与应用内升级。\n>\n> 本仓库自己发布的是带 scope 的 **`@ebony-vinyl/dsh-our-free-model`**，与 Release 的\n> `dsh-our-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.3\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。\n\n**DSHEAC AIO / 桌面端：请先阅读本节**\n\n部分 DSHEAC AIO / 旧版桌面整合包在启动 web 服务之前会执行 profile 闸门，\n限制 profile 中的符号链接或目录 junction。若当前宿主包含该检查，可能报错：\n\n```\nPROFILE_UPGRADE_REQUIRED: offline dependency migration is not yet available\n```\n\n遇到该闸门时，不要使用 `link:` 依赖或 junction；使用应用内插件管理器，\n或下方的本地 tarball 安装。不同宿主的限制以自身日志和安装机制为准。\n\n以真实目录手工安\n\n## 桌面安装包（macOS，社区构建）\n\nDSH 插件本体无需构建、解压即用；**桌面安装包**（Our Free Model 桌面壳）官方目前只发布 Windows 版。macOS 版为社区构建：源码改动见 [PR #421](https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/421)，可逐行审计；预打好的 Apple Silicon（arm64）包以社区 Release 的版本和校验值为准，也可以自己从源码构建（macOS 上执行 `npm --prefix packages/desktop run build`，完整流水线见 `.github/workflows/build-macos.yml`）。\n\n下载后建议先核对校验和（SHA256 见 PR / Release）：\n\n```bash\nshasum -a 256 ~/Downloads/Our.Free.Model__aarch64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Model 的模型卡上标注了每档的\n实际数值，声明档位的模型则标注档位名）。若回答被截断，可切换至更高档，或调高设置中的\n单次输出上限。\n\n**供本机其它工具调用**：设置 → Our Free Model → 本地转发，启用后复制 base URL 并生成 Key。支持：\n\n- GET /v1/models\n- POST /v1/chat/completions（流式与非流式）\n- POST /v1/responses\n- POST /v1/messages（流式与非流式，Anthropic Messages）\n- POST /v1/messages/count_tokens（本地估算，插件不含 tokenizer）\n\n端口被占用时插件不会静默失效：先在同一端口重试数轮（刚关闭的监听、刚删除的\nportproxy 规则通常在数百毫秒内释放），仍被占用则顺延至下一个可用端口，并在设置页标注\n\"请求的 18899 不可用，实际监听 18900\"，落盘的也是该实际端口。Windows 上最常见的占用\n来源是一条 netsh interface portproxy 规则（由 IP Helper 服务承载）：其对 0.0.0.0 的\n监听会导致回环绑定直接返回 EACCES（区别于 EADDRINUSE）。netsh interface portproxy show all 可列出规则，netsh interface portproxy reset 可清除规则。\n\n转发端点为全流式：除 `data:` 帧外，思考期间的静默由周期性写出的 SSE 注释帧\n（以 `:` 开头）填充，客户端的 idle 超时因此不会将\"上游仍在推理\"误判为\"连",
-            "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-            "checkedAt": "2026-11-02T07:38:53.715Z",
-            "readmeFetchedAt": "2026-11-12T08:17:45.578Z",
-            "summary": "为 dsh 宿主接入上游公共模型网关的插件，提供模型选择、思考强度、用量看板及本机兼容接口转发。模型清单和可用性取决于上游服务与本机网络。",
-            "scenarios": [
-              "在 dsh 的 Our Free Model 分组中选择可用模型，根据任务调整思考强度并检查实际输出。",
-              "需要让本机其他工具共用模型入口时，在插件设置中启用本地转发并配置访问参数。"
+          "scenarios": [
+            "想直接打开应用管理模型，使用自带运行环境的 Windows x64 安装包或 macOS 社区构建",
+            "想在浏览器管理模型或给其他工具提供 API，从源码启动独立本地服务并通过终端打印的一次性链接打开控制台",
+            "已在使用 DSH 的用户，通过安装插件直接在 DSH 的模型选择器里切换模型",
+            "需要统一管理多账号、签到、余额和请求报表的用户，利用多账号路由和智能决策模型选择功能"
+          ],
+          "usage": "通过本地网关接入免费模型或使用自己的账号/API Key，管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置，实现模型的统一管理、路由和计费报表。",
+          "requirements": "下载对应操作系统的安装包，macOS 社区构建首次启动需放行 Gatekeeper，具备基本的系统权限以完成安装",
+          "quickStart": "1. 在 Releases 页面下载 Windows x64 的 Our.Free.Model__x64-setup.exe 安装包或 macOS 的 .dmg 文件\n2. 安装完成后首次启动需放行 Gatekeeper（macOS 社区构建），见安装说明放行方法",
+          "editorialStatus": "中文导读 · 原文依据已检查",
+          "guide": {
+            "version": 2,
+            "language": "zh-CN",
+            "kind": "应用软件",
+            "purpose": "通过本地网关接入免费模型或使用自己的账号/API Key，管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置，实现模型的统一管理、路由和计费报表。",
+            "audience": "AI 爱好者、开发者、本地部署用户",
+            "example": "想直接打开应用管理模型，使用自带运行环境的 Windows x64 安装包或 macOS 社区构建",
+            "steps": [
+              "在 Releases 页面下载 Windows x64 的 Our.Free.Model__x64-setup.exe 安装包或 macOS 的 .dmg 文件",
+              "安装完成后首次启动需放行 Gatekeeper（macOS 社区构建），见安装说明放行方法"
             ],
-            "usage": "在 dsh 中选择上游提供的模型并查看用量，也可按需开启本机转发供其他工具调用。",
-            "requirements": "需要兼容的 dsh 宿主和能够访问上游网关的网络。安装渠道、模型限制、数据去向及实际可用性应按仓库和上游说明核对。",
-            "quickStart": "1. 先确认使用的 dsh 宿主及 profile，按 README 安装一节选择官方带 scope 的 @ebony-vinyl/dsh-our-free-model 包。\n2. 使用 README 中的 profile 安装命令挂载插件，安装后重启应用一次，再检查模型选择器中的 Our Free Model 分组。\n3. 选择一个当前可用模型完成短文本任务，查看设置中的模型卡和用量记录；需要转发时再在设置中开启本地转发。",
-            "guide": {
-              "version": 2,
-              "language": "zh-CN",
-              "kind": "AI 助手 / 智能体",
-              "purpose": "在 dsh 中选择上游提供的模型并查看用量，也可按需开启本机转发供其他工具调用。",
-              "audience": "已经使用 dsh 并希望配置模型渠道的用户",
-              "example": "在 dsh 的 Our Free Model 分组中选择可用模型，根据任务调整思考强度并检查实际输出。",
-              "steps": [
-                "先确认使用的 dsh 宿主及 profile，按 README 安装一节选择官方带 scope 的 @ebony-vinyl/dsh-our-free-model 包。",
-                "使用 README 中的 profile 安装命令挂载插件，安装后重启应用一次，再检查模型选择器中的 Our Free Model 分组。",
-                "选择一个当前可用模型完成短文本任务，查看设置中的模型卡和用量记录；需要转发时再在设置中开启本地转发。"
-              ],
-              "verification": "确认插件成功加载、模型能返回一次完整回答，并检查用量记录；启用转发后再从目标工具核对访问结果。",
-              "evidence": [
-                {
-                  "field": "summary",
-                  "quote": "随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：1132072680（AI技术交流群16）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https:/"
-                },
-                {
-                  "field": "purpose",
-                  "quote": "设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得"
-                },
-                {
-                  "field": "scenarios",
-                  "quote": "64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Mo"
-                },
-                {
-                  "field": "steps",
-                  "quote": "r-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.3\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。"
-                },
-                {
-                  "field": "verification",
-                  "quote": "块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n>"
-                }
-              ],
-              "sourceHash": "0199c94a62448e7c8f1c4cc3f1a35f4a13c1e2cd2b5811e9a1fe106febaeb03d",
-              "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-              "basis": "依据官方简介及 README 逐项整理并核对原文对应关系，附可检查的入门步骤；未实际运行项目，不代表效果已测试。",
-              "curated": true,
-              "review": {
-                "approved": true,
-                "sourceHash": "0199c94a62448e7c8f1c4cc3f1a35f4a13c1e2cd2b5811e9a1fe106febaeb03d",
-                "checkedAt": "2026-11-18T14:32:30.347Z",
-                "method": "source-reading-and-structure-check"
+            "verification": "安装启动后检查是否能正常访问并使用免费模型（如 kimi k3.1pro, deepseek v4.1 flash），确认模型列表和账号管理功能是否生效",
+            "evidence": [
+              {
+                "field": "summary",
+                "quote": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择\n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n"
+              },
+              {
+                "field": "purpose",
+                "quote": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择\n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n"
+              },
+              {
+                "field": "scenarios",
+                "quote": "| 使用场景 | 从哪里开始 |\n| :--- | :--- |\n| 想直接打开应用管理模型 | [桌面版](#桌面安装包)自带运行环境，提供 Windows x64 安装包和 macOS 社区构建 |\n| 想在浏览器管理模型，或给其他工具提供 API | 从源码[启动独立服务](#独立本地服务)，用终端打印的一次性链接打开控制台 |\n| 已在使用 DSH | [安装插件](#装进-dsh)，直接在 DSH 的模型选择器里切换模型 |\n\n匿名免费渠道无需注册或填写 API Key。模型是否可用、用量限制和登录要求取决于所选渠道及本机网络。\n\n## 核心能力\n\n| 你想做的事 | OFM 怎么做 |\n| :--- | :--- |\n\n\n### 通过 DSH 插件市场安装\n\n在 DSH 的 **Discover（发现）→ 设置 → 插件索引** 中添加以下任一地址。\n\n"
+              },
+              {
+                "field": "steps",
+                "quote": "### 桌面安装包\n\n在 [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) 下载 Windows x64 的 `-setup.exe` 或 Apple Silicon 的 `.dmg`。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n"
+              },
+              {
+                "field": "verification",
+                "quote": "`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。"
               }
+            ],
+            "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
+            "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
+            "basis": "依据官方简介和 README 自动整理，并检查中文完整性及原文依据；场景示例不代表实际运行测试。",
+            "curated": true,
+            "review": {
+              "approved": true,
+              "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
+              "checkedAt": "2026-12-22T07:30:20.244Z"
             }
           }
         },
@@ -291917,8 +291833,8 @@
       "windowStart": "2026-11-16T08:58:55.988Z",
       "windowEnd": "2026-11-23T08:58:55.988Z",
       "candidateCount": 531,
-      "guideReadyCount": 502,
-      "guidePendingCount": 29,
+      "guideReadyCount": 503,
+      "guidePendingCount": 28,
       "coverage": "累计 Star 严格超过 5 万，排除 Fork 和归档仓库。高星榜最多 1000 项，本周热门最多 500 项，不足按实际数量显示。高星扩展采用本期已采集的官方 Star 快照。",
       "weeklyNote": "周增长优先使用最接近七天的真实 Star 快照，允许采集时刻偏差 ±12 小时，并逐项展示实际起止时间；净增下降按 0 展示。缺少合格快照时采用 GitHub 周榜页面的 stars this week。 部分 README 暂不可用，保留原文入口。",
       "items": [
@@ -303390,8 +303306,8 @@
           "forks": 2369,
           "archived": false,
           "fork": false,
-          "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-          "summary": "中文介绍未补齐 · 请查看官方原文",
+          "description": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择",
+          "summary": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择。",
           "categories": [
             "AI 与智能体"
           ],
@@ -303399,8 +303315,8 @@
             "按官方说明"
           ],
           "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-          "readmeExcerpt": "\n  \n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n\n> 你只需在 dsh 里装上这个插件，无需登录、注册、填 API Key 或任何其它操作，\n> 就能用上包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。\n>\n> *All you do is install this plugin in dsh: no login, no sign-up, no API key, nothing\n> else. The frontier models are just there — DeepSeek V4.1 Flash, Kimi K3 and the rest.\n> Free, with no usage cap.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：891170115（OFM技术交流[17群]）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https://kilo.ai)，均直连、不经任何第三方中转。请求由谁处理、数据发往何处，见「上游是哪些源」与「免责声明」。\n- **清单跟随上游**——模型集合、上下文长度与能力在每次刷新时向上游重新拉取，插件内不保存静态快照。\n- **选择器只广播可用的模型**——上游清单已声明但网关明确拒绝路由的模型（返回 `Model is unavailable`、或 404 找不到该 id）从下拉框移除，仅在设置页保留记录并注明拒因；网关自身故障（5xx）、配额限制（429）、超时与断网不属于对模型的判定，一律保持可达；被地区策略拦截的模型归入 region-limited 分组。整轮探测全部被拒时同样保留，选择器不会为空。\n- **公告中心 + 实时推送**——仓库维护者在仓库中编辑 JSON 并推送后，所有已安装实例最迟在一个轮询周期内收到；正文为白名单约束下的 HTML，支持图文排版；`urgent` 级别触发全屏弹窗；可选系统级通知。\n- **应用内升级**——设置页一键升级：下载 → SHA-256 校验 → 备份 → 原子替换 → 校验回读 → 热重载，任一步失败自动回滚至上一版本。\n- **热重载**——升级与代码变更即时生效，无需重启应用；也可在设置页手动触发，或启用文件监视自动重载。\n- **按响应体形状判定流式响应**——网关在高负载下会以 `application/json` 的 content-type 返回完整的 SSE 帧序列。插件按响应体形状判定，并将已嗅探的字节重新注入流，既不会导致整轮失败，也不会因 header 与实际内容不符而将可用模型判为不可用。\n- **思考强度实际生效**——两类模型两种控制：声明了思考档位的模型（如 DeepSeek V4.1 Flash、GLM 5.3 Flash）给出它自己的档位菜单（Off / Low / High / Max 等），选中值按原值下发到上游 `reasoning_effort`，上游会校验该字段、集合外的取值直接 400；没有档位菜单的模型（MiMo V2.6 等）走预算阶梯——Light / Balanced / Deep 对应输出 token 预算 2 048 / 8 192 / 模型上限，思考不可关闭的模型三档整体翻倍为 4 096 / 16 384 / 模型上限，因为思考与正文共享同一输出额度。两者都逐次调用留痕，设置页每张模型卡均标注档位或该档实际下发的上限（详见「思考强度：档位菜单与预算阶梯」）。\n- **不依赖浏览器界面**——插件仅将 llm 作为硬依赖，在没有 web server 的 composition（如 dsh-tui）中同样完成启动并输出模型；看板模块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得不到本项目审核过的构建，也拿不到本仓库的签名\n> 清单校验与应用内升级。\n>\n> 本仓库自己发布的是带 scope 的 **`@ebony-vinyl/dsh-our-free-model`**，与 Release 的\n> `dsh-our-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.6\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。\n\n**DSHEAC AIO / 桌面端：请先阅读本节**\n\n部分 DSHEAC AIO / 旧版桌面整合包在启动 web 服务之前会执行 profile 闸门，\n限制 profile 中的符号链接或目录 junction。若当前宿主包含该检查，可能报错：\n\n```\nPROFILE_UPGRADE_REQUIRED: offline dependency migration is not yet available\n```\n\n遇到该闸门时，不要使用 `link:` 依赖或 junction；使用应用内插件管理器，\n或下方的本地 tarball 安装。不同宿主的限制以自身日志和安装机制为准。\n\n以真实目录手工安\n\n## 桌面安装包（macOS，社区构建）\n\nDSH 插件本体无需构建、解压即用；**桌面安装包**（Our Free Model 桌面壳）官方目前只发布 Windows 版。macOS 版为社区构建：源码改动见 [PR #421](https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/421)，可逐行审计；预打好的 Apple Silicon（arm64）包以社区 Release 的版本和校验值为准，也可以自己从源码构建（macOS 上执行 `npm --prefix packages/desktop run build`，完整流水线见 `.github/workflows/build-macos.yml`）。\n\n下载后建议先核对校验和（SHA256 见 PR / Release）：\n\n```bash\nshasum -a 256 ~/Downloads/Our.Free.Model__aarch64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Model 的模型卡上标注了每档的\n实际数值，声明档位的模型则标注档位名）。若回答被截断，可切换至更高档，或调高设置中的\n单次输出上限。\n\n**供本机其它工具调用**：设置 → Our Free Model → 本地转发，启用后复制 base URL 并生成 Key。支持：\n\n- GET /v1/models\n- POST /v1/chat/completions（流式与非流式）\n- POST /v1/responses\n- POST /v1/messages（流式与非流式，Anthropic Messages）\n- POST /v1/messages/count_tokens（本地估算，插件不含 tokenizer）\n\n端口被占用时插件不会静默失效：先在同一端口重试数轮（刚关闭的监听、刚删除的\nportproxy 规则通常在数百毫秒内释放），仍被占用则顺延至下一个可用端口，并在设置页标注\n\"请求的 18899 不可用，实际监听 18900\"，落盘的也是该实际端口。Windows 上最常见的占用\n来源是一条 netsh interface portproxy 规则（由 IP Helper 服务承载）：其对 0.0.0.0 的\n监听会导致回环绑定直接返回 EACCES（区别于 EADDRINUSE）。netsh interface portproxy show all 可列出规则，netsh interface portproxy reset 可清除规则。\n\n转发端点为全流式：除 `data:` 帧外，思考期间的静默由周期性写出的 SSE 注释帧\n（以 `:` 开头）填充，客户端的 idle 超时因此不会将\"上游仍在推理\"误判为\"连",
-          "readmeFetchedAt": "2026-11-19T08:45:20.131Z",
+          "readmeExcerpt": "\n  \n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n  \n  \n  QQ 群：1128964440（OFM技术交流[5群]）\n  \n  扫码加入群聊，交流 OFM 使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 🙏 赞助商\n\n\n\n\n  \n    \n    \n    北辰 API\n  \n\n\n\n感谢 [**北辰 API**](https://beichenapi.com/register?aff=DL49WAC2DQNG) 赞助本项目！北辰 API 是 OFM 官方合作中转站，面向开发者与团队提供稳定、开放、高性价比的多模型 API 聚合服务，支持 Claude、ChatGPT、Grok、Gemini、智谱 GLM、Kimi、DeepSeek 等主流模型，适合在 Codex、Gemini CLI、Claude Code 及其他开发工具中统一配置使用。\n\n🎁 **通过[专属邀请链接](https://beichenapi.com/register?aff=DL49WAC2DQNG)注册，邀请好友可享 10% 返现，同时支持 OFM 免费服务的持续运维。**\n\n\n\n\n\n---\n\n## 目录\n\n| 开始使用 | 功能 | 开发与社区 |\n| :--- | :--- | :--- |\n| [赞助商](#-赞助商)[下载](#下载)[这是什么](#这是什么)[核心能力](#核心能力)[快速开始](#快速开始)[模型从哪里来](#模型从哪里来) | [界面](#界面)[功能详解](docs/features.md)[已知边界](#已知边界)[网络与隐私](#网络与隐私) | [开发与贡献](#开发与贡献)[贡献者](#贡献者)[文档索引](docs/README.md)[许可证](#许可证)[致谢](docs/acknowledgements.md)[Star 趋势](#star-趋势) |\n\n## 下载\n\n\n\n### ⬇️ [**Windows 桌面版 + 插件安装包**](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest)\n\n**插件版与桌面版的最新发行版，含校验和文件**\n\n  \n\n| 产物 | 说明 | 下载 |\n| :--- | :--- | :--- |\n| **Windows 桌面版** | `Our.Free.Model__x64-setup.exe`，自带运行时，装完即用 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **插件安装包** | `dsh-our-free-model-.tgz`，装进已有的 dsh | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n| **macOS 社区构建** | `Our.Free.Model__aarch64.dmg`，Apple Silicon，未签名 | [下载](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) |\n\n\n\n> 版本号由 shields.io 实时读取最新 Release，**发版后本节无需修改**。macOS 包与 Windows 安装包、插件包放在同一个 Release 里，首次启动需放行 Gatekeeper，见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n## 这是什么\n\nOFM 可以在本机管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置。桌面版和独立服务都能脱离 DeepSeek Harness（DSH）运行。\n\n| 使用场景 | 从哪里开始 |\n| :--- | :--- |\n| 想直接打开应用管理模型 | [桌面版](#桌面安装包)自带运行环境，提供 Windows x64 安装包和 macOS 社区构建 |\n| 想在浏览器管理模型，或给其他工具提供 API | 从源码[启动独立服务](#独立本地服务)，用终端打印的一次性链接打开控制台 |\n| 已在使用 DSH | [安装插件](#装进-dsh)，直接在 DSH 的模型选择器里切换模型 |\n\n匿名免费渠道无需注册或填写 API Key。模型是否可用、用量限制和登录要求取决于所选渠道及本机网络。\n\n## 核心能力\n\n| 你想做的事 | OFM 怎么做 |\n| :--- | :--- |\n\n\n### 通过 DSH 插件市场安装\n\n在 DSH 的 **Discover（发现）→ 设置 → 插件索引** 中添加以下任一地址。\n\n- Git 源 `git+https://github.com/Ebony-Vinyl/dsh-our-free-model.git?path=market%2Findex.json`\n- JSON 源 `https://cdn.jsdelivr.net/gh/Ebony-Vinyl/dsh-our-free-model@main/market/index.json`\n\n保存后刷新 Discover，搜索 **Our Free Model**，确认包名为 `@ebony-vinyl/dsh-our-free-model`，再点击安装。DSH 默认选择与当前宿主兼容的最高正式版。\n\nnpm 渠道目前可用的版本为 3.1.0，也可以用以下命令安装。\n\n```sh\ndsh plugin add @ebony-vinyl/dsh-our-free-model@3.1.0\n```\n\n\n\n### 桌面安装包\n\n在 [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) 下载 Windows x64 的 `-setup.exe` 或 Apple Silicon 的 `.dmg`。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n宿主限制 `link:` 依赖或 junction 时，用可信源码打出的 tarball 装进 profile：把包放进 `/profiles//vendor/`，在 profile 的 `package.json` dependencies 里指向它，再把 `dsh-our-free-model` 追加到 `dsh.profile.bundles`。\n\n```json\n\"dsh-our-free-model\": \"file:./vendor/dsh-our-free-model-3.1.3.tgz\"\n```\n\n文件名版本跟随仓库 `package.json`，不要换成同名 npm 注册表版本。完整步骤与注意事项见[安装说明](docs/install.md#手工安装本地-tarball)。\n\n\n\n### 安装遇到问题\n\n`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。\n\n",
+          "readmeFetchedAt": "2026-12-19T06:09:12.131Z",
           "language": "JavaScript",
           "license": "NOASSERTION",
           "pushedAt": "2026-11-23T04:36:38Z",
@@ -303417,79 +303333,58 @@
             "model-provider",
             "openai-compatible"
           ],
-          "scenarios": [],
-          "usage": "",
-          "requirements": "中文说明待补齐，使用前请核对官方 README。",
-          "quickStart": "",
-          "editorialStatus": "中文介绍未补齐 · 仅提供官方原文",
-          "publication": {
-            "status": "pending",
-            "reason": "guide-validation-failed",
-            "sourceHash": "0735210d62fccbe371c8740eb76338bc71b24c81dcae761ff11f87d18c2678a0",
-            "queuedAt": "2026-11-19T08:45:20.131Z",
-            "attemptedAt": "2026-11-23T08:58:55.988Z",
-            "nextAttemptAt": "2026-11-23T09:58:55.988Z"
-          },
-          "previousGuide": {
-            "id": "ebony-vinyl/dsh-our-free-model",
-            "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-            "readmeExcerpt": "\n  \n\n# dsh-our-free-model\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n  \n  \n  \n  \n  \n  \n  Trendshift JavaScript 周榜第 1 · 2026-10-05 至 2026-10-11 · 更新中，截至 2026-10-11\n\n\n\n\n\n> 你只需在 dsh 里装上这个插件，无需登录、注册、填 API Key 或任何其它操作，\n> 就能用上包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。\n>\n> *All you do is install this plugin in dsh: no login, no sign-up, no API key, nothing\n> else. The frontier models are just there — DeepSeek V4.1 Flash, Kimi K3 and the rest.\n> Free, with no usage cap.*\n>\n> 模型清单跟随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：1132072680（AI技术交流群16）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https://kilo.ai)，均直连、不经任何第三方中转。请求由谁处理、数据发往何处，见「上游是哪些源」与「免责声明」。\n- **清单跟随上游**——模型集合、上下文长度与能力在每次刷新时向上游重新拉取，插件内不保存静态快照。\n- **选择器只广播可用的模型**——上游清单已声明但网关明确拒绝路由的模型（返回 `Model is unavailable`、或 404 找不到该 id）从下拉框移除，仅在设置页保留记录并注明拒因；网关自身故障（5xx）、配额限制（429）、超时与断网不属于对模型的判定，一律保持可达；被地区策略拦截的模型归入 region-limited 分组。整轮探测全部被拒时同样保留，选择器不会为空。\n- **公告中心 + 实时推送**——仓库维护者在仓库中编辑 JSON 并推送后，所有已安装实例最迟在一个轮询周期内收到；正文为白名单约束下的 HTML，支持图文排版；`urgent` 级别触发全屏弹窗；可选系统级通知。\n- **应用内升级**——设置页一键升级：下载 → SHA-256 校验 → 备份 → 原子替换 → 校验回读 → 热重载，任一步失败自动回滚至上一版本。\n- **热重载**——升级与代码变更即时生效，无需重启应用；也可在设置页手动触发，或启用文件监视自动重载。\n- **按响应体形状判定流式响应**——网关在高负载下会以 `application/json` 的 content-type 返回完整的 SSE 帧序列。插件按响应体形状判定，并将已嗅探的字节重新注入流，既不会导致整轮失败，也不会因 header 与实际内容不符而将可用模型判为不可用。\n- **思考强度实际生效**——两类模型两种控制：声明了思考档位的模型（如 DeepSeek V4.1 Flash、GLM 5.3 Flash）给出它自己的档位菜单（Off / Low / High / Max 等），选中值按原值下发到上游 `reasoning_effort`，上游会校验该字段、集合外的取值直接 400；没有档位菜单的模型（MiMo V2.6 等）走预算阶梯——Light / Balanced / Deep 对应输出 token 预算 2 048 / 8 192 / 模型上限，思考不可关闭的模型三档整体翻倍为 4 096 / 16 384 / 模型上限，因为思考与正文共享同一输出额度。两者都逐次调用留痕，设置页每张模型卡均标注档位或该档实际下发的上限（详见「思考强度：档位菜单与预算阶梯」）。\n- **不依赖浏览器界面**——插件仅将 llm 作为硬依赖，在没有 web server 的 composition（如 dsh-tui）中同样完成启动并输出模型；看板模块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得不到本项目审核过的构建，也拿不到本仓库的签名\n> 清单校验与应用内升级。\n>\n> 本仓库自己发布的是带 scope 的 **`@ebony-vinyl/dsh-our-free-model`**，与 Release 的\n> `dsh-our-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.3\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。\n\n**DSHEAC AIO / 桌面端：请先阅读本节**\n\n部分 DSHEAC AIO / 旧版桌面整合包在启动 web 服务之前会执行 profile 闸门，\n限制 profile 中的符号链接或目录 junction。若当前宿主包含该检查，可能报错：\n\n```\nPROFILE_UPGRADE_REQUIRED: offline dependency migration is not yet available\n```\n\n遇到该闸门时，不要使用 `link:` 依赖或 junction；使用应用内插件管理器，\n或下方的本地 tarball 安装。不同宿主的限制以自身日志和安装机制为准。\n\n以真实目录手工安\n\n## 桌面安装包（macOS，社区构建）\n\nDSH 插件本体无需构建、解压即用；**桌面安装包**（Our Free Model 桌面壳）官方目前只发布 Windows 版。macOS 版为社区构建：源码改动见 [PR #421](https://github.com/Ebony-Vinyl/dsh-our-free-model/pull/421)，可逐行审计；预打好的 Apple Silicon（arm64）包以社区 Release 的版本和校验值为准，也可以自己从源码构建（macOS 上执行 `npm --prefix packages/desktop run build`，完整流水线见 `.github/workflows/build-macos.yml`）。\n\n下载后建议先核对校验和（SHA256 见 PR / Release）：\n\n```bash\nshasum -a 256 ~/Downloads/Our.Free.Model__aarch64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Model 的模型卡上标注了每档的\n实际数值，声明档位的模型则标注档位名）。若回答被截断，可切换至更高档，或调高设置中的\n单次输出上限。\n\n**供本机其它工具调用**：设置 → Our Free Model → 本地转发，启用后复制 base URL 并生成 Key。支持：\n\n- GET /v1/models\n- POST /v1/chat/completions（流式与非流式）\n- POST /v1/responses\n- POST /v1/messages（流式与非流式，Anthropic Messages）\n- POST /v1/messages/count_tokens（本地估算，插件不含 tokenizer）\n\n端口被占用时插件不会静默失效：先在同一端口重试数轮（刚关闭的监听、刚删除的\nportproxy 规则通常在数百毫秒内释放），仍被占用则顺延至下一个可用端口，并在设置页标注\n\"请求的 18899 不可用，实际监听 18900\"，落盘的也是该实际端口。Windows 上最常见的占用\n来源是一条 netsh interface portproxy 规则（由 IP Helper 服务承载）：其对 0.0.0.0 的\n监听会导致回环绑定直接返回 EACCES（区别于 EADDRINUSE）。netsh interface portproxy show all 可列出规则，netsh interface portproxy reset 可清除规则。\n\n转发端点为全流式：除 `data:` 帧外，思考期间的静默由周期性写出的 SSE 注释帧\n（以 `:` 开头）填充，客户端的 idle 超时因此不会将\"上游仍在推理\"误判为\"连",
-            "readmeUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-            "checkedAt": "2026-11-02T07:38:53.715Z",
-            "readmeFetchedAt": "2026-11-12T08:17:45.578Z",
-            "summary": "为 dsh 宿主接入上游公共模型网关的插件，提供模型选择、思考强度、用量看板及本机兼容接口转发。模型清单和可用性取决于上游服务与本机网络。",
-            "scenarios": [
-              "在 dsh 的 Our Free Model 分组中选择可用模型，根据任务调整思考强度并检查实际输出。",
-              "需要让本机其他工具共用模型入口时，在插件设置中启用本地转发并配置访问参数。"
+          "scenarios": [
+            "想直接打开应用管理模型，使用自带运行环境的 Windows x64 安装包或 macOS 社区构建",
+            "想在浏览器管理模型或给其他工具提供 API，从源码启动独立本地服务并通过终端打印的一次性链接打开控制台",
+            "已在使用 DSH 的用户，通过安装插件直接在 DSH 的模型选择器里切换模型",
+            "需要统一管理多账号、签到、余额和请求报表的用户，利用多账号路由和智能决策模型选择功能"
+          ],
+          "usage": "通过本地网关接入免费模型或使用自己的账号/API Key，管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置，实现模型的统一管理、路由和计费报表。",
+          "requirements": "下载对应操作系统的安装包，macOS 社区构建首次启动需放行 Gatekeeper，具备基本的系统权限以完成安装",
+          "quickStart": "1. 在 Releases 页面下载 Windows x64 的 Our.Free.Model__x64-setup.exe 安装包或 macOS 的 .dmg 文件\n2. 安装完成后首次启动需放行 Gatekeeper（macOS 社区构建），见安装说明放行方法",
+          "editorialStatus": "中文导读 · 原文依据已检查",
+          "guide": {
+            "version": 2,
+            "language": "zh-CN",
+            "kind": "应用软件",
+            "purpose": "通过本地网关接入免费模型或使用自己的账号/API Key，管理模型和账号、查看用量，并通过兼容 OpenAI 的 API 让多个工具共用同一套配置，实现模型的统一管理、路由和计费报表。",
+            "audience": "AI 爱好者、开发者、本地部署用户",
+            "example": "想直接打开应用管理模型，使用自带运行环境的 Windows x64 安装包或 macOS 社区构建",
+            "steps": [
+              "在 Releases 页面下载 Windows x64 的 Our.Free.Model__x64-setup.exe 安装包或 macOS 的 .dmg 文件",
+              "安装完成后首次启动需放行 Gatekeeper（macOS 社区构建），见安装说明放行方法"
             ],
-            "usage": "在 dsh 中选择上游提供的模型并查看用量，也可按需开启本机转发供其他工具调用。",
-            "requirements": "需要兼容的 dsh 宿主和能够访问上游网关的网络。安装渠道、模型限制、数据去向及实际可用性应按仓库和上游说明核对。",
-            "quickStart": "1. 先确认使用的 dsh 宿主及 profile，按 README 安装一节选择官方带 scope 的 @ebony-vinyl/dsh-our-free-model 包。\n2. 使用 README 中的 profile 安装命令挂载插件，安装后重启应用一次，再检查模型选择器中的 Our Free Model 分组。\n3. 选择一个当前可用模型完成短文本任务，查看设置中的模型卡和用量记录；需要转发时再在设置中开启本地转发。",
-            "guide": {
-              "version": 2,
-              "language": "zh-CN",
-              "kind": "AI 助手 / 智能体",
-              "purpose": "在 dsh 中选择上游提供的模型并查看用量，也可按需开启本机转发供其他工具调用。",
-              "audience": "已经使用 dsh 并希望配置模型渠道的用户",
-              "example": "在 dsh 的 Our Free Model 分组中选择可用模型，根据任务调整思考强度并检查实际输出。",
-              "steps": [
-                "先确认使用的 dsh 宿主及 profile，按 README 安装一节选择官方带 scope 的 @ebony-vinyl/dsh-our-free-model 包。",
-                "使用 README 中的 profile 安装命令挂载插件，安装后重启应用一次，再检查模型选择器中的 Our Free Model 分组。",
-                "选择一个当前可用模型完成短文本任务，查看设置中的模型卡和用量记录；需要转发时再在设置中开启本地转发。"
-              ],
-              "verification": "确认插件成功加载、模型能返回一次完整回答，并检查用量记录；启用转发后再从目标工具核对访问结果。",
-              "evidence": [
-                {
-                  "field": "summary",
-                  "quote": "随上游刷新，可用性由**你自己这台机器的网络出口**实测得出，\n> 思考强度下发的是真实预算而不是提示词，另附一个 OpenAI 兼容的本地转发端口。\n>\n> 纯插件挂载：不改内核、无构建步骤、零依赖。\n\n\n\n---\n\n## 交流群\n\n\n  \n  \n  QQ 群：1132072680（AI技术交流群16）\n  \n  扫码加入群聊，一起交流插件使用心得、反馈问题与分享玩法。\n\n\n---\n\n## 亮点\n\n- **开箱即用，无配置环节**——不需要账号、不需要 Key、不需要在后台申请配额。\n- **上游来源公开透明**——免费车道来源为 [OpenCode 的 Zen 网关](https://opencode.ai)，Kilo 渠道来源为 [Kilo AI 的公共网关](https:/"
-                },
-                {
-                  "field": "purpose",
-                  "quote": "设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n> 不一致：`index.js`、`client.js` 被改动，并额外包含本仓库从未有过的\n> `src/channel-visibility.js`。装到它得"
-                },
-                {
-                  "field": "scenarios",
-                  "quote": "64.dmg\n```\n\n**安装后提示「已损坏」或打不开？**\n\n社区构建没有 Apple Developer 账号签名与公证，Gat\n\n## 使用说明\n\n**选择模型**：打开输入框的模型选择器，选择 Our Free Model 分组下的任意模型。选择结果按会话持久化。\n\n**调整思考强度**：同一菜单中的 Effort。声明了思考档位的模型给出它自己的档位（如 Off / Low /\nHigh / Max），选中值按原值下发；其余模型给 Light / Balanced / Deep 三档，档位越高思考占用的\n输出预算越多，上限为强制下发，因此档位之间存在可测量的差异。思考与可见回答共享同一输出额度，\n因此思考不可关闭的模型会将三档整体上移（设置 → Our Free Mo"
-                },
-                {
-                  "field": "steps",
-                  "quote": "r-free-model-.tgz` 同源、同版本。只想走 npm 时可以装它：\n>\n> ```\n> dsh plugin --profile web add @ebony-vinyl/dsh-our-free-model@2.8.3\n> ```\n>\n> 注意它的包名带 scope，因此挂载条目是 `@ebony-vinyl/dsh-our-free-model`，与下文\n> 裸包名的本地安装方式不能混用（同一个 profile 里只选一种）。\n>\n> 其它渠道出现的同名包一律以本仓库为准。\n\n\n**命令行（纯 dsh web）**\n\n```\ndsh plugin --profile web add /绝对路径/dsh-our-free-model\n```\n\n安装完成后重启应用一次。`--profile` 填写实际使用的 profile 名称。"
-                },
-                {
-                  "field": "verification",
-                  "quote": "块挂载在独立的 fiber 上，待 webServer 就绪后再注册路由，因此既不会阻塞模型车道，也不会因插件先于 web 服务加载而永久丢失设置页。\n- **用量看板，数据全部留在本机**——Token 热力图、总量曲线（支持总计与单模型视图）、输出速度与首字延迟逐次采样。不上传任何数据。\n- **OpenAI 兼容转发端口**——本机其它工具通过 base URL 与 Key 即可调用这些模型。Chat 历史中 assistant 的字符串 `\n\n## 安装\n\n> **⚠️ 不要安装 npm 上那个裸名的 `dsh-our-free-model`。**\n>\n> npm 上的 `dsh-our-free-model` 包**不是本仓库发布的**。它由第三方打包，内容与本仓库\n>"
-                }
-              ],
-              "sourceHash": "0199c94a62448e7c8f1c4cc3f1a35f4a13c1e2cd2b5811e9a1fe106febaeb03d",
-              "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
-              "basis": "依据官方简介及 README 逐项整理并核对原文对应关系，附可检查的入门步骤；未实际运行项目，不代表效果已测试。",
-              "curated": true,
-              "review": {
-                "approved": true,
-                "sourceHash": "0199c94a62448e7c8f1c4cc3f1a35f4a13c1e2cd2b5811e9a1fe106febaeb03d",
-                "checkedAt": "2026-11-18T14:32:30.347Z",
-                "method": "source-reading-and-structure-check"
+            "verification": "安装启动后检查是否能正常访问并使用免费模型（如 kimi k3.1pro, deepseek v4.1 flash），确认模型列表和账号管理功能是否生效",
+            "evidence": [
+              {
+                "field": "summary",
+                "quote": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择\n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n"
+              },
+              {
+                "field": "purpose",
+                "quote": "无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择\n\n# Our Free Model (OFM)\n\n用一个本地网关接入免费模型，也可以使用自己的账号或 API Key。\n\n[下载桌面版](#桌面安装包) · [启动独立服务](#独立本地服务) · [安装 DSH 插件](#装进-dsh)\n\n**简体中文** | [English](README_EN.md)\n\n  \n  \n  \n"
+              },
+              {
+                "field": "scenarios",
+                "quote": "| 使用场景 | 从哪里开始 |\n| :--- | :--- |\n| 想直接打开应用管理模型 | [桌面版](#桌面安装包)自带运行环境，提供 Windows x64 安装包和 macOS 社区构建 |\n| 想在浏览器管理模型，或给其他工具提供 API | 从源码[启动独立服务](#独立本地服务)，用终端打印的一次性链接打开控制台 |\n| 已在使用 DSH | [安装插件](#装进-dsh)，直接在 DSH 的模型选择器里切换模型 |\n\n匿名免费渠道无需注册或填写 API Key。模型是否可用、用量限制和登录要求取决于所选渠道及本机网络。\n\n## 核心能力\n\n| 你想做的事 | OFM 怎么做 |\n| :--- | :--- |\n\n\n### 通过 DSH 插件市场安装\n\n在 DSH 的 **Discover（发现）→ 设置 → 插件索引** 中添加以下任一地址。\n\n"
+              },
+              {
+                "field": "steps",
+                "quote": "### 桌面安装包\n\n在 [Releases](https://github.com/Ebony-Vinyl/dsh-our-free-model/releases/latest) 下载 Windows x64 的 `-setup.exe` 或 Apple Silicon 的 `.dmg`。macOS 版是社区构建，未做 Apple 签名与公证，首次启动会被 Gatekeeper 拦下。放行方法见[安装说明](docs/install.md#桌面安装包macos社区构建)。\n\n\n\n### 手工安装（本地 tarball）\n\n"
+              },
+              {
+                "field": "verification",
+                "quote": "`PROFILE_UPGRADE_REQUIRED`、`ERR_PNPM_VIRTUAL_STORE_DIR_MAX_LENGTH_DIFF`、`git ls-remote` 失败、profile 被 Electron 独占，这四种报错的原因与处理方式见[安装说明](docs/install.md)。"
               }
+            ],
+            "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
+            "sourceUrl": "https://github.com/Ebony-Vinyl/dsh-our-free-model/blob/main/README.md",
+            "basis": "依据官方简介和 README 自动整理，并检查中文完整性及原文依据；场景示例不代表实际运行测试。",
+            "curated": true,
+            "review": {
+              "approved": true,
+              "sourceHash": "9ba48f2c442da2911f35ef5d8ed2f1dab0c9faa6b036a5354bff631d95ba8d48",
+              "checkedAt": "2026-12-22T07:30:20.244Z"
             }
           }
         },
