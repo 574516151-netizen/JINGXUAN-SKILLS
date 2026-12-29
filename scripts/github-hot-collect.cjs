@@ -121,6 +121,8 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
   const pending = pendingItem(item,guideState.pending[item.id],now,policy.STAR_THRESHOLD);
   return pending ? [retainGuide(pending)] : [];
  });
+ await require('./github-hot-intros.cjs').prepareIntros(old,items,
+   !guideState.paused && maxGuideCompletions > 0 ? completer?.translateIntros : null);
  const updateStatus=summarize(guideState,now);
  if (old) {
   old.guidePolicyVersion=3;old.updateStatus=updateStatus;old.generatedAt=now;
@@ -130,7 +132,7 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
     if (!isUnfinished(item)) return item;
     const ready = cachedGuide(currentById.get(item.id) || item,guideState);
     if (!isReady(ready)) return retainGuide(item);
-    const { publication, previousGuide, ...replacement } = item;
+    const { publication, previousGuide, introZh, ...replacement } = item;
     for (const key of ['description','readmeExcerpt','readmeUrl','readmeFetchedAt',...CONTENT]) replacement[key] = ready[key];
     return replacement;
    };
