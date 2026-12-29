@@ -42,15 +42,30 @@ function normalize(repo,editorial,readme,now){const custom=editorial[repo.full_n
  for(const key of ['scenarios','usage','requirements','quickStart'])if(custom[key])item[key]=custom[key];
  return item;}
 function metricFor(repo,snapshots,now,trending){const target=Date.parse(now)-policy.WEEK_MS,candidates=snapshots.filter(s=>Math.abs(Date.parse(s.at)-target)<=policy.SNAPSHOT_TOLERANCE_MS&&Number.isSafeInteger(s.stars?.[repo.id])&&s.stars[repo.id]>=0);candidates.sort((a,b)=>Math.abs(Date.parse(a.at)-target)-Math.abs(Date.parse(b.at)-target)||Date.parse(a.at)-Date.parse(b.at));if(candidates.length)return {delta:Math.max(0,repo.stars-candidates[0].stars[repo.id]),metric:'snapshot',observedAt:now,periodStart:candidates[0].at,periodEnd:now};return trending.find(x=>x.id===repo.id)||null;}
-function guideTargets(items,metrics,pending={}){const eligible=new Set(items.map(i=>i.id));return [...new Set([...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.STAR_MAX).map(r=>r.id).concat(items.filter(r=>r.stars>policy.THRESHOLD&&metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX).map(r=>r.id),Object.keys(pending).filter(id=>eligible.has(id))))];}
-function guidePriorities(items,metrics,previous){
+function weeklyOrder(items,metrics){
+ return items.filter(r=>r.stars>policy.THRESHOLD&&metrics.get(r.id))
+   .sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id))
+   .slice(0,policy.MAX);
+}
+function guideTargets(items,metrics,pending={},publishedWeekly=[]){
+ const eligible=new Set(items.map(i=>i.id));
  const stars=[...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.STAR_MAX);
- const weekly=items.filter(r=>r.stars>policy.THRESHOLD&&metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.MAX);
- const prior={stars:new Map(previous?policy.starRows(previous).map(x=>[x.id,x]):[]),weekly:new Map(previous?.boards?.weekly?.map(x=>[x.id,x])||[])};
- // Keep the current edition's new entries prioritized during later daily runs,
- // rather than losing their priority immediately after publishing the edition.
- const priorities={};if(previous)for(const [kind,rows]of [['stars',stars],['weekly',weekly]])for(const item of rows)if(!prior[kind].has(item.id)||prior[kind].get(item.id).change===null)priorities[item.id]=1;
- for(const item of weekly.slice(0,30))priorities[item.id]=0;
+ return [...new Set([...publishedWeekly,...weeklyOrder(items,metrics),...stars].map(r=>r.id)
+   .concat(Object.keys(pending)).filter(id=>eligible.has(id)))];
+}
+function guidePriorities(items,metrics,previous,publishing=true){
+ const stars=[...items].sort((a,b)=>b.stars-a.stars||a.id.localeCompare(b.id)).slice(0,policy.STAR_MAX);
+ const weekly=weeklyOrder(items,metrics);
+ const priorities={};
+ if(previous){
+   const prior=new Map([...policy.starRows(previous),...previous.boards.weekly].map(row=>[row.id,row]));
+   for(const row of [...stars,...weekly,...prior.values()]){
+     if(!prior.has(row.id)||(!publishing&&prior.get(row.id).change===null))priorities[row.id]=policy.MAX+1;
+   }
+ }
+ // Daily runs follow the visible edition. A publishing run uses the incoming ranks.
+ const ranked=publishing||!previous ? weekly : previous.boards.weekly;
+ ranked.forEach((row,index)=>{priorities[row.id]=index+1;});
  return priorities;
 }
 async function fetchEligibleRepositories(fetch, token) {
@@ -102,7 +117,7 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
  const shouldPublish=(!old||publish||monday)&&(!sameDay.length||policyChanged);
  const rankingItems=eligible.map(r=>({id:r.full_name.toLowerCase(),stars:r.stargazers_count}));
  const metrics=new Map(rankingItems.filter(r=>r.stars>policy.THRESHOLD).map(r=>[r.id,metricFor(r,snapshots,now,trending)])),previous=old?.editions[0];
- const targets=guideTargets(rankingItems,metrics,guideState.pending),priorities=guidePriorities(rankingItems,metrics,previous);
+ const targets=guideTargets(rankingItems,metrics,guideState.pending,shouldPublish?[]:previous?.boards.weekly),priorities=guidePriorities(rankingItems,metrics,previous,shouldPublish);
  const targetIds=new Set(targets),readmeRepos=eligible.filter(r=>targetIds.has(r.full_name.toLowerCase()));
  let index=0,readmeFailures=0;const readmes=Object.fromEntries(Object.entries(state.readmes).filter(([id])=>Object.hasOwn(snapshots.at(-1).stars,id)));
  await Promise.all(Array.from({length:4},async()=>{for(;;){const r=readmeRepos[index++];if(!r)break;const id=r.full_name.toLowerCase(),cached=readmes[id];if(cached&&Date.parse(now)-Date.parse(cached.fetchedAt)<7*DAY)continue;try{const data=JSON.parse((await fetch('https://api.github.com/repos/'+r.full_name+'/readme',{token,maxBytes:1024*1024})).toString());if(data.encoding!=='base64'||typeof data.content!=='string')throw Error();readmes[id]={text:plainReadme(Buffer.from(data.content,'base64').toString('utf8')),url:data.html_url||'https://github.com/'+r.full_name+'#readme',fetchedAt:now};}catch(_){readmeFailures++;}}}));
@@ -117,7 +132,7 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
  const intros = allItems.filter(item=>targetIds.has(item.id)&&!isReady(cachedGuide(item,guideState)))
    .map(item=>pendingItem(item,guideState.pending[item.id],now,policy.STAR_THRESHOLD)).filter(Boolean).map(retainGuide);
  await require('./github-hot-intros.cjs').prepareIntros(old,intros,
-   !guideState.paused && maxGuideCompletions > 0 ? completer?.translateIntros : null);
+   !guideState.paused && maxGuideCompletions > 0 ? completer?.translateIntros : null,priorities,guideState);
  const introById = new Map(intros.map(item=>[item.id,item.introZh]));
  const prepared=await prepareGuides({items:allItems,targets,priorities,state:guideState,complete:completer,now,maxPerRun:maxGuideCompletions,checkpoint:value=>atomic(path.join(directory,'github-hot-guide-state.json'),value)});
  const preparedById = new Map(prepared.items.map(item => [item.id,item]));
@@ -154,7 +169,7 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
  await atomic(path.join(directory,'github-hot-state.json'),{snapshots,readmes});
  if(!shouldPublish||!items.length)return {published:false,candidates:allItems.length,ready:prepared.items.length,pending:prepared.pendingCount,completed:prepared.completed,reason:!items.length?'awaiting-complete-chinese-guides':'edition-preserved'};
 
- const weeklyItems=items.filter(r=>metrics.get(r.id)).sort((a,b)=>metrics.get(b.id).delta-metrics.get(a.id).delta||b.stars-a.stars||a.id.localeCompare(b.id)),weekly=policy.boardRows(weeklyItems,previous?.boards.weekly,r=>metrics.get(r.id));
+ const weeklyItems=weeklyOrder(items,metrics),weekly=policy.boardRows(weeklyItems,previous?.boards.weekly,r=>metrics.get(r.id));
  const {stars,highStars}=expandStars(items,previous,weekly.map(row=>row.id));
  const used=new Set([...stars,...weekly].map(r=>r.id)),edition={id:editionId,thresholdExclusive:policy.THRESHOLD,publishedAt:now,windowStart:new Date(Date.parse(now)-7*DAY).toISOString(),windowEnd:now,candidateCount:allItems.length,guideReadyCount:items.filter(isReady).length,guidePendingCount:prepared.pendingCount,coverage:'高星榜收录 Star > '+policy.STAR_THRESHOLD+' 的公开仓库，周榜仍要求 Star > '+policy.THRESHOLD+'。两榜均排除 Fork 和归档仓库。高星榜最多 '+policy.STAR_MAX+' 项，周榜最多 '+policy.MAX+' 项，不足显示实际数量。原文更新后，已核对的中文导读保留供参考。周热榜只包含可验证七天增长的项目，不代表 GitHub 官方全球 Top'+policy.MAX+'。',weeklyNote:'周增长优先使用最接近七天的真实 Star 快照，允许采集时刻偏差 ±12 小时，并逐项展示实际起止时间；净增下降按 0 展示。缺少合格快照时采用 GitHub 周榜页面的 stars this week。'+(trendingError?' '+trendingError:'')+(readmeFailures?' 部分 README 暂不可用，保留原文入口。':''),items:items.filter(r=>used.has(r.id)),boards:{stars,weekly},highStars};
  const feed={schemaVersion:1,guidePolicyVersion:3,weeklyPolicyVersion:policy.WEEKLY_POLICY_VERSION,updateStatus,thresholdExclusive:policy.THRESHOLD,maxItems:policy.MAX,generatedAt:now,editions:[edition,...(old?.editions||[]).map(e=>({...e,thresholdExclusive:e.thresholdExclusive??old.thresholdExclusive}))].slice(0,12)};policy.validateFeed(feed);assertPublished(feed);

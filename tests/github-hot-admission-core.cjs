@@ -3,8 +3,14 @@ const assert=require('node:assert/strict'),fs=require('node:fs/promises'),path=r
 const {isReady,sourceHash,isLimited,isPending}=require('../electron/engine/github-hot-admission'),{collect}=require('../scripts/github-hot-collect.cjs'),{complete}=require('./helpers/github-hot-fixture.cjs'),policy=require('../electron/engine/github-hot-policy');
 (async()=>{const root=await fs.mkdtemp(path.join(os.tmpdir(),'hot-guide-public-'));try{
  const candidates=Array.from({length:1002},(_,i)=>({id:'fixture/candidate-'+i,stars:90000-i})),targets=require('../scripts/github-hot-collect.cjs').guideTargets(candidates,new Map(),{'fixture/candidate-1001':{attempts:1},'fixture/no-longer-eligible':{attempts:1}});assert.equal(targets.length,1001);assert(targets.includes('fixture/candidate-1001'));assert(!targets.includes('fixture/no-longer-eligible'));
- const metrics=new Map(candidates.map((x,i)=>[x.id,{delta:1002-i}])),previous={boards:{stars:candidates.slice(0,499).map(x=>({id:x.id})),weekly:candidates.slice(0,499).map(x=>({id:x.id}))}},priorities=require('../scripts/github-hot-collect.cjs').guidePriorities(candidates,metrics,previous);assert(candidates.slice(0,30).every(x=>priorities[x.id]===0));assert.equal(priorities[candidates[499].id],1);assert.equal(priorities[candidates[498].id],undefined);assert.equal(priorities[candidates[1001].id],undefined);
- previous.boards.weekly[498].change=null;assert.equal(require('../scripts/github-hot-collect.cjs').guidePriorities(candidates,metrics,previous)[candidates[498].id],1);
+ const metrics=new Map(candidates.map((x,i)=>[x.id,{delta:1002-i}])),previous={boards:{stars:candidates.slice(0,499).map(x=>({id:x.id})),weekly:candidates.slice(0,499).map(x=>({id:x.id}))}},priorities=require('../scripts/github-hot-collect.cjs').guidePriorities(candidates,metrics,previous);assert(candidates.slice(0,500).every((x,i)=>priorities[x.id]===i+1));
+ assert.equal(priorities[candidates[500].id],501);
+ assert.equal(priorities[candidates[1001].id],undefined);
+ previous.boards.weekly.reverse();
+ const daily=require('../scripts/github-hot-collect.cjs').guidePriorities(candidates,metrics,previous,false);
+ assert.equal(daily[candidates[498].id],1);
+ assert.equal(daily[candidates[0].id],499);
+ assert.equal(daily[candidates[499].id],501);
  const now='2026-10-18T02:00:00Z',editorialFile=path.join(root,'editorial.json');await fs.writeFile(editorialFile,'{}');
  const rows=[0,1].map(i=>({full_name:'fixture/admission-'+i,description:'Drawing library for converting vector images into editable shapes and labels.',stargazers_count:100000-i,forks_count:1,topics:['drawing'],archived:false,fork:false,pushed_at:now}));
  let readmeSuffix='';const fetch=async url=>Buffer.from(JSON.stringify(url.includes('/search/')?{total_count:2,incomplete_results:false,items:rows}:url.includes('/readme')?{encoding:'base64',content:Buffer.from('# Drawing library\nInstall the drawing library. Open the sample program, load a vector drawing and compare the generated editable shapes and labels with the reference result.\n'+readmeSuffix).toString('base64'),html_url:'https://github.com/'+url.split('/repos/')[1].replace('/readme','#readme')}:{}));
