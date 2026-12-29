@@ -113,16 +113,21 @@ async function collect({directory,editorialFile,token='',publish=false,now=new D
  if(process.env.COCKPIT_GEMINI_API_KEY)aiKeys={...aiKeys,gemini:process.env.COCKPIT_GEMINI_API_KEY};
  const completer=complete||(aiConfig?.enabled&&Object.keys(aiKeys).length?createCompleter({providers:aiConfig.providers,keys:aiKeys,budget:guideState.budget,drafts:guideState.drafts}):undefined);
  const retainGuide = reviewedGuides(old);
+ // Translate short descriptions before long guide retries can consume the daily budget.
+ const intros = allItems.filter(item=>targetIds.has(item.id)&&!isReady(cachedGuide(item,guideState)))
+   .map(item=>pendingItem(item,guideState.pending[item.id],now,policy.STAR_THRESHOLD)).filter(Boolean).map(retainGuide);
+ await require('./github-hot-intros.cjs').prepareIntros(old,intros,
+   !guideState.paused && maxGuideCompletions > 0 ? completer?.translateIntros : null);
+ const introById = new Map(intros.map(item=>[item.id,item.introZh]));
  const prepared=await prepareGuides({items:allItems,targets,priorities,state:guideState,complete:completer,now,maxPerRun:maxGuideCompletions,checkpoint:value=>atomic(path.join(directory,'github-hot-guide-state.json'),value)});
  const preparedById = new Map(prepared.items.map(item => [item.id,item]));
  const items = allItems.flatMap(item => {
   const approved = preparedById.get(item.id);
   if (approved) return [approved];
   const pending = pendingItem(item,guideState.pending[item.id],now,policy.STAR_THRESHOLD);
+  if(pending && introById.get(item.id)) pending.introZh=introById.get(item.id);
   return pending ? [retainGuide(pending)] : [];
  });
- await require('./github-hot-intros.cjs').prepareIntros(old,items,
-   !guideState.paused && maxGuideCompletions > 0 ? completer?.translateIntros : null);
  const updateStatus=summarize(guideState,now);
  if (old) {
   old.guidePolicyVersion=3;old.updateStatus=updateStatus;old.generatedAt=now;
