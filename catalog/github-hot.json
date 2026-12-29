@@ -93355,7 +93355,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "提供长期个性化学习辅导的开源智能导师。"
         },
         {
           "id": "prometheus/prometheus",
@@ -95415,7 +95416,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "用于清理预装应用和自定义 Windows 10、11 的轻量 PowerShell 脚本。"
         },
         {
           "id": "kelseyhightower/nocode",
@@ -107685,7 +107687,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "从 OpenClaw 官方技能注册表中筛选并分类整理了超过 5400 个技能。"
         },
         {
           "id": "mozilla/pdf.js",
@@ -158188,7 +158191,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "通过兼容 OpenAI 的统一接口接入多家模型服务，支持智能路由和额度不足时自动切换。"
         },
         {
           "id": "astral-sh/uv",
@@ -167926,7 +167930,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "提供长期个性化学习辅导的开源智能导师。"
         },
         {
           "id": "xtekky/gpt4free",
@@ -169593,7 +169598,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "用于清理预装应用和自定义 Windows 10、11 的轻量 PowerShell 脚本。"
         },
         {
           "id": "tashfeenahmed/freellmapi",
@@ -181193,7 +181199,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "从 OpenClaw 官方技能注册表中筛选并分类整理了超过 5400 个技能。"
         },
         {
           "id": "davidhdev/react-bits",
@@ -231776,7 +231783,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "通过兼容 OpenAI 的统一接口接入多家模型服务，支持智能路由和额度不足时自动切换。"
         },
         {
           "id": "microsoft/ml-for-beginners",
@@ -242087,7 +242095,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "提供长期个性化学习辅导的开源智能导师。"
         },
         {
           "id": "webpack/webpack",
@@ -249212,7 +249221,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "支持自行部署，让团队成员和 AI 智能体一起协作的工作空间。"
         },
         {
           "id": "agalwood/motrix",
@@ -254343,7 +254353,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "从 OpenClaw 官方技能注册表中筛选并分类整理了超过 5400 个技能。"
         },
         {
           "id": "lllyasviel/fooocus",
@@ -299384,7 +299395,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "通过兼容 OpenAI 的统一接口接入多家模型服务，支持智能路由和额度不足时自动切换。"
         },
         {
           "id": "juliusbrussee/caveman",
@@ -301363,7 +301375,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "支持自行部署，让团队成员和 AI 智能体一起协作的工作空间。"
         },
         {
           "id": "chromedevtools/chrome-devtools-mcp",
@@ -316846,7 +316859,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "从 OpenClaw 官方技能注册表中筛选并分类整理了超过 5400 个技能。"
         },
         {
           "id": "1c7/chinese-independent-developer",
@@ -378666,7 +378680,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "通过兼容 OpenAI 的统一接口接入多家模型服务，支持智能路由和额度不足时自动切换。"
         },
         {
           "id": "gin-gonic/gin",
@@ -396537,7 +396552,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "支持自行部署，让团队成员和 AI 智能体一起协作的工作空间。"
         },
         {
           "id": "typst/typst",
@@ -399955,7 +399971,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "从 OpenClaw 官方技能注册表中筛选并分类整理了超过 5400 个技能。"
         },
         {
           "id": "cherryhq/cherry-studio",
@@ -425251,7 +425268,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "通过兼容 OpenAI 的统一接口接入多家模型服务，支持智能路由和额度不足时自动切换。"
         },
         {
           "id": "unclecode/crawl4ai",
@@ -434888,7 +434906,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "在浏览器的三维地球上展示真实的实时公开空间数据。"
         },
         {
           "id": "termux/termux-app",
@@ -443659,7 +443678,8 @@
                 "method": "source-reading-and-structure-check"
               }
             }
-          }
+          },
+          "introZh": "支持自行部署，让团队成员和 AI 智能体一起协作的工作空间。"
         },
         {
           "id": "powershell/powershell",
