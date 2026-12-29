@@ -1,6 +1,9 @@
 # Install in the public feed repository, not the desktop source repository.
 name: GitHub hot daily snapshots and weekly ranking
 on:
+  push:
+    branches: [main]
+    paths: [catalog/github-hot-guide-state.json]
   schedule:
     - cron: '17 1 * * *'
   workflow_dispatch:
