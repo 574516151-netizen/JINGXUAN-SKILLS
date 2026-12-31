@@ -3,7 +3,7 @@
   "guidePolicyVersion": 3,
   "weeklyPolicyVersion": 2,
   "updateStatus": {
-    "lastCollectedAt": "2026-12-30T07:52:42.120Z",
+    "lastCollectedAt": "2026-12-31T07:55:47.388Z",
     "pendingCount": 567,
     "readyCount": 234,
     "reasons": [
@@ -32,7 +32,7 @@
   },
   "thresholdExclusive": 50000,
   "maxItems": 500,
-  "generatedAt": "2026-12-30T07:52:42.120Z",
+  "generatedAt": "2026-12-31T07:55:47.388Z",
   "editions": [
     {
       "id": "2026-12-28",
