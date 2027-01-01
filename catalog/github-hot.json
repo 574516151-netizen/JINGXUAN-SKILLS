@@ -3,8 +3,8 @@
   "guidePolicyVersion": 3,
   "weeklyPolicyVersion": 2,
   "updateStatus": {
-    "lastCollectedAt": "2026-12-31T07:55:47.388Z",
-    "pendingCount": 567,
+    "lastCollectedAt": "2027-01-01T08:11:25.376Z",
+    "pendingCount": 568,
     "readyCount": 234,
     "reasons": [
       {
@@ -15,24 +15,24 @@
         "nextAttemptAt": "2026-12-29T15:32:51.834Z"
       },
       {
-        "code": "daily-budget-exhausted",
-        "label": "今日补全请求预算已用尽",
-        "action": "下个UTC日恢复预算后继续处理",
+        "code": "source-review-rejected",
+        "label": "原文依据检查未通过",
+        "action": "重新整理，不发布未经核对的内容",
         "count": 1,
-        "nextAttemptAt": "2026-12-30T00:00:00.000Z"
+        "nextAttemptAt": "2027-01-01T09:11:25.376Z"
       },
       {
         "code": "awaiting-chinese-guide",
         "label": "排队中，尚未开始整理",
         "action": "项目已可浏览和收藏，后台按批次补齐中文介绍",
-        "count": 559,
+        "count": 560,
         "nextAttemptAt": null
       }
     ]
   },
   "thresholdExclusive": 50000,
   "maxItems": 500,
-  "generatedAt": "2026-12-31T07:55:47.388Z",
+  "generatedAt": "2027-01-01T08:11:25.376Z",
   "editions": [
     {
       "id": "2026-12-28",
